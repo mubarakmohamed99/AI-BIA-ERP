@@ -1,0 +1,160 @@
+{
+  "job_id": "job_20260513_062105_08bba2",
+  "app": "crm",
+  "object": "customers",
+  "analysis": "rfm_segmentation",
+  "label": "RFM Customer Segmentation",
+  "generated_at": "2026-05-13T06:21:05.974140",
+  "params": {
+    "days_window": 90,
+    "k": 4
+  },
+  "kpis": [
+    {
+      "label": "Total customers",
+      "value": 7
+    },
+    {
+      "label": "Total revenue (window)",
+      "value": 65172.0
+    },
+    {
+      "label": "Avg recency (days)",
+      "value": 6.9
+    },
+    {
+      "label": "Avg frequency",
+      "value": 8.57
+    },
+    {
+      "label": "Champions customers",
+      "value": 1,
+      "delta": "$52,353"
+    },
+    {
+      "label": "Loyal customers",
+      "value": 4,
+      "delta": "$6,889"
+    },
+    {
+      "label": "At-Risk customers",
+      "value": 1,
+      "delta": "$35"
+    },
+    {
+      "label": "Lost customers",
+      "value": 1,
+      "delta": "$5,895"
+    }
+  ],
+  "table": [
+    {
+      "partner_id": 36.0,
+      "customer_name": "Addison Olson",
+      "recency_days": -1,
+      "frequency": 3,
+      "monetary": 34.8,
+      "cluster_id": 3,
+      "segment": "At-Risk"
+    },
+    {
+      "partner_id": 11.0,
+      "customer_name": "Gemini Furniture",
+      "recency_days": 6,
+      "frequency": 36,
+      "monetary": 52353.0,
+      "cluster_id": 0,
+      "segment": "Champions"
+    },
+    {
+      "partner_id": 8.0,
+      "customer_name": "Joel Willis",
+      "recency_days": 36,
+      "frequency": 2,
+      "monetary": 5895.0,
+      "cluster_id": 2,
+      "segment": "Lost"
+    },
+    {
+      "partner_id": 10.0,
+      "customer_name": "Acme Corporation",
+      "recency_days": 0,
+      "frequency": 4,
+      "monetary": 3284.44,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 26.0,
+      "customer_name": "Edith Sanchez",
+      "recency_days": -1,
+      "frequency": 3,
+      "monetary": 2459.52,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 16.0,
+      "customer_name": "Lumber Inc",
+      "recency_days": 6,
+      "frequency": 1,
+      "monetary": 750.0,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 45.0,
+      "customer_name": "John Doe",
+      "recency_days": 2,
+      "frequency": 11,
+      "monetary": 395.24,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "segment",
+    "y": "n_customers",
+    "title": "RFM Segments \u2014 last 90 days",
+    "data": [
+      {
+        "segment": "Champions",
+        "n_customers": 1,
+        "total_monetary": 52353.0,
+        "avg_recency": 6.0,
+        "avg_frequency": 36.0
+      },
+      {
+        "segment": "Loyal",
+        "n_customers": 4,
+        "total_monetary": 6889.2,
+        "avg_recency": 1.75,
+        "avg_frequency": 4.75
+      },
+      {
+        "segment": "At-Risk",
+        "n_customers": 1,
+        "total_monetary": 34.8,
+        "avg_recency": -1.0,
+        "avg_frequency": 3.0
+      },
+      {
+        "segment": "Lost",
+        "n_customers": 1,
+        "total_monetary": 5895.0,
+        "avg_recency": 36.0,
+        "avg_frequency": 2.0
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "kmeans",
+    "k": 4,
+    "inertia": 1.274269151552558,
+    "n_customers_clustered": 7,
+    "days_window": 90
+  },
+  "notes": "Segmented 7 customers into 4 clusters using standardized RFM features over last 90 days. Segment stamped on each res.partner via x_ai_segment field.",
+  "n_rows": 7
+}

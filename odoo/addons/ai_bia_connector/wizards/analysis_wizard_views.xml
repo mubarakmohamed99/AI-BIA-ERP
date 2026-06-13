@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_ai_bia_analysis_wizard_form" model="ir.ui.view">
+        <field name="name">ai.bia.analysis.wizard.form</field>
+        <field name="model">ai.bia.analysis.wizard</field>
+        <field name="arch" type="xml">
+            <form string="New AI BIA Analysis">
+                <sheet>
+                    <div class="oe_title">
+                        <h1>New Analysis</h1>
+                        <p class="text-muted">
+                            Pick the source app, the object/tab, and the analysis. Press <b>Run</b>.
+                        </p>
+                    </div>
+
+                    <!-- ============================================================ -->
+                    <!-- Row 1: App | Object | Analysis  — forced horizontal flexbox  -->
+                    <!-- ============================================================ -->
+                    <div style="display: flex; gap: 18px; align-items: flex-end; margin-top: 12px; flex-wrap: nowrap;">
+                        <div style="flex: 1; min-width: 0;">
+                            <label for="app" string="App" class="o_form_label" style="display:block;"/>
+                            <field name="app" nolabel="1" class="w-100"/>
+                        </div>
+                        <div style="flex: 1; min-width: 0;">
+                            <label for="object" string="Object / Tab" class="o_form_label" style="display:block;"/>
+                            <field name="object" nolabel="1" class="w-100"/>
+                        </div>
+                        <div style="flex: 1.5; min-width: 0;">
+                            <label for="analysis" string="Analysis" class="o_form_label" style="display:block;"/>
+                            <field name="analysis" nolabel="1" class="w-100"/>
+                        </div>
+                    </div>
+
+                    <!-- Algorithm + Description hidden — kept on the model so the
+                         API still carries them, but not surfaced to the user. -->
+                    <field name="algorithm" invisible="1"/>
+                    <field name="description" invisible="1"/>
+                    <field name="params_json" invisible="1"/>
+                </sheet>
+                <footer>
+                    <button name="action_run" type="object"
+                            string="Run Analysis" class="btn-primary"/>
+                    <button special="cancel" string="Cancel" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_ai_bia_analysis_wizard" model="ir.actions.act_window">
+        <field name="name">New Analysis</field>
+        <field name="res_model">ai.bia.analysis.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{'dialog_size': 'large'}</field>
+    </record>
+
+</odoo>

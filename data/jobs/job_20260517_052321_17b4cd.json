@@ -1,0 +1,323 @@
+{
+  "job_id": "job_20260517_052321_17b4cd",
+  "app": "mrp",
+  "object": "equipment",
+  "analysis": "failure_risk",
+  "label": "Equipment Failure Risk",
+  "generated_at": "2026-05-17T05:23:21.276091",
+  "params": {
+    "n_machines": 25
+  },
+  "kpis": [
+    {
+      "label": "Machines inspected",
+      "value": 25
+    },
+    {
+      "label": "\ud83d\udd34 Critical (inspect today)",
+      "value": 0,
+      "delta": "0.0% of fleet"
+    },
+    {
+      "label": "\ud83d\udfe1 Warning (inspect this week)",
+      "value": 4,
+      "delta": "16.0%"
+    },
+    {
+      "label": "\ud83d\udfe2 Healthy",
+      "value": 21,
+      "delta": "84.0%"
+    },
+    {
+      "label": "Average failure risk",
+      "value": "25.1%"
+    },
+    {
+      "label": "Highest-risk machine",
+      "value": "M-011",
+      "delta": "48.6% risk"
+    }
+  ],
+  "table": [
+    {
+      "Machine": "M-011",
+      "Air Temp (K)": 298.6,
+      "Process Temp (K)": 309.6,
+      "Rotation (rpm)": 1511.0,
+      "Torque (Nm)": 48.2,
+      "Tool Wear (min)": 241,
+      "Failure Risk %": 48.6,
+      "Status": "Warning"
+    },
+    {
+      "Machine": "M-025",
+      "Air Temp (K)": 293.1,
+      "Process Temp (K)": 304.4,
+      "Rotation (rpm)": 1551.0,
+      "Torque (Nm)": 44.0,
+      "Tool Wear (min)": 230,
+      "Failure Risk %": 48.3,
+      "Status": "Warning"
+    },
+    {
+      "Machine": "M-006",
+      "Air Temp (K)": 299.4,
+      "Process Temp (K)": 312.6,
+      "Rotation (rpm)": 1286.0,
+      "Torque (Nm)": 49.3,
+      "Tool Wear (min)": 158,
+      "Failure Risk %": 46.3,
+      "Status": "Warning"
+    },
+    {
+      "Machine": "M-004",
+      "Air Temp (K)": 295.9,
+      "Process Temp (K)": 306.2,
+      "Rotation (rpm)": 1400.0,
+      "Torque (Nm)": 38.7,
+      "Tool Wear (min)": 216,
+      "Failure Risk %": 41.1,
+      "Status": "Warning"
+    },
+    {
+      "Machine": "M-016",
+      "Air Temp (K)": 299.7,
+      "Process Temp (K)": 307.9,
+      "Rotation (rpm)": 1407.0,
+      "Torque (Nm)": 50.5,
+      "Tool Wear (min)": 249,
+      "Failure Risk %": 39.8,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-023",
+      "Air Temp (K)": 301.1,
+      "Process Temp (K)": 310.3,
+      "Rotation (rpm)": 1338.0,
+      "Torque (Nm)": 40.4,
+      "Tool Wear (min)": 224,
+      "Failure Risk %": 36.8,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-003",
+      "Air Temp (K)": 299.2,
+      "Process Temp (K)": 308.5,
+      "Rotation (rpm)": 1646.0,
+      "Torque (Nm)": 22.2,
+      "Tool Wear (min)": 220,
+      "Failure Risk %": 36.7,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-015",
+      "Air Temp (K)": 297.5,
+      "Process Temp (K)": 307.7,
+      "Rotation (rpm)": 1540.0,
+      "Torque (Nm)": 45.6,
+      "Tool Wear (min)": 189,
+      "Failure Risk %": 36.2,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-013",
+      "Air Temp (K)": 297.0,
+      "Process Temp (K)": 304.6,
+      "Rotation (rpm)": 1304.0,
+      "Torque (Nm)": 40.0,
+      "Tool Wear (min)": 218,
+      "Failure Risk %": 34.9,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-008",
+      "Air Temp (K)": 299.7,
+      "Process Temp (K)": 309.1,
+      "Rotation (rpm)": 1496.0,
+      "Torque (Nm)": 20.4,
+      "Tool Wear (min)": 202,
+      "Failure Risk %": 34.3,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-009",
+      "Air Temp (K)": 299.2,
+      "Process Temp (K)": 312.3,
+      "Rotation (rpm)": 1250.0,
+      "Torque (Nm)": 25.7,
+      "Tool Wear (min)": 67,
+      "Failure Risk %": 31.2,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-010",
+      "Air Temp (K)": 299.1,
+      "Process Temp (K)": 310.1,
+      "Rotation (rpm)": 1437.0,
+      "Torque (Nm)": 50.6,
+      "Tool Wear (min)": 85,
+      "Failure Risk %": 23.6,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-012",
+      "Air Temp (K)": 299.6,
+      "Process Temp (K)": 308.8,
+      "Rotation (rpm)": 1555.0,
+      "Torque (Nm)": 32.3,
+      "Tool Wear (min)": 135,
+      "Failure Risk %": 22.6,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-002",
+      "Air Temp (K)": 300.1,
+      "Process Temp (K)": 309.9,
+      "Rotation (rpm)": 1336.0,
+      "Torque (Nm)": 35.9,
+      "Tool Wear (min)": 107,
+      "Failure Risk %": 21.1,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-024",
+      "Air Temp (K)": 300.5,
+      "Process Temp (K)": 311.4,
+      "Rotation (rpm)": 1650.0,
+      "Torque (Nm)": 22.9,
+      "Tool Wear (min)": 64,
+      "Failure Risk %": 19.7,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-005",
+      "Air Temp (K)": 300.3,
+      "Process Temp (K)": 310.6,
+      "Rotation (rpm)": 1676.0,
+      "Torque (Nm)": 34.7,
+      "Tool Wear (min)": 79,
+      "Failure Risk %": 19.1,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-021",
+      "Air Temp (K)": 298.5,
+      "Process Temp (K)": 308.7,
+      "Rotation (rpm)": 1745.0,
+      "Torque (Nm)": 13.0,
+      "Tool Wear (min)": 77,
+      "Failure Risk %": 18.3,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-020",
+      "Air Temp (K)": 298.0,
+      "Process Temp (K)": 307.8,
+      "Rotation (rpm)": 1551.0,
+      "Torque (Nm)": 52.7,
+      "Tool Wear (min)": 64,
+      "Failure Risk %": 14.2,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-018",
+      "Air Temp (K)": 297.9,
+      "Process Temp (K)": 307.8,
+      "Rotation (rpm)": 1652.0,
+      "Torque (Nm)": 38.9,
+      "Tool Wear (min)": 60,
+      "Failure Risk %": 14.1,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-014",
+      "Air Temp (K)": 298.2,
+      "Process Temp (K)": 308.4,
+      "Rotation (rpm)": 1279.0,
+      "Torque (Nm)": 45.3,
+      "Tool Wear (min)": 49,
+      "Failure Risk %": 13.8,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-022",
+      "Air Temp (K)": 297.9,
+      "Process Temp (K)": 308.0,
+      "Rotation (rpm)": 1440.0,
+      "Torque (Nm)": 38.3,
+      "Tool Wear (min)": 18,
+      "Failure Risk %": 8.4,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-001",
+      "Air Temp (K)": 299.2,
+      "Process Temp (K)": 306.4,
+      "Rotation (rpm)": 1564.0,
+      "Torque (Nm)": 50.8,
+      "Tool Wear (min)": 39,
+      "Failure Risk %": 6.2,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-019",
+      "Air Temp (K)": 296.9,
+      "Process Temp (K)": 305.5,
+      "Rotation (rpm)": 1170.0,
+      "Torque (Nm)": 36.9,
+      "Tool Wear (min)": 36,
+      "Failure Risk %": 5.8,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-007",
+      "Air Temp (K)": 297.4,
+      "Process Temp (K)": 305.8,
+      "Rotation (rpm)": 1683.0,
+      "Torque (Nm)": 42.3,
+      "Tool Wear (min)": 21,
+      "Failure Risk %": 3.4,
+      "Status": "Healthy"
+    },
+    {
+      "Machine": "M-017",
+      "Air Temp (K)": 298.6,
+      "Process Temp (K)": 307.6,
+      "Rotation (rpm)": 1547.0,
+      "Torque (Nm)": 43.1,
+      "Tool Wear (min)": 19,
+      "Failure Risk %": 3.0,
+      "Status": "Healthy"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "Status",
+    "y": "n_machines",
+    "title": "Machine condition \u2014 25 machines",
+    "data": [
+      {
+        "Status": "Warning",
+        "n_machines": 4
+      },
+      {
+        "Status": "Healthy",
+        "n_machines": 21
+      }
+    ]
+  },
+  "model_metrics": {
+    "n_machines": 25,
+    "n_critical": 0,
+    "n_warning": 4,
+    "n_healthy": 21,
+    "pct_critical": 0.0,
+    "pct_warning": 16.0,
+    "pct_healthy": 84.0,
+    "avg_failure_risk": 25.1,
+    "highest_risk_machine": "M-011",
+    "highest_risk_value": 48.6
+  },
+  "notes": "### Maintenance overview\n\nWe assessed **25 production machines** from current sensor readings (temperature, rotation, torque, tool wear). Average failure risk across the fleet is **25.1%**.\n\n### Action plan\n- \ud83d\udfe1 **4 machine(s) at WARNING level** (16.0%). Schedule inspection **within 7 days**. These are not in failure mode yet but are trending toward it.\n\n### What we look at\nEach machine's risk score combines four physical signals: **tool wear** (the strongest predictor), **temperature delta** between process and ambient (overheating), **torque deviation** from normal range, and **rotation speed** outliers.",
+  "n_rows": 25
+}

@@ -1,0 +1,24 @@
+{
+  "job_id": "job_20260529_072951_2dc66b",
+  "app": "inventory",
+  "object": "products",
+  "analysis": "demand_forecast",
+  "label": "Stock Health + Demand Forecast",
+  "generated_at": "2026-05-29T07:29:51.028032",
+  "params": {
+    "days_window": 1
+  },
+  "kpis": [
+    {
+      "label": "Products tracked",
+      "value": 0
+    }
+  ],
+  "table": [],
+  "chart_spec": {},
+  "model_metrics": {},
+  "model_demo": null,
+  "business_summary": null,
+  "notes": "No inventory or sales activity recorded in the last **1 days**. Receive some stock or ring up some sales in Odoo and re-run.",
+  "n_rows": 0
+}

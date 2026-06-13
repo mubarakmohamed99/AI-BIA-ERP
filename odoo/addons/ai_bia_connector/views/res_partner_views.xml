@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_res_partner_form_ai_bia" model="ir.ui.view">
+        <field name="name">res.partner.form.ai.bia</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='internal_notes']" position="after">
+                <page string="AI BIA Insights" name="ai_bia_page">
+                    <group>
+                        <group string="RFM Segmentation">
+                            <field name="x_ai_segment" readonly="1"/>
+                            <field name="x_ai_recency_days" readonly="1"/>
+                            <field name="x_ai_frequency" readonly="1"/>
+                            <field name="x_ai_monetary" readonly="1"/>
+                        </group>
+                    </group>
+                    <p class="text-muted">
+                        These fields are populated automatically by the
+                        <b>CRM → Customers → RFM Segmentation</b> analysis
+                        run from the AI BIA → New Analysis menu.
+                    </p>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

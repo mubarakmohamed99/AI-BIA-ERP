@@ -1,0 +1,36 @@
+<svg viewBox="0 0 760 540" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <text x="380" y="28" text-anchor="middle" font-size="13" font-weight="500" fill="#111827">Stakeholder map, AI-Powered BIA ERP project</text>
+  <rect x="120" y="60" width="580" height="420" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="120" y1="270" x2="700" y2="270" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="410" y1="60" x2="410" y2="480" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="265" y="78" text-anchor="middle" font-size="11" font-weight="500" fill="#534AB7">Keep informed (high interest, low influence)</text>
+  <text x="555" y="78" text-anchor="middle" font-size="11" font-weight="500" fill="#0F6E56">Manage closely (high interest, high influence)</text>
+  <text x="265" y="476" text-anchor="middle" font-size="11" font-weight="500" fill="#6B7280">Monitor (low interest, low influence)</text>
+  <text x="555" y="476" text-anchor="middle" font-size="11" font-weight="500" fill="#854F0B">Keep satisfied (low interest, high influence)</text>
+  <text x="410" y="500" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Influence on project</text>
+  <text x="408" y="514" text-anchor="middle" font-size="11" fill="#6B7280">low                                                              high</text>
+  <text x="100" y="270" text-anchor="middle" font-size="12" font-weight="500" fill="#111827" transform="rotate(-90 100 270)">Interest in outcome</text>
+  <text x="116" y="270" text-anchor="middle" font-size="11" fill="#6B7280" transform="rotate(-90 116 270)">low                                                              high</text>
+  <circle cx="584.0" cy="93.6" r="9" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.6"/>
+  <text x="570.0" y="91.6" text-anchor="end" font-size="12" font-weight="500" fill="#085041">SMB business owner</text>
+  <text x="570.0" y="105.6" text-anchor="end" font-size="10" fill="#085041">Wants weekly decisions</text>
+  <circle cx="439.0" cy="186.0" r="9" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.6"/>
+  <text x="453.0" y="184.0" text-anchor="start" font-size="12" font-weight="500" fill="#085041">Operations user</text>
+  <text x="453.0" y="198.0" text-anchor="start" font-size="10" fill="#085041">Enters POS, leads, stock</text>
+  <circle cx="613.0" cy="123.0" r="9" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.6"/>
+  <text x="599.0" y="121.0" text-anchor="end" font-size="12" font-weight="500" fill="#085041">Developer / researcher</text>
+  <text x="599.0" y="135.0" text-anchor="end" font-size="10" fill="#085041">Builds and trains models</text>
+  <circle cx="555.0" cy="249.0" r="9" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.6"/>
+  <text x="541.0" y="247.0" text-anchor="end" font-size="12" font-weight="500" fill="#085041">Supervisor</text>
+  <text x="541.0" y="261.0" text-anchor="end" font-size="10" fill="#085041">Approves scope and quality</text>
+  <circle cx="584.0" cy="312.0" r="9" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.6"/>
+  <text x="570.0" y="310.0" text-anchor="end" font-size="12" font-weight="500" fill="#633806">Examination panel</text>
+  <text x="570.0" y="324.0" text-anchor="end" font-size="10" fill="#633806">Evaluates defence and grade</text>
+  <circle cx="294.0" cy="375.0" r="9" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.6"/>
+  <text x="308.0" y="373.0" text-anchor="start" font-size="12" font-weight="500" fill="#2C2C2A">Odoo community</text>
+  <text x="308.0" y="387.0" text-anchor="start" font-size="10" fill="#2C2C2A">Provides ERP platform</text>
+  <circle cx="265.0" cy="144.0" r="9" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.6"/>
+  <text x="279.0" y="142.0" text-anchor="start" font-size="12" font-weight="500" fill="#3C3489">Future user (SMB)</text>
+  <text x="279.0" y="156.0" text-anchor="start" font-size="10" fill="#3C3489">Adopts system later</text>
+  <text x="380" y="530" text-anchor="middle" font-size="11" font-style="italic" fill="#6B7280">Stakeholder map derived from project scoping interviews and observation</text>
+</svg>

@@ -1,0 +1,755 @@
+{
+  "job_id": "job_20260516_125418_6356d1",
+  "app": "crm",
+  "object": "leads",
+  "analysis": "win_probability",
+  "label": "CRM Lead Win-Probability",
+  "generated_at": "2026-05-16T12:54:18.632125",
+  "params": {
+    "top_n": 50
+  },
+  "kpis": [
+    {
+      "label": "Total leads analysed",
+      "value": 46,
+      "delta": "last 365 days"
+    },
+    {
+      "label": "High probability (\u226570%)",
+      "value": 5,
+      "delta": "10.9% of leads"
+    },
+    {
+      "label": "Medium probability (40\u201370%)",
+      "value": 25,
+      "delta": "54.3% of leads"
+    },
+    {
+      "label": "Low probability (<40%)",
+      "value": 16,
+      "delta": "34.8% of leads"
+    },
+    {
+      "label": "Average win probability",
+      "value": "47.5%"
+    },
+    {
+      "label": "Pipeline value (high-prob)",
+      "value": "$788,474,809,166",
+      "delta": "100.0% of total pipeline"
+    },
+    {
+      "label": "Total pipeline",
+      "value": "$788,475,523,910"
+    },
+    {
+      "label": "Model AUC (training benchmark)",
+      "value": "0.922",
+      "delta": "Kaggle Online Shoppers"
+    }
+  ],
+  "table": [
+    {
+      "lead_id": 48,
+      "name": "YYYYYYYYYYYYY",
+      "stage_name": {
+        "en_US": "Won"
+      },
+      "expected_revenue": 787887888788.0,
+      "probability": 90.0,
+      "age_days": 0,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 78.0,
+      "band": "high"
+    },
+    {
+      "lead_id": 27,
+      "name": "Interest in your products",
+      "stage_name": {
+        "en_US": "Won"
+      },
+      "expected_revenue": 2000.0,
+      "probability": 100.0,
+      "age_days": 10,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 77.8,
+      "band": "high"
+    },
+    {
+      "lead_id": 23,
+      "name": "Access to Online Catalog",
+      "stage_name": {
+        "en_US": "Won"
+      },
+      "expected_revenue": 2000.0,
+      "probability": 100.0,
+      "age_days": 16,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 76.4,
+      "band": "high"
+    },
+    {
+      "lead_id": 20,
+      "name": "Distributor Contract",
+      "stage_name": {
+        "en_US": "Won"
+      },
+      "expected_revenue": 19800.0,
+      "probability": 100.0,
+      "age_days": 16,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 76.4,
+      "band": "high"
+    },
+    {
+      "lead_id": 45,
+      "name": "SJHFKSDJHSK",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 586896578.0,
+      "probability": 71.62,
+      "age_days": 0,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 74.3,
+      "band": "high"
+    },
+    {
+      "lead_id": 19,
+      "name": "Customizable Desk",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 15000.0,
+      "probability": 65.5,
+      "age_days": 16,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 69.5,
+      "band": "medium"
+    },
+    {
+      "lead_id": 24,
+      "name": "Need 20 Desks",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 60000.0,
+      "probability": 90.0,
+      "age_days": 16,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 64.4,
+      "band": "medium"
+    },
+    {
+      "lead_id": 17,
+      "name": "Balmer Inc: Potential Distributor",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 1000.0,
+      "probability": 35.0,
+      "age_days": 12,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 64.3,
+      "band": "medium"
+    },
+    {
+      "lead_id": 15,
+      "name": "Info about services",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 25000.0,
+      "probability": 30.0,
+      "age_days": 10,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 63.8,
+      "band": "medium"
+    },
+    {
+      "lead_id": 22,
+      "name": "5 VP Chairs",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 5600.0,
+      "probability": 30.0,
+      "age_days": 17,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 62.2,
+      "band": "medium"
+    },
+    {
+      "lead_id": 18,
+      "name": "DeltaPC: 10 Computer Desks",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 35000.0,
+      "probability": 25.0,
+      "age_days": 16,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 61.4,
+      "band": "medium"
+    },
+    {
+      "lead_id": 34,
+      "name": "Need info about pricing",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 28443.0,
+      "probability": 80.0,
+      "age_days": 27,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 60.0,
+      "band": "medium"
+    },
+    {
+      "lead_id": 25,
+      "name": "Modern Open Space",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 4500.0,
+      "probability": 60.0,
+      "age_days": 10,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 59.8,
+      "band": "medium"
+    },
+    {
+      "lead_id": 41,
+      "name": "Need a price: urgent",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 4482.0,
+      "probability": 90.0,
+      "age_days": 41,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 58.9,
+      "band": "medium"
+    },
+    {
+      "lead_id": 21,
+      "name": "Office Design and Architecture",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 9000.0,
+      "probability": 1.84,
+      "age_days": 10,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 58.1,
+      "band": "medium"
+    },
+    {
+      "lead_id": 14,
+      "name": "Office Design Project",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 24000.0,
+      "probability": 0.0,
+      "age_days": 10,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 57.8,
+      "band": "medium"
+    },
+    {
+      "lead_id": 28,
+      "name": "Furnish a 60m\u00b2 office",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 7500.0,
+      "probability": 0.0,
+      "age_days": 10,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 57.8,
+      "band": "medium"
+    },
+    {
+      "lead_id": 16,
+      "name": "Global Solutions: Furnitures",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 3800.0,
+      "probability": 0.0,
+      "age_days": 11,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 57.6,
+      "band": "medium"
+    },
+    {
+      "lead_id": 26,
+      "name": "Open Space Design",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 11000.0,
+      "probability": 0.0,
+      "age_days": 15,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 56.7,
+      "band": "medium"
+    },
+    {
+      "lead_id": 37,
+      "name": "Design New Shelves",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 54587.0,
+      "probability": 81.0,
+      "age_days": 54,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 54.2,
+      "band": "medium"
+    },
+    {
+      "lead_id": 31,
+      "name": "Devis pour 150 tapis",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 40000.0,
+      "probability": 10.0,
+      "age_days": 39,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 53.3,
+      "band": "medium"
+    },
+    {
+      "lead_id": 13,
+      "name": "Quote for 12 Tables",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 40000.0,
+      "probability": 10.0,
+      "age_days": 10,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 49.8,
+      "band": "medium"
+    },
+    {
+      "lead_id": 42,
+      "name": "Furnitures for new location",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 22500.0,
+      "probability": 20.0,
+      "age_days": 27,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 48.0,
+      "band": "medium"
+    },
+    {
+      "lead_id": 33,
+      "name": "Recurring delivery contract",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 36221.0,
+      "probability": 20.0,
+      "age_days": 39,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 45.3,
+      "band": "medium"
+    },
+    {
+      "lead_id": 35,
+      "name": "Trelian New Offices",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 88715.0,
+      "probability": 12.0,
+      "age_days": 33,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 45.1,
+      "band": "medium"
+    },
+    {
+      "lead_id": 40,
+      "name": "Custom Desks (100 pieces)",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 9987.0,
+      "probability": 20.0,
+      "age_days": 46,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 43.8,
+      "band": "medium"
+    },
+    {
+      "lead_id": 36,
+      "name": "Branded Furniture",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 7784.0,
+      "probability": 20.0,
+      "age_days": 49,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 43.1,
+      "band": "medium"
+    },
+    {
+      "lead_id": 38,
+      "name": "Office chairs",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 5474.0,
+      "probability": 20.0,
+      "age_days": 57,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 41.3,
+      "band": "medium"
+    },
+    {
+      "lead_id": 44,
+      "name": "Quote for 35 windows",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 41421.0,
+      "probability": 20.0,
+      "age_days": 61,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 40.4,
+      "band": "medium"
+    },
+    {
+      "lead_id": 43,
+      "name": "Modernize old offices",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 99755.0,
+      "probability": 20.0,
+      "age_days": 61,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 40.4,
+      "band": "medium"
+    },
+    {
+      "lead_id": 32,
+      "name": "Quote for 600 Chairs",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 22500.0,
+      "probability": 20.0,
+      "age_days": 70,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 38.4,
+      "band": "low"
+    },
+    {
+      "lead_id": 3,
+      "name": "Pricing for 25 desks",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 50.0,
+      "age_days": 11,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 37.6,
+      "band": "low"
+    },
+    {
+      "lead_id": 5,
+      "name": "Quotation for 50 Chairs",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 50.0,
+      "age_days": 13,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 37.1,
+      "band": "low"
+    },
+    {
+      "lead_id": 2,
+      "name": "Design Software",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 50.0,
+      "age_days": 17,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 36.2,
+      "band": "low"
+    },
+    {
+      "lead_id": 39,
+      "name": "Cleaning subscription",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 11475.0,
+      "probability": 25.0,
+      "age_days": 89,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 35.2,
+      "band": "low"
+    },
+    {
+      "lead_id": 10,
+      "name": "Design Software Info",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 50.0,
+      "age_days": 11,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 27.6,
+      "band": "low"
+    },
+    {
+      "lead_id": 4,
+      "name": "Campbell: Chairs",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 50.0,
+      "age_days": 11,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 27.6,
+      "band": "low"
+    },
+    {
+      "lead_id": 6,
+      "name": "Opensides: Need Info",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 50.0,
+      "age_days": 14,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 26.9,
+      "band": "low"
+    },
+    {
+      "lead_id": 11,
+      "name": "Estimation for Office Furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 0.0,
+      "age_days": 14,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 26.9,
+      "band": "low"
+    },
+    {
+      "lead_id": 12,
+      "name": "Quotation for 100 Desks",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 0.0,
+      "age_days": 17,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 26.2,
+      "band": "low"
+    },
+    {
+      "lead_id": 8,
+      "name": "Product Catalog",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 50.0,
+      "age_days": 17,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 26.2,
+      "band": "low"
+    },
+    {
+      "lead_id": 1,
+      "name": "Club Office Furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 0.0,
+      "age_days": 17,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 26.2,
+      "band": "low"
+    },
+    {
+      "lead_id": 29,
+      "name": "Club Office More Desks",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 0.0,
+      "probability": 5.27,
+      "age_days": 39,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 22.4,
+      "band": "low"
+    },
+    {
+      "lead_id": 7,
+      "name": "Gardner: Desks Replacement",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 10.73,
+      "age_days": 14,
+      "has_email": 0,
+      "has_phone": 1,
+      "win_probability_pct": 19.0,
+      "band": "low"
+    },
+    {
+      "lead_id": 9,
+      "name": "Reseller: Office furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 0.0,
+      "age_days": 13,
+      "has_email": 1,
+      "has_phone": 0,
+      "win_probability_pct": 17.1,
+      "band": "low"
+    },
+    {
+      "lead_id": 30,
+      "name": "Acadia College Furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "probability": 5.27,
+      "age_days": 70,
+      "has_email": 1,
+      "has_phone": 1,
+      "win_probability_pct": 15.5,
+      "band": "low"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "band",
+    "y": "n_leads",
+    "title": "CRM Lead Probability Bands \u2014 46 Odoo leads",
+    "data": [
+      {
+        "band": "high",
+        "n_leads": 5,
+        "pct": 10.9,
+        "total_revenue": 788474809166.0,
+        "avg_prob": 0.7659813333333334
+      },
+      {
+        "band": "medium",
+        "n_leads": 25,
+        "pct": 54.3,
+        "total_revenue": 680769.0,
+        "avg_prob": 0.5428716444444445
+      },
+      {
+        "band": "low",
+        "n_leads": 16,
+        "pct": 34.8,
+        "total_revenue": 33975.0,
+        "avg_prob": 0.2788393055555556
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "XGBoost feature-importance composite",
+    "trained_model": "ml\\_artifacts\\v1\\crm_xgboost.pkl",
+    "benchmark_auc": 0.9223226577966255,
+    "benchmark_dataset": "Kaggle Online Shoppers Intention (12,330 sessions)",
+    "n_leads_analysed": 46,
+    "days_window": 365,
+    "band_breakdown": {
+      "high": {
+        "n": 5,
+        "pct": 10.9
+      },
+      "medium": {
+        "n": 25,
+        "pct": 54.3
+      },
+      "low": {
+        "n": 16,
+        "pct": 34.8
+      }
+    },
+    "pipeline": {
+      "total": 788475523910.0,
+      "high_band": 788474809166.0,
+      "high_band_pct": 100.0
+    }
+  },
+  "notes": "Scored 46 CRM leads from your Odoo database (last 365 days).\n\n**Band breakdown:**\n- 5 high-probability leads (10.9%). These deserve immediate follow-up \u2014 they have strong revenue potential, complete contact info, and recent activity.\n- 25 medium-probability leads (54.3%). Nurture candidates \u2014 schedule a follow-up email/call this week.\n- 16 low-probability leads (34.8%). Either disqualify, or run a re-engagement campaign before letting them age out.\n\n**Pipeline insight:**\n- Total open pipeline value: $788,475,523,910\n- High-probability leads account for $788,474,809,166 (100.0% of pipeline).\n- Average win-probability across all leads: 47.5%\n\n**How the score is computed:**\n- Composite scoring informed by the XGBoost classifier's feature importances learned during Kaggle benchmark training (AUC = 0.922 on Online Shoppers).\n- Applied to Odoo-native features: contact completeness (email/phone), log-scaled expected revenue, manual salesperson probability, lead age.",
+  "n_rows": 46
+}

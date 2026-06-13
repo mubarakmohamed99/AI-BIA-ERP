@@ -1,0 +1,6 @@
+INFO:     Started server process [14636]
+INFO:     Waiting for application startup.
+INFO:middleware:Starting middleware against Odoo at http://localhost:8069/bia_dev
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+WARNING:middleware.services.ml_orchestrator:Model not found at ml\_artifacts\v1\crm_xgboost.pkl. Train it first with `python -m ml.crm_xgboost.train`. — falling back to heuristic

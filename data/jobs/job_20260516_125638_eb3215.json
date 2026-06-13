@@ -1,0 +1,358 @@
+{
+  "job_id": "job_20260516_125638_eb3215",
+  "app": "mrp",
+  "object": "equipment",
+  "analysis": "failure_risk",
+  "label": "Equipment Failure Risk",
+  "generated_at": "2026-05-16T12:56:38.923277",
+  "params": {
+    "n_machines": 25
+  },
+  "kpis": [
+    {
+      "label": "Machines analyzed",
+      "value": 25
+    },
+    {
+      "label": "Predicted failures (threshold \u2265 50%)",
+      "value": 0
+    },
+    {
+      "label": "High risk",
+      "value": 0,
+      "delta": "\u2265 60% probability"
+    },
+    {
+      "label": "Medium risk",
+      "value": 4,
+      "delta": "30-60% probability"
+    },
+    {
+      "label": "Low risk",
+      "value": 21,
+      "delta": "< 30% probability"
+    },
+    {
+      "label": "Average failure probability",
+      "value": "9.17%"
+    },
+    {
+      "label": "ML engine",
+      "value": "Random Forest (AI4I 2020)"
+    }
+  ],
+  "table": [
+    {
+      "machine_id": "M-021",
+      "Air temperature [K]": 298.5162843610367,
+      "Process temperature [K]": 308.6595089022409,
+      "Rotational speed [rpm]": 1744.9293935071464,
+      "Torque [Nm]": 12.98974869905755,
+      "Tool wear [min]": 77,
+      "failure_probability": 0.4569,
+      "predicted_failure": 0,
+      "risk_band": "Medium"
+    },
+    {
+      "machine_id": "M-016",
+      "Air temperature [K]": 299.6976924252693,
+      "Process temperature [K]": 307.8566643439024,
+      "Rotational speed [rpm]": 1406.6500766240397,
+      "Torque [Nm]": 50.5149063533722,
+      "Tool wear [min]": 249,
+      "failure_probability": 0.4539,
+      "predicted_failure": 0,
+      "risk_band": "Medium"
+    },
+    {
+      "machine_id": "M-011",
+      "Air temperature [K]": 298.5568444826316,
+      "Process temperature [K]": 309.55143954119603,
+      "Rotational speed [rpm]": 1510.8204557543088,
+      "Torque [Nm]": 48.15718020901416,
+      "Tool wear [min]": 241,
+      "failure_probability": 0.3745,
+      "predicted_failure": 0,
+      "risk_band": "Medium"
+    },
+    {
+      "machine_id": "M-003",
+      "Air temperature [K]": 299.1608741523668,
+      "Process temperature [K]": 308.5275885350022,
+      "Rotational speed [rpm]": 1646.330456757088,
+      "Torque [Nm]": 22.218180715333467,
+      "Tool wear [min]": 220,
+      "failure_probability": 0.3028,
+      "predicted_failure": 0,
+      "risk_band": "Medium"
+    },
+    {
+      "machine_id": "M-013",
+      "Air temperature [K]": 297.02709182599665,
+      "Process temperature [K]": 304.55497906971317,
+      "Rotational speed [rpm]": 1303.5623750118045,
+      "Torque [Nm]": 39.987414441192634,
+      "Tool wear [min]": 218,
+      "failure_probability": 0.2407,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-004",
+      "Air temperature [K]": 295.8936855367913,
+      "Process temperature [K]": 306.2141500330392,
+      "Rotational speed [rpm]": 1399.7119963065895,
+      "Torque [Nm]": 38.67987082346499,
+      "Tool wear [min]": 216,
+      "failure_probability": 0.1103,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-023",
+      "Air temperature [K]": 301.0881276287964,
+      "Process temperature [K]": 310.32869014132496,
+      "Rotational speed [rpm]": 1337.837083352486,
+      "Torque [Nm]": 40.39600124780872,
+      "Tool wear [min]": 224,
+      "failure_probability": 0.0795,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-008",
+      "Air temperature [K]": 299.6622362083927,
+      "Process temperature [K]": 309.0958286977022,
+      "Rotational speed [rpm]": 1495.987309076904,
+      "Torque [Nm]": 20.429809210778785,
+      "Tool wear [min]": 202,
+      "failure_probability": 0.0624,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-025",
+      "Air temperature [K]": 293.07767504206805,
+      "Process temperature [K]": 304.4144254734915,
+      "Rotational speed [rpm]": 1550.6893032416283,
+      "Torque [Nm]": 43.99376335765656,
+      "Tool wear [min]": 230,
+      "failure_probability": 0.0611,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-019",
+      "Air temperature [K]": 296.9361830752863,
+      "Process temperature [K]": 305.5190556406951,
+      "Rotational speed [rpm]": 1170.2425267298104,
+      "Torque [Nm]": 36.893823222545855,
+      "Tool wear [min]": 36,
+      "failure_probability": 0.051,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-009",
+      "Air temperature [K]": 299.22914479237215,
+      "Process temperature [K]": 312.29330220361066,
+      "Rotational speed [rpm]": 1250.2502219331168,
+      "Torque [Nm]": 25.6580430387616,
+      "Tool wear [min]": 67,
+      "failure_probability": 0.0357,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-010",
+      "Air temperature [K]": 299.08826499331104,
+      "Process temperature [K]": 310.0583194876138,
+      "Rotational speed [rpm]": 1437.2201056066303,
+      "Torque [Nm]": 50.605468439047065,
+      "Tool wear [min]": 85,
+      "failure_probability": 0.0205,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-002",
+      "Air temperature [K]": 300.1432362870023,
+      "Process temperature [K]": 309.8810781489196,
+      "Rotational speed [rpm]": 1336.3539545219387,
+      "Torque [Nm]": 35.857411479384645,
+      "Tool wear [min]": 107,
+      "failure_probability": 0.0141,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-014",
+      "Air temperature [K]": 298.1741801040139,
+      "Process temperature [K]": 308.42537722034797,
+      "Rotational speed [rpm]": 1278.5253905669615,
+      "Torque [Nm]": 45.34688264531423,
+      "Tool wear [min]": 49,
+      "failure_probability": 0.0073,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-020",
+      "Air temperature [K]": 297.98561551876224,
+      "Process temperature [K]": 307.83821056698395,
+      "Rotational speed [rpm]": 1550.8776233035235,
+      "Torque [Nm]": 52.668913606399016,
+      "Tool wear [min]": 64,
+      "failure_probability": 0.0072,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-024",
+      "Air temperature [K]": 300.5134486306116,
+      "Process temperature [K]": 311.40407073829033,
+      "Rotational speed [rpm]": 1650.4487654359186,
+      "Torque [Nm]": 22.895812469557747,
+      "Tool wear [min]": 64,
+      "failure_probability": 0.0058,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-001",
+      "Air temperature [K]": 299.1911683841296,
+      "Process temperature [K]": 306.3576485151781,
+      "Rotational speed [rpm]": 1564.1696609133128,
+      "Torque [Nm]": 50.75059684933073,
+      "Tool wear [min]": 39,
+      "failure_probability": 0.0047,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-006",
+      "Air temperature [K]": 299.39274914472804,
+      "Process temperature [K]": 312.56950727730464,
+      "Rotational speed [rpm]": 1285.6425166245112,
+      "Torque [Nm]": 49.30388586457089,
+      "Tool wear [min]": 158,
+      "failure_probability": 0.0025,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-007",
+      "Air temperature [K]": 297.42609352927946,
+      "Process temperature [K]": 305.75806238524103,
+      "Rotational speed [rpm]": 1682.8934406257563,
+      "Torque [Nm]": 42.323594180525845,
+      "Tool wear [min]": 21,
+      "failure_probability": 0.0023,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-005",
+      "Air temperature [K]": 300.31071173334624,
+      "Process temperature [K]": 310.6366946298801,
+      "Rotational speed [rpm]": 1675.832123657597,
+      "Torque [Nm]": 34.650062163865215,
+      "Tool wear [min]": 79,
+      "failure_probability": 0.0001,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-012",
+      "Air temperature [K]": 299.5934259732249,
+      "Process temperature [K]": 308.8224164156937,
+      "Rotational speed [rpm]": 1554.5582678328908,
+      "Torque [Nm]": 32.31707960909814,
+      "Tool wear [min]": 135,
+      "failure_probability": 0.0,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-015",
+      "Air temperature [K]": 297.53576137464006,
+      "Process temperature [K]": 307.69928250637236,
+      "Rotational speed [rpm]": 1539.9169065694161,
+      "Torque [Nm]": 45.620852030167335,
+      "Tool wear [min]": 189,
+      "failure_probability": 0.0,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-017",
+      "Air temperature [K]": 298.5794442149633,
+      "Process temperature [K]": 307.5546042222925,
+      "Rotational speed [rpm]": 1547.101122346045,
+      "Torque [Nm]": 43.077827526658744,
+      "Tool wear [min]": 19,
+      "failure_probability": 0.0,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-018",
+      "Air temperature [K]": 297.9150864980698,
+      "Process temperature [K]": 307.80702097847893,
+      "Rotational speed [rpm]": 1651.9039044956758,
+      "Torque [Nm]": 38.862059932378024,
+      "Tool wear [min]": 60,
+      "failure_probability": 0.0,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    },
+    {
+      "machine_id": "M-022",
+      "Air temperature [K]": 297.94879418940127,
+      "Process temperature [K]": 308.0021735449845,
+      "Rotational speed [rpm]": 1440.4946311259055,
+      "Torque [Nm]": 38.33613609890395,
+      "Tool wear [min]": 18,
+      "failure_probability": 0.0,
+      "predicted_failure": 0,
+      "risk_band": "Low"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "risk_band",
+    "y": "n_machines",
+    "title": "Machine failure-risk distribution",
+    "data": [
+      {
+        "risk_band": "Low",
+        "n_machines": 21
+      },
+      {
+        "risk_band": "Medium",
+        "n_machines": 4
+      },
+      {
+        "risk_band": "High",
+        "n_machines": 0
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "RandomForest (sklearn)",
+    "model_file": "ml\\_artifacts\\v1\\maintenance_rf.pkl",
+    "model_trained_metrics": {
+      "AUC": 0.971,
+      "Accuracy": 0.983,
+      "F1": 0.73
+    },
+    "dataset_for_inference": "Synthetic IoT readings matching AI4I 2020 schema",
+    "risk_threshold": 0.5,
+    "n_high": 0,
+    "n_medium": 4,
+    "n_low": 21,
+    "n_predicted_failures": 0
+  },
+  "notes": "Predicted failure risk for 25 machines using the trained Random Forest (test AUC 0.971). Top 0 high-risk machines should be scheduled for inspection within 72 hours per the literature recommendation. Inputs: Synthetic IoT readings matching AI4I 2020 schema.",
+  "n_rows": 25
+}

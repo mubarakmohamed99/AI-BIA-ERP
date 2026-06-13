@@ -1,0 +1,6 @@
+REPOSITORY       TAG       IMAGE ID       CREATED        SIZE
+odoo             18        b79d87a4ec1a   40 hours ago   3.08GB
+postgres         15        29342cb52157   2 weeks ago    627MB
+dpage/pgadmin4   latest    ff557f69d980   5 weeks ago    745MB
+<none>           <none>    98fe06b500b5   3 months ago   627MB
+postgres         latest    1090bc3a8ccf   3 months ago   643MB

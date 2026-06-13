@@ -1,0 +1,360 @@
+{
+  "job_id": "job_20260517_053853_68f895",
+  "app": "accounting",
+  "object": "cashflow",
+  "analysis": "forecast",
+  "label": "Cash-flow Forecast",
+  "generated_at": "2026-05-17T05:38:53.291873",
+  "params": {
+    "horizon_days": 14,
+    "history_days": 90
+  },
+  "kpis": [
+    {
+      "label": "Forecast horizon",
+      "value": "14 days"
+    },
+    {
+      "label": "Expected total inflows",
+      "value": "$137,837"
+    },
+    {
+      "label": "Expected total outflows",
+      "value": "$144,990"
+    },
+    {
+      "label": "Expected net position",
+      "value": "$-7,153",
+      "delta": "\u26a0 Negative"
+    },
+    {
+      "label": "Avg daily inflow",
+      "value": "$11,471"
+    },
+    {
+      "label": "Avg daily outflow",
+      "value": "$11,321"
+    },
+    {
+      "label": "Tightest day",
+      "value": "2026-05-31",
+      "delta": "$-7,153"
+    },
+    {
+      "label": "Best day",
+      "value": "2026-05-18",
+      "delta": "$11,250"
+    }
+  ],
+  "table": [
+    {
+      "Date": "2026-05-18",
+      "Inflow ($)": 20875.0,
+      "Outflow ($)": 9625.0,
+      "Net ($)": 11250.0,
+      "Cumulative ($)": 11250.0
+    },
+    {
+      "Date": "2026-05-19",
+      "Inflow ($)": 10857.04,
+      "Outflow ($)": 13916.67,
+      "Net ($)": -3059.63,
+      "Cumulative ($)": 8190.37
+    },
+    {
+      "Date": "2026-05-20",
+      "Inflow ($)": 215.36,
+      "Outflow ($)": 7.5,
+      "Net ($)": 207.86,
+      "Cumulative ($)": 8398.23
+    },
+    {
+      "Date": "2026-05-21",
+      "Inflow ($)": 0.0,
+      "Outflow ($)": 11750.0,
+      "Net ($)": -11750.0,
+      "Cumulative ($)": -3351.77
+    },
+    {
+      "Date": "2026-05-22",
+      "Inflow ($)": 15875.0,
+      "Outflow ($)": 10000.0,
+      "Net ($)": 5875.0,
+      "Cumulative ($)": 2523.23
+    },
+    {
+      "Date": "2026-05-23",
+      "Inflow ($)": 11471.14,
+      "Outflow ($)": 11320.91,
+      "Net ($)": 150.23,
+      "Cumulative ($)": 2673.46
+    },
+    {
+      "Date": "2026-05-24",
+      "Inflow ($)": 9625.0,
+      "Outflow ($)": 15875.0,
+      "Net ($)": -6250.0,
+      "Cumulative ($)": -3576.54
+    },
+    {
+      "Date": "2026-05-25",
+      "Inflow ($)": 20875.0,
+      "Outflow ($)": 9625.0,
+      "Net ($)": 11250.0,
+      "Cumulative ($)": 7673.46
+    },
+    {
+      "Date": "2026-05-26",
+      "Inflow ($)": 10857.04,
+      "Outflow ($)": 13916.67,
+      "Net ($)": -3059.63,
+      "Cumulative ($)": 4613.83
+    },
+    {
+      "Date": "2026-05-27",
+      "Inflow ($)": 215.36,
+      "Outflow ($)": 7.5,
+      "Net ($)": 207.86,
+      "Cumulative ($)": 4821.69
+    },
+    {
+      "Date": "2026-05-28",
+      "Inflow ($)": 0.0,
+      "Outflow ($)": 11750.0,
+      "Net ($)": -11750.0,
+      "Cumulative ($)": -6928.31
+    },
+    {
+      "Date": "2026-05-29",
+      "Inflow ($)": 15875.0,
+      "Outflow ($)": 10000.0,
+      "Net ($)": 5875.0,
+      "Cumulative ($)": -1053.31
+    },
+    {
+      "Date": "2026-05-30",
+      "Inflow ($)": 11471.14,
+      "Outflow ($)": 11320.91,
+      "Net ($)": 150.23,
+      "Cumulative ($)": -903.08
+    },
+    {
+      "Date": "2026-05-31",
+      "Inflow ($)": 9625.0,
+      "Outflow ($)": 15875.0,
+      "Net ($)": -6250.0,
+      "Cumulative ($)": -7153.08
+    }
+  ],
+  "chart_spec": {
+    "type": "line",
+    "x": "date",
+    "y": "net",
+    "color": "kind",
+    "title": "Daily net cash-flow \u2014 last 30 days actual + next 14 forecast",
+    "data": [
+      {
+        "date": "2026-04-02",
+        "inflow": 0.0,
+        "outflow": 11750.0,
+        "net": -11750.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-04-03",
+        "inflow": 0.0,
+        "outflow": 20000.0,
+        "net": -20000.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-04-21",
+        "inflow": 31750.0,
+        "outflow": 0.0,
+        "net": 31750.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-04-26",
+        "inflow": 0.0,
+        "outflow": 31750.0,
+        "net": -31750.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-01",
+        "inflow": 31750.0,
+        "outflow": 0.0,
+        "net": 31750.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-03",
+        "inflow": 19250.0,
+        "outflow": 0.0,
+        "net": 19250.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-04",
+        "inflow": 41750.0,
+        "outflow": 19250.0,
+        "net": 22500.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-05",
+        "inflow": 0.0,
+        "outflow": 41750.0,
+        "net": -41750.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-06",
+        "inflow": 30.0,
+        "outflow": 30.0,
+        "net": 0.0,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-12",
+        "inflow": 821.11,
+        "outflow": 0.0,
+        "net": 821.11,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-13",
+        "inflow": 831.44,
+        "outflow": 0.0,
+        "net": 831.44,
+        "kind": "actual"
+      },
+      {
+        "date": "2026-05-18",
+        "inflow": 20875.0,
+        "outflow": 9625.0,
+        "net": 11250.0,
+        "kind": "forecast",
+        "cumulative_net": 11250.0
+      },
+      {
+        "date": "2026-05-19",
+        "inflow": 10857.04,
+        "outflow": 13916.67,
+        "net": -3059.63,
+        "kind": "forecast",
+        "cumulative_net": 8190.37
+      },
+      {
+        "date": "2026-05-20",
+        "inflow": 215.36,
+        "outflow": 7.5,
+        "net": 207.86,
+        "kind": "forecast",
+        "cumulative_net": 8398.23
+      },
+      {
+        "date": "2026-05-21",
+        "inflow": 0.0,
+        "outflow": 11750.0,
+        "net": -11750.0,
+        "kind": "forecast",
+        "cumulative_net": -3351.77
+      },
+      {
+        "date": "2026-05-22",
+        "inflow": 15875.0,
+        "outflow": 10000.0,
+        "net": 5875.0,
+        "kind": "forecast",
+        "cumulative_net": 2523.23
+      },
+      {
+        "date": "2026-05-23",
+        "inflow": 11471.14,
+        "outflow": 11320.91,
+        "net": 150.23,
+        "kind": "forecast",
+        "cumulative_net": 2673.46
+      },
+      {
+        "date": "2026-05-24",
+        "inflow": 9625.0,
+        "outflow": 15875.0,
+        "net": -6250.0,
+        "kind": "forecast",
+        "cumulative_net": -3576.54
+      },
+      {
+        "date": "2026-05-25",
+        "inflow": 20875.0,
+        "outflow": 9625.0,
+        "net": 11250.0,
+        "kind": "forecast",
+        "cumulative_net": 7673.46
+      },
+      {
+        "date": "2026-05-26",
+        "inflow": 10857.04,
+        "outflow": 13916.67,
+        "net": -3059.63,
+        "kind": "forecast",
+        "cumulative_net": 4613.83
+      },
+      {
+        "date": "2026-05-27",
+        "inflow": 215.36,
+        "outflow": 7.5,
+        "net": 207.86,
+        "kind": "forecast",
+        "cumulative_net": 4821.69
+      },
+      {
+        "date": "2026-05-28",
+        "inflow": 0.0,
+        "outflow": 11750.0,
+        "net": -11750.0,
+        "kind": "forecast",
+        "cumulative_net": -6928.31
+      },
+      {
+        "date": "2026-05-29",
+        "inflow": 15875.0,
+        "outflow": 10000.0,
+        "net": 5875.0,
+        "kind": "forecast",
+        "cumulative_net": -1053.31
+      },
+      {
+        "date": "2026-05-30",
+        "inflow": 11471.14,
+        "outflow": 11320.91,
+        "net": 150.23,
+        "kind": "forecast",
+        "cumulative_net": -903.08
+      },
+      {
+        "date": "2026-05-31",
+        "inflow": 9625.0,
+        "outflow": 15875.0,
+        "net": -6250.0,
+        "kind": "forecast",
+        "cumulative_net": -7153.08
+      }
+    ]
+  },
+  "model_metrics": {
+    "history_days": 90,
+    "horizon_days": 14,
+    "expected_inflows": 137837.08,
+    "expected_outflows": 144990.16,
+    "expected_net": -7153.08,
+    "tightest_day": "2026-05-31",
+    "tightest_cumulative": -7153.08,
+    "best_day": "2026-05-18",
+    "best_cumulative": 11250.0
+  },
+  "notes": "### Cash-flow outlook \u2014 next 14 days\n\nBased on **90 days of invoice history**, here's what to expect over the **next 14 days**:\n\n- \ud83d\udcb0 **Expected inflows:** $137,837\n- \ud83d\udcb8 **Expected outflows:** $144,990\n- \ud83d\udcc8 **Net cash position:** **$-7,153** (**negative \u2014 action needed**)\n\n### Important dates\n- **Tightest day:** 2026-05-31 \u2014 cumulative net position would dip to **$-7,153**.\n- **Best day:** 2026-05-18 \u2014 cumulative net position peaks at **$11,250**.\n\n### Recommendation\n- \u26a0 **Net cash is projected negative.** Accelerate customer collections and consider deferring discretionary outflows. Talk to the bank about a working-capital line if you don't have one already.\n\n### How the forecast is computed\n- We use **90 days of real invoice history** from your accounting module, break it down by day-of-week, and project each future day's inflows/outflows based on what typically happens on that weekday.",
+  "n_rows": 14
+}

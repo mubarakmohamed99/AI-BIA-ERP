@@ -1,0 +1,313 @@
+{
+  "job_id": "job_20260513_063725_435cb4",
+  "app": "invoicing",
+  "object": "invoices",
+  "analysis": "payment_delay",
+  "label": "Invoice Payment-Delay Analysis",
+  "generated_at": "2026-05-13T06:37:25.848898",
+  "params": {
+    "days_window": 365
+  },
+  "kpis": [
+    {
+      "label": "Invoices analyzed",
+      "value": 14
+    },
+    {
+      "label": "Already paid",
+      "value": 3
+    },
+    {
+      "label": "Still open",
+      "value": 11
+    },
+    {
+      "label": "Avg days late",
+      "value": 0.0
+    },
+    {
+      "label": "% paid late",
+      "value": "0.0%"
+    },
+    {
+      "label": "Total receivable",
+      "value": 249060.0
+    }
+  ],
+  "table": [
+    {
+      "move_id": 29,
+      "move_name": "INV/2026/00001",
+      "move_type": "out_invoice",
+      "move_date": "2026-05-12 00:00:00",
+      "invoice_date": "2026-05-12",
+      "invoice_date_due": "2026-05-12 00:00:00",
+      "partner_id": 10,
+      "amount_total": 821.11,
+      "amount_residual": 0.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "paid",
+      "amount_open": 0.0,
+      "is_open": 0,
+      "days_late": 0.0
+    },
+    {
+      "move_id": 33,
+      "move_name": "INV/2026/00003",
+      "move_type": "out_invoice",
+      "move_date": "2026-05-13 00:00:00",
+      "invoice_date": "2026-05-13",
+      "invoice_date_due": "2026-05-13 00:00:00",
+      "partner_id": 26,
+      "amount_total": 819.84,
+      "amount_residual": 0.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "paid",
+      "amount_open": 0.0,
+      "is_open": 0,
+      "days_late": 0.0
+    },
+    {
+      "move_id": 31,
+      "move_name": "INV/2026/00002",
+      "move_type": "out_invoice",
+      "move_date": "2026-05-13 00:00:00",
+      "invoice_date": "2026-05-13",
+      "invoice_date_due": "2026-05-13 00:00:00",
+      "partner_id": 36,
+      "amount_total": 11.6,
+      "amount_residual": 0.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "paid",
+      "amount_open": 0.0,
+      "is_open": 0,
+      "days_late": 0.0
+    },
+    {
+      "move_id": 8,
+      "move_name": "RINV/2026/00001",
+      "move_type": "out_refund",
+      "move_date": "2026-04-02 00:00:00",
+      "invoice_date": "2026-04-02",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 15,
+      "amount_total": 11750.0,
+      "amount_residual": 11750.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 11750.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 9,
+      "move_name": "RINV/2026/00002",
+      "move_type": "out_refund",
+      "move_date": "2026-04-03 00:00:00",
+      "invoice_date": "2026-04-03",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 15,
+      "amount_total": 20000.0,
+      "amount_residual": 20000.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 20000.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 4,
+      "move_name": "INV/2026/00004",
+      "move_type": "out_invoice",
+      "move_date": "2026-04-21 00:00:00",
+      "invoice_date": "2026-04-21",
+      "invoice_date_due": "2026-04-21 00:00:00",
+      "partner_id": 10,
+      "amount_total": 31750.0,
+      "amount_residual": 31750.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 31750.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 12,
+      "move_name": "RINV/2026/00003",
+      "move_type": "out_refund",
+      "move_date": "2026-04-26 00:00:00",
+      "invoice_date": "2026-04-26",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 10,
+      "amount_total": 31750.0,
+      "amount_residual": 31750.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 31750.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 1,
+      "move_name": "INV/2026/00001",
+      "move_type": "out_invoice",
+      "move_date": "2026-05-01 00:00:00",
+      "invoice_date": "2026-05-01",
+      "invoice_date_due": "2026-06-30 00:00:00",
+      "partner_id": 15,
+      "amount_total": 31750.0,
+      "amount_residual": 31750.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 31750.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 3,
+      "move_name": "INV/2026/00003",
+      "move_type": "out_invoice",
+      "move_date": "2026-05-03 00:00:00",
+      "invoice_date": "2026-05-03",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 10,
+      "amount_total": 19250.0,
+      "amount_residual": 19250.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 19250.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 14,
+      "move_name": "RINV/2026/00005",
+      "move_type": "out_refund",
+      "move_date": "2026-05-04 00:00:00",
+      "invoice_date": "2026-05-04",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 10,
+      "amount_total": 19250.0,
+      "amount_residual": 19250.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 19250.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 2,
+      "move_name": "INV/2026/00002",
+      "move_type": "out_invoice",
+      "move_date": "2026-05-04 00:00:00",
+      "invoice_date": "2026-05-04",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 10,
+      "amount_total": 41750.0,
+      "amount_residual": 41750.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 41750.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 13,
+      "move_name": "RINV/2026/00004",
+      "move_type": "out_refund",
+      "move_date": "2026-05-05 00:00:00",
+      "invoice_date": "2026-05-05",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 10,
+      "amount_total": 41750.0,
+      "amount_residual": 41750.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 41750.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 10,
+      "move_name": "RBILL/2026/05/0001",
+      "move_type": "in_refund",
+      "move_date": "2026-05-06 00:00:00",
+      "invoice_date": "2026-05-01",
+      "invoice_date_due": "2026-05-06 00:00:00",
+      "partner_id": 15,
+      "amount_total": 30.0,
+      "amount_residual": 30.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 30.0,
+      "is_open": 1,
+      "days_late": NaN
+    },
+    {
+      "move_id": 5,
+      "move_name": "BILL/2026/05/0001",
+      "move_type": "in_invoice",
+      "move_date": "2026-05-06 00:00:00",
+      "invoice_date": "2026-05-01",
+      "invoice_date_due": "2026-06-30 00:00:00",
+      "partner_id": 15,
+      "amount_total": 30.0,
+      "amount_residual": 30.0,
+      "currency_id": 93,
+      "state": "posted",
+      "payment_state": "not_paid",
+      "amount_open": 30.0,
+      "is_open": 1,
+      "days_late": NaN
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "bucket",
+    "y": "n_invoices",
+    "title": "Payment delay distribution \u2014 last 365 days",
+    "data": [
+      {
+        "bucket": "Early (>7d)",
+        "n_invoices": 0
+      },
+      {
+        "bucket": "On time (\u00b17d)",
+        "n_invoices": 3
+      },
+      {
+        "bucket": "Late 1-7d",
+        "n_invoices": 0
+      },
+      {
+        "bucket": "Late 8-30d",
+        "n_invoices": 0
+      },
+      {
+        "bucket": "Late >30d",
+        "n_invoices": 0
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "statistical",
+    "days_window": 365,
+    "avg_days_late": 0.0,
+    "pct_late": 0.0
+  },
+  "notes": "3 paid + 11 open invoices. Average payment delay 0.0 days. 0.0% of paid invoices were late.",
+  "n_rows": 14
+}

@@ -1,0 +1,27 @@
+{
+  "name": "cashflow_prophet",
+  "task": "regression",
+  "started_at": "2026-05-13T11:02:57.103137",
+  "dataset": "Synthetic (3y, trend+seasonal)",
+  "algorithm": "Prophet (decomposable additive)",
+  "n_train": 2130,
+  "n_test": 60,
+  "feature_count": "auto (trend + seasonalities)",
+  "finished_at": "2026-05-13T11:03:03.105703",
+  "runtime_seconds": 6.0,
+  "metrics": {
+    "inflow_test_30d": {
+      "mae": 349.40890008346963,
+      "rmse": 470.7285036639075,
+      "mape": 0.10376214465855148,
+      "r2": 0.8656083959573064
+    },
+    "outflow_test_30d": {
+      "mae": 332.49933898922234,
+      "rmse": 394.68732703493305,
+      "mape": 0.14689429489683434,
+      "r2": 0.8311659181220515
+    }
+  },
+  "notes": []
+}

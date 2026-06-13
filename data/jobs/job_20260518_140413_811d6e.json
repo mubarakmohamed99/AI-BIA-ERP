@@ -1,0 +1,365 @@
+{
+  "job_id": "job_20260518_140413_811d6e",
+  "app": "pos",
+  "object": "products",
+  "analysis": "top_sellers",
+  "label": "POS Top-Sellers + Demand Forecast",
+  "generated_at": "2026-05-18T14:04:13.022038",
+  "params": {
+    "top_n": 10,
+    "horizon_weeks": 8
+  },
+  "kpis": [
+    {
+      "label": "Products sold (last 30 days)",
+      "value": 10
+    },
+    {
+      "label": "Total units sold",
+      "value": "24"
+    },
+    {
+      "label": "Total revenue",
+      "value": "$2,523"
+    },
+    {
+      "label": "Avg daily revenue",
+      "value": "$84"
+    },
+    {
+      "label": "#1 best-seller",
+      "value": "Cheese Burger",
+      "delta": "$43"
+    },
+    {
+      "label": "Top-3 concentration",
+      "value": "97.1%",
+      "delta": "$2,449 of $2,523"
+    },
+    {
+      "label": "Forecast revenue (next 8 weeks)",
+      "value": "$4,709"
+    }
+  ],
+  "table": [
+    {
+      "product_id": 59,
+      "Product": "Cheese Burger",
+      "Units Sold": 5.0,
+      "Revenue ($)": 43.08,
+      "# Orders": 2,
+      "Avg Units / Day": 0.17,
+      "Projected Units (next 8w)": 9.5,
+      "% of Revenue": 1.7
+    },
+    {
+      "product_id": 83,
+      "Product": "lahmimandi",
+      "Units Sold": 3.0,
+      "Revenue ($)": 2400.0,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 95.1
+    },
+    {
+      "product_id": 74,
+      "Product": "Water",
+      "Units Sold": 3.0,
+      "Revenue ($)": 5.5600000000000005,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 0.2
+    },
+    {
+      "product_id": 82,
+      "Product": "Burger Menu Combo",
+      "Units Sold": 2.0,
+      "Revenue ($)": 0.0,
+      "# Orders": 2,
+      "Avg Units / Day": 0.07,
+      "Projected Units (next 8w)": 3.9,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 79,
+      "Product": "Ice Tea",
+      "Units Sold": 2.0,
+      "Revenue ($)": 5.1,
+      "# Orders": 2,
+      "Avg Units / Day": 0.07,
+      "Projected Units (next 8w)": 3.9,
+      "% of Revenue": 0.2
+    },
+    {
+      "product_id": 73,
+      "Product": "Coca-Cola",
+      "Units Sold": 2.0,
+      "Revenue ($)": 4.4,
+      "# Orders": 1,
+      "Avg Units / Day": 0.07,
+      "Projected Units (next 8w)": 3.9,
+      "% of Revenue": 0.2
+    },
+    {
+      "product_id": 58,
+      "Product": "Bacon Burger",
+      "Units Sold": 2.0,
+      "Revenue ($)": 19.84,
+      "# Orders": 2,
+      "Avg Units / Day": 0.07,
+      "Projected Units (next 8w)": 3.9,
+      "% of Revenue": 0.8
+    },
+    {
+      "product_id": 60,
+      "Product": "Pizza Margherita",
+      "Units Sold": 2.0,
+      "Revenue ($)": 22.66,
+      "# Orders": 2,
+      "Avg Units / Day": 0.07,
+      "Projected Units (next 8w)": 3.9,
+      "% of Revenue": 0.9
+    },
+    {
+      "product_id": 72,
+      "Product": "Salmon and Avocado",
+      "Units Sold": 2.0,
+      "Revenue ($)": 18.5,
+      "# Orders": 1,
+      "Avg Units / Day": 0.07,
+      "Projected Units (next 8w)": 3.9,
+      "% of Revenue": 0.7
+    },
+    {
+      "product_id": 65,
+      "Product": "Chicken Curry Sandwich",
+      "Units Sold": 1.0,
+      "Revenue ($)": 3.48,
+      "# Orders": 1,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 0.1
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "product_name",
+    "y": "revenue",
+    "title": "Top 10 products by revenue \u2014 last 30 days",
+    "data": [
+      {
+        "product_name": "Cheese Burger",
+        "units_sold": 5.0,
+        "revenue": 43.08,
+        "n_orders": 2,
+        "share_of_revenue_pct": 1.7,
+        "projected_next_period": 9.5
+      },
+      {
+        "product_name": "lahmimandi",
+        "units_sold": 3.0,
+        "revenue": 2400.0,
+        "n_orders": 3,
+        "share_of_revenue_pct": 95.1,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Water",
+        "units_sold": 3.0,
+        "revenue": 5.5600000000000005,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.2,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Burger Menu Combo",
+        "units_sold": 2.0,
+        "revenue": 0.0,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 3.9
+      },
+      {
+        "product_name": "Ice Tea",
+        "units_sold": 2.0,
+        "revenue": 5.1,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.2,
+        "projected_next_period": 3.9
+      },
+      {
+        "product_name": "Coca-Cola",
+        "units_sold": 2.0,
+        "revenue": 4.4,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.2,
+        "projected_next_period": 3.9
+      },
+      {
+        "product_name": "Bacon Burger",
+        "units_sold": 2.0,
+        "revenue": 19.84,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.8,
+        "projected_next_period": 3.9
+      },
+      {
+        "product_name": "Pizza Margherita",
+        "units_sold": 2.0,
+        "revenue": 22.66,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.9,
+        "projected_next_period": 3.9
+      },
+      {
+        "product_name": "Salmon and Avocado",
+        "units_sold": 2.0,
+        "revenue": 18.5,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.7,
+        "projected_next_period": 3.9
+      },
+      {
+        "product_name": "Chicken Curry Sandwich",
+        "units_sold": 1.0,
+        "revenue": 3.48,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 1.7
+      }
+    ]
+  },
+  "model_metrics": {
+    "n_products": 10,
+    "total_units": 24.0,
+    "total_revenue": 2522.62,
+    "top3_concentration_pct": 97.1,
+    "avg_daily_revenue": 84.09,
+    "forecast_horizon_weeks": 8,
+    "forecast_revenue": 4708.89,
+    "lookback_days": 30
+  },
+  "model_demo": {
+    "available": true,
+    "algorithm": "XGBoost Regressor",
+    "model_file": "ml\\_artifacts\\v1\\sales_xgboost.pkl",
+    "trained_on": "Kaggle \u2014 Superstore Sales (3,503 sub-category \u00d7 weekly rows, log-target)",
+    "benchmark_metrics": {
+      "R2_log": 0.218,
+      "MAE_log": 2.0245,
+      "RMSE_log": 2.6305
+    },
+    "n_predictions": 3503,
+    "sample_predictions": [
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-05",
+        "Actual": 31.2,
+        "Predicted": 33.20000076293945,
+        "Abs Error": 2.0
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-12",
+        "Actual": 796.69,
+        "Predicted": 680.9299926757812,
+        "Abs Error": 115.76
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-19",
+        "Actual": 0.0,
+        "Predicted": 1.25,
+        "Abs Error": 1.25
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-26",
+        "Actual": 468.9,
+        "Predicted": 285.0199890136719,
+        "Abs Error": 183.88
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-02",
+        "Actual": 115.36,
+        "Predicted": 89.43000030517578,
+        "Abs Error": 25.93
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-09",
+        "Actual": 474.42,
+        "Predicted": 210.42999267578125,
+        "Abs Error": 263.99
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-16",
+        "Actual": 62.31,
+        "Predicted": 33.7599983215332,
+        "Abs Error": 28.55
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-23",
+        "Actual": 0.0,
+        "Predicted": 2.4600000381469727,
+        "Abs Error": 2.46
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-03-02",
+        "Actual": 479.97,
+        "Predicted": 221.3000030517578,
+        "Abs Error": 258.67
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-03-09",
+        "Actual": 115.76,
+        "Predicted": 208.35000610351562,
+        "Abs Error": 92.59
+      }
+    ],
+    "top_features": [
+      {
+        "feature": "roll_mean_13",
+        "importance": 0.1816
+      },
+      {
+        "feature": "quarter",
+        "importance": 0.1403
+      },
+      {
+        "feature": "roll_mean_8",
+        "importance": 0.0705
+      },
+      {
+        "feature": "roll_mean_4",
+        "importance": 0.0648
+      },
+      {
+        "feature": "weekofyear",
+        "importance": 0.0632
+      },
+      {
+        "feature": "roll_std_8",
+        "importance": 0.0527
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.0465
+      },
+      {
+        "feature": "roll_std_13",
+        "importance": 0.0457
+      }
+    ],
+    "explanation": "The XGBoost regressor was trained on weekly sales per sub-category (log-transformed target). It is loaded fresh and predicts on the Superstore benchmark at request time, showing actual-vs-predicted alongside the features that drive sales."
+  },
+  "notes": "### POS performance overview\n\nIn the last **30 days** you sold **24 units** of **10 products** for **$2,523** in revenue.\n\n### Best-sellers\n- \ud83c\udfc6 **Cheese Burger** is your #1 seller \u2014 $43 (1.7% of total revenue).\n- \ud83e\udd48 **lahmimandi** \u2014 $2,400.\n- \ud83e\udd49 **Water** \u2014 $6.\n\nYour top 3 products account for **97.1%** of POS revenue. Revenue is concentrated in the top 3 \u2014 consider diversifying or protecting these SKUs against stockouts.\n\n### Forecast\n- Projected POS revenue for the **next 8 weeks**: **$4,709** (based on the current daily run-rate of $84/day).\n- Each product's projected units for the same window appear in the table column **Projected Units**.",
+  "n_rows": 10
+}

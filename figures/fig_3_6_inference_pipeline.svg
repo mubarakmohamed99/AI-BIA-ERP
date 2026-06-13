@@ -1,0 +1,37 @@
+<svg viewBox="0 0 760 520" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+  <text x="380" y="32" text-anchor="middle" font-size="13" font-weight="500" fill="#111827">Inference pipeline, single analysis request</text>
+  <rect x="30" y="90" width="140" height="80" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <text x="100" y="124" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">1. Dashboard POST</text>
+  <text x="100" y="146" text-anchor="middle" font-size="11" fill="#534AB7">/analysis/run</text>
+  <rect x="215" y="90" width="140" height="80" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <text x="285" y="124" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">2. JWT auth</text>
+  <text x="285" y="146" text-anchor="middle" font-size="11" fill="#534AB7">Validate token</text>
+  <rect x="400" y="90" width="140" height="80" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <text x="470" y="124" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">3. Query Odoo</text>
+  <text x="470" y="146" text-anchor="middle" font-size="11" fill="#534AB7">Read-only SQL slice</text>
+  <rect x="585" y="90" width="140" height="80" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <text x="655" y="124" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">4. Shape features</text>
+  <text x="655" y="146" text-anchor="middle" font-size="11" fill="#534AB7">DataFrame to schema</text>
+  <rect x="585" y="360" width="140" height="80" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="655" y="394" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">5. Model predict</text>
+  <text x="655" y="416" text-anchor="middle" font-size="11" fill="#0F6E56">Load .pkl or .keras</text>
+  <rect x="400" y="360" width="140" height="80" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="470" y="394" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">6. Frame payload</text>
+  <text x="470" y="416" text-anchor="middle" font-size="11" fill="#0F6E56">Headline, tiles, actions</text>
+  <rect x="215" y="360" width="140" height="80" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="285" y="394" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">7. Render card</text>
+  <text x="285" y="416" text-anchor="middle" font-size="11" fill="#0F6E56">JSON to dashboard</text>
+  <line x1="170" y1="130" x2="215" y2="130" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar3)"/>
+  <line x1="355" y1="130" x2="400" y2="130" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar3)"/>
+  <line x1="540" y1="130" x2="585" y2="130" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar3)"/>
+  <line x1="655" y1="170" x2="655" y2="360" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar3)"/>
+  <line x1="585" y1="400" x2="540" y2="400" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar3)"/>
+  <line x1="400" y1="400" x2="355" y2="400" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar3)"/>
+  <line x1="235" y1="400" x2="100" y2="400" stroke="#6B7280" stroke-width="1.6"/>
+  <line x1="100" y1="400" x2="100" y2="170" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar3)"/>
+  <rect x="320" y="248" width="120" height="40" rx="6" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2"/>
+  <text x="380" y="266" text-anchor="middle" font-size="11" font-weight="500" fill="#633806">Request flow</text>
+  <text x="380" y="282" text-anchor="middle" font-size="11" fill="#854F0B">top: request, bot: response</text>
+  <text x="380" y="505" text-anchor="middle" font-size="11" font-style="italic" fill="#6B7280">Inference pipeline, U-shaped request and response</text>
+</svg>

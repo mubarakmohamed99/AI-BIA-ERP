@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+  <rect x="24" y="40" width="168" height="380" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2" opacity="0.32"/>
+  <text x="108" y="62" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">Odoo 18 ERP</text>
+  <rect x="30" y="100" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#534AB7" stroke-width="1.2"/>
+  <text x="108" y="132" text-anchor="middle" font-size="12" fill="#3C3489">PostgreSQL</text>
+  <rect x="30" y="168" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#534AB7" stroke-width="1.2"/>
+  <text x="108" y="200" text-anchor="middle" font-size="12" fill="#3C3489">CRM, POS, inventory</text>
+  <rect x="30" y="236" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#534AB7" stroke-width="1.2"/>
+  <text x="108" y="268" text-anchor="middle" font-size="12" fill="#3C3489">ai_bia_connector</text>
+  <rect x="210" y="40" width="168" height="380" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2" opacity="0.32"/>
+  <text x="294" y="62" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">FastAPI middleware</text>
+  <rect x="216" y="100" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#0F6E56" stroke-width="1.2"/>
+  <text x="294" y="132" text-anchor="middle" font-size="12" fill="#085041">Auth and routers</text>
+  <rect x="216" y="168" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#0F6E56" stroke-width="1.2"/>
+  <text x="294" y="200" text-anchor="middle" font-size="12" fill="#085041">Extraction and feature store</text>
+  <rect x="216" y="236" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#0F6E56" stroke-width="1.2"/>
+  <text x="294" y="268" text-anchor="middle" font-size="12" fill="#085041">Analysis engine</text>
+  <rect x="396" y="40" width="168" height="380" rx="10" fill="#FBEAF0" stroke="#993556" stroke-width="1.2" opacity="0.32"/>
+  <text x="480" y="62" text-anchor="middle" font-size="13" font-weight="500" fill="#72243E">Trained models</text>
+  <rect x="402" y="100" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#993556" stroke-width="1.2"/>
+  <text x="480" y="132" text-anchor="middle" font-size="12" fill="#72243E">XGBoost (CRM)</text>
+  <rect x="402" y="168" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#993556" stroke-width="1.2"/>
+  <text x="480" y="200" text-anchor="middle" font-size="12" fill="#72243E">XGBoost (POS)</text>
+  <rect x="402" y="236" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#993556" stroke-width="1.2"/>
+  <text x="480" y="268" text-anchor="middle" font-size="12" fill="#72243E">LSTM (inventory)</text>
+  <rect x="582" y="40" width="168" height="380" rx="10" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2" opacity="0.32"/>
+  <text x="666" y="62" text-anchor="middle" font-size="13" font-weight="500" fill="#633806">Streamlit dashboard</text>
+  <rect x="588" y="100" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#854F0B" stroke-width="1.2"/>
+  <text x="666" y="132" text-anchor="middle" font-size="12" fill="#633806">Business cards UI</text>
+  <rect x="588" y="168" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#854F0B" stroke-width="1.2"/>
+  <text x="666" y="200" text-anchor="middle" font-size="12" fill="#633806">Headline + tiles</text>
+  <rect x="588" y="236" width="156" height="56" rx="6" fill="#FFFFFF" stroke="#854F0B" stroke-width="1.2"/>
+  <text x="666" y="268" text-anchor="middle" font-size="12" fill="#633806">Named action lists</text>
+  <line x1="192" y1="230" x2="210" y2="230" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar2)"/>
+  <line x1="378" y1="230" x2="396" y2="230" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar2)"/>
+  <line x1="564" y1="230" x2="582" y2="230" stroke="#6B7280" stroke-width="1.6" marker-end="url(#ar2)"/>
+  <text x="380" y="485" text-anchor="middle" font-size="11" font-style="italic" fill="#6B7280">System architecture, four-tier flow from ERP to dashboard</text>
+</svg>

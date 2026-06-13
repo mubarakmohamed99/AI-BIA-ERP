@@ -1,0 +1,557 @@
+{
+  "job_id": "job_20260513_061540_c1cc25",
+  "app": "crm",
+  "object": "leads",
+  "analysis": "win_probability",
+  "label": "CRM Lead Win-Probability",
+  "generated_at": "2026-05-13T06:15:40.208675",
+  "params": {
+    "days_window": 365
+  },
+  "kpis": [
+    {
+      "label": "Leads scored",
+      "value": 44
+    },
+    {
+      "label": "High prob (\u226570%)",
+      "value": 14,
+      "delta": "$237,143"
+    },
+    {
+      "label": "Medium prob (40\u201370%)",
+      "value": 19
+    },
+    {
+      "label": "Low prob (<40%)",
+      "value": 11
+    },
+    {
+      "label": "Engine",
+      "value": "heuristic"
+    }
+  ],
+  "table": [
+    {
+      "lead_id": 27,
+      "name": "Interest in your products",
+      "stage_name": {
+        "en_US": "Won"
+      },
+      "expected_revenue": 2000.0,
+      "age_days": 7,
+      "win_probability": 0.8844444444444444,
+      "band": "high"
+    },
+    {
+      "lead_id": 23,
+      "name": "Access to Online Catalog",
+      "stage_name": {
+        "en_US": "Won"
+      },
+      "expected_revenue": 2000.0,
+      "age_days": 13,
+      "win_probability": 0.8711111111111111,
+      "band": "high"
+    },
+    {
+      "lead_id": 20,
+      "name": "Distributor Contract",
+      "stage_name": {
+        "en_US": "Won"
+      },
+      "expected_revenue": 19800.0,
+      "age_days": 13,
+      "win_probability": 0.8711111111111111,
+      "band": "high"
+    },
+    {
+      "lead_id": 16,
+      "name": "Global Solutions: Furnitures",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 3800.0,
+      "age_days": 8,
+      "win_probability": 0.8622222222222222,
+      "band": "high"
+    },
+    {
+      "lead_id": 19,
+      "name": "Customizable Desk",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 15000.0,
+      "age_days": 13,
+      "win_probability": 0.8021111111111111,
+      "band": "high"
+    },
+    {
+      "lead_id": 26,
+      "name": "Open Space Design",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 11000.0,
+      "age_days": 12,
+      "win_probability": 0.7633333333333333,
+      "band": "high"
+    },
+    {
+      "lead_id": 24,
+      "name": "Need 20 Desks",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 60000.0,
+      "age_days": 13,
+      "win_probability": 0.7511111111111113,
+      "band": "high"
+    },
+    {
+      "lead_id": 17,
+      "name": "Balmer Inc: Potential Distributor",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 1000.0,
+      "age_days": 9,
+      "win_probability": 0.7499999999999999,
+      "band": "high"
+    },
+    {
+      "lead_id": 15,
+      "name": "Info about services",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 25000.0,
+      "age_days": 7,
+      "win_probability": 0.7444444444444445,
+      "band": "high"
+    },
+    {
+      "lead_id": 22,
+      "name": "5 VP Chairs",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 5600.0,
+      "age_days": 14,
+      "win_probability": 0.7288888888888889,
+      "band": "high"
+    },
+    {
+      "lead_id": 18,
+      "name": "DeltaPC: 10 Computer Desks",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 35000.0,
+      "age_days": 13,
+      "win_probability": 0.7211111111111111,
+      "band": "high"
+    },
+    {
+      "lead_id": 34,
+      "name": "Need info about pricing",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 28443.0,
+      "age_days": 24,
+      "win_probability": 0.7066666666666668,
+      "band": "high"
+    },
+    {
+      "lead_id": 25,
+      "name": "Modern Open Space",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 4500.0,
+      "age_days": 7,
+      "win_probability": 0.7044444444444445,
+      "band": "high"
+    },
+    {
+      "lead_id": 14,
+      "name": "Office Design Project",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 24000.0,
+      "age_days": 7,
+      "win_probability": 0.7044444444444444,
+      "band": "high"
+    },
+    {
+      "lead_id": 41,
+      "name": "Need a price: urgent",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 4482.0,
+      "age_days": 38,
+      "win_probability": 0.6955555555555557,
+      "band": "medium"
+    },
+    {
+      "lead_id": 21,
+      "name": "Office Design and Architecture",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 9000.0,
+      "age_days": 7,
+      "win_probability": 0.6881244444444444,
+      "band": "medium"
+    },
+    {
+      "lead_id": 28,
+      "name": "Furnish a 60m\u00b2 office",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 7500.0,
+      "age_days": 7,
+      "win_probability": 0.6844444444444444,
+      "band": "medium"
+    },
+    {
+      "lead_id": 37,
+      "name": "Design New Shelves",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 54587.0,
+      "age_days": 51,
+      "win_probability": 0.6486666666666667,
+      "band": "medium"
+    },
+    {
+      "lead_id": 31,
+      "name": "Devis pour 150 tapis",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 40000.0,
+      "age_days": 36,
+      "win_probability": 0.6399999999999999,
+      "band": "medium"
+    },
+    {
+      "lead_id": 13,
+      "name": "Quote for 12 Tables",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 40000.0,
+      "age_days": 7,
+      "win_probability": 0.6044444444444446,
+      "band": "medium"
+    },
+    {
+      "lead_id": 42,
+      "name": "Furnitures for new location",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 22500.0,
+      "age_days": 24,
+      "win_probability": 0.5866666666666668,
+      "band": "medium"
+    },
+    {
+      "lead_id": 33,
+      "name": "Recurring delivery contract",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 36221.0,
+      "age_days": 36,
+      "win_probability": 0.56,
+      "band": "medium"
+    },
+    {
+      "lead_id": 35,
+      "name": "Trelian New Offices",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 88715.0,
+      "age_days": 30,
+      "win_probability": 0.5573333333333335,
+      "band": "medium"
+    },
+    {
+      "lead_id": 40,
+      "name": "Custom Desks (100 pieces)",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 9987.0,
+      "age_days": 43,
+      "win_probability": 0.5444444444444445,
+      "band": "medium"
+    },
+    {
+      "lead_id": 36,
+      "name": "Branded Furniture",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 7784.0,
+      "age_days": 46,
+      "win_probability": 0.5377777777777779,
+      "band": "medium"
+    },
+    {
+      "lead_id": 38,
+      "name": "Office chairs",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 5474.0,
+      "age_days": 54,
+      "win_probability": 0.5200000000000001,
+      "band": "medium"
+    },
+    {
+      "lead_id": 43,
+      "name": "Modernize old offices",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 99755.0,
+      "age_days": 58,
+      "win_probability": 0.5111111111111112,
+      "band": "medium"
+    },
+    {
+      "lead_id": 44,
+      "name": "Quote for 35 windows",
+      "stage_name": {
+        "en_US": "Proposition"
+      },
+      "expected_revenue": 41421.0,
+      "age_days": 58,
+      "win_probability": 0.5111111111111112,
+      "band": "medium"
+    },
+    {
+      "lead_id": 32,
+      "name": "Quote for 600 Chairs",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 22500.0,
+      "age_days": 67,
+      "win_probability": 0.4911111111111112,
+      "band": "medium"
+    },
+    {
+      "lead_id": 3,
+      "name": "Pricing for 25 desks",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 8,
+      "win_probability": 0.4822222222222222,
+      "band": "medium"
+    },
+    {
+      "lead_id": 5,
+      "name": "Quotation for 50 Chairs",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 10,
+      "win_probability": 0.4777777777777778,
+      "band": "medium"
+    },
+    {
+      "lead_id": 2,
+      "name": "Design Software",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 14,
+      "win_probability": 0.4688888888888889,
+      "band": "medium"
+    },
+    {
+      "lead_id": 39,
+      "name": "Cleaning subscription",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 11475.0,
+      "age_days": 86,
+      "win_probability": 0.458888888888889,
+      "band": "medium"
+    },
+    {
+      "lead_id": 4,
+      "name": "Campbell: Chairs",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 8,
+      "win_probability": 0.38222222222222224,
+      "band": "low"
+    },
+    {
+      "lead_id": 10,
+      "name": "Design Software Info",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 8,
+      "win_probability": 0.38222222222222224,
+      "band": "low"
+    },
+    {
+      "lead_id": 11,
+      "name": "Estimation for Office Furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 11,
+      "win_probability": 0.3755555555555556,
+      "band": "low"
+    },
+    {
+      "lead_id": 6,
+      "name": "Opensides: Need Info",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 11,
+      "win_probability": 0.3755555555555556,
+      "band": "low"
+    },
+    {
+      "lead_id": 8,
+      "name": "Product Catalog",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 14,
+      "win_probability": 0.36888888888888893,
+      "band": "low"
+    },
+    {
+      "lead_id": 1,
+      "name": "Club Office Furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 14,
+      "win_probability": 0.36888888888888893,
+      "band": "low"
+    },
+    {
+      "lead_id": 12,
+      "name": "Quotation for 100 Desks",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 14,
+      "win_probability": 0.36888888888888893,
+      "band": "low"
+    },
+    {
+      "lead_id": 29,
+      "name": "Club Office More Desks",
+      "stage_name": {
+        "en_US": "Qualified"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 36,
+      "win_probability": 0.33054,
+      "band": "low"
+    },
+    {
+      "lead_id": 9,
+      "name": "Reseller: Office furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 10,
+      "win_probability": 0.27777777777777785,
+      "band": "low"
+    },
+    {
+      "lead_id": 7,
+      "name": "Gardner: Desks Replacement",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 11,
+      "win_probability": 0.2755555555555556,
+      "band": "low"
+    },
+    {
+      "lead_id": 30,
+      "name": "Acadia College Furnitures",
+      "stage_name": {
+        "en_US": "New"
+      },
+      "expected_revenue": 0.0,
+      "age_days": 67,
+      "win_probability": 0.2616511111111111,
+      "band": "low"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "band",
+    "y": "n_leads",
+    "title": "Leads by win-probability band \u2014 last 365 days",
+    "data": [
+      {
+        "band": "high",
+        "n_leads": 14,
+        "total_pipeline": 237143.0,
+        "avg_probability": 0.7761031746031746
+      },
+      {
+        "band": "low",
+        "n_leads": 11,
+        "total_pipeline": 0.0,
+        "avg_probability": 0.3425224242424243
+      },
+      {
+        "band": "medium",
+        "n_leads": 19,
+        "total_pipeline": 501401.0,
+        "avg_probability": 0.5615036257309942
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "heuristic",
+    "n_leads_scored": 44,
+    "days_window": 365,
+    "high_band": 14,
+    "medium_band": 19,
+    "low_band": 11,
+    "avg_probability": 0.57504
+  },
+  "notes": "Scored 44 leads using heuristic. Score and band stamped on each crm.lead via x_ai_win_probability and x_ai_band. Train a real classifier (python -m ml.crm_xgboost.train) to replace the heuristic.",
+  "n_rows": 44
+}

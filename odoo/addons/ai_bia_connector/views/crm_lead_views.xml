@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_crm_lead_form_ai_bia" model="ir.ui.view">
+        <field name="name">crm.lead.form.ai.bia</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="AI BIA Insights" name="ai_bia_lead_page">
+                    <group>
+                        <group string="Win-probability">
+                            <field name="x_ai_win_probability" readonly="1"/>
+                            <field name="x_ai_band" readonly="1"/>
+                        </group>
+                    </group>
+                    <p class="text-muted">
+                        Updated automatically by
+                        <b>CRM → Leads → Win-Probability</b> in AI BIA → New Analysis.
+                    </p>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

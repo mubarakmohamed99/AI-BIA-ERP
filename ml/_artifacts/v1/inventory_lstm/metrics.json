@@ -1,0 +1,23 @@
+{
+  "name": "inventory_lstm",
+  "task": "regression",
+  "started_at": "2026-05-14T10:14:12.853551",
+  "dataset": "Kaggle Superstore Sales (daily total)",
+  "algorithm": "LSTM (Keras)",
+  "n_train": 1210,
+  "n_test": 214,
+  "feature_count": 28,
+  "finished_at": "2026-05-14T10:15:15.176931",
+  "runtime_seconds": 62.32,
+  "metrics": {
+    "mae": 2243.401123046875,
+    "rmse": 3389.730224609375,
+    "r2": -0.7045878171920776,
+    "final_train_loss": 8.51008415222168,
+    "final_val_loss": 6.97832727432251,
+    "final_train_mae": 2.341728448867798,
+    "final_val_mae": 2.282534122467041,
+    "epochs_run": 19
+  },
+  "notes": []
+}

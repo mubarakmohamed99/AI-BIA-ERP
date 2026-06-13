@@ -1,0 +1,922 @@
+{
+  "job_id": "job_20260523_130618_072c2c",
+  "app": "pos",
+  "object": "products",
+  "analysis": "top_sellers",
+  "label": "POS Top-Sellers + Demand Forecast",
+  "generated_at": "2026-05-23T13:06:18.288355",
+  "params": {
+    "top_n": 200,
+    "horizon_weeks": 8,
+    "days_window": 90
+  },
+  "kpis": [
+    {
+      "label": "Products sold (last 90 days)",
+      "value": 34
+    },
+    {
+      "label": "Total units sold",
+      "value": "73"
+    },
+    {
+      "label": "Total revenue",
+      "value": "KSh26,867"
+    },
+    {
+      "label": "Avg daily revenue",
+      "value": "KSh299"
+    },
+    {
+      "label": "#1 best-seller",
+      "value": "lahmimandi",
+      "delta": "KSh5,600"
+    },
+    {
+      "label": "Top-3 concentration",
+      "value": "22.3%",
+      "delta": "KSh5,983 of KSh26,867"
+    },
+    {
+      "label": "Forecast revenue (next 8 weeks)",
+      "value": "KSh16,717"
+    }
+  ],
+  "table": [
+    {
+      "product_id": 83,
+      "Product": "lahmimandi",
+      "Units Sold": 7.0,
+      "Revenue (KSh)": 5600.0,
+      "# Orders": 7,
+      "Avg Units / Day": 0.08,
+      "Projected Units (next 8w)": 4.5,
+      "% of Revenue": 20.8
+    },
+    {
+      "product_id": 59,
+      "Product": "Cheese Burger",
+      "Units Sold": 5.0,
+      "Revenue (KSh)": 43.08,
+      "# Orders": 2,
+      "Avg Units / Day": 0.06,
+      "Projected Units (next 8w)": 3.4,
+      "% of Revenue": 0.2
+    },
+    {
+      "product_id": 26,
+      "Product": "Corner Desk Left Sit",
+      "Units Sold": 4.0,
+      "Revenue (KSh)": 340.0,
+      "# Orders": 4,
+      "Avg Units / Day": 0.04,
+      "Projected Units (next 8w)": 2.2,
+      "% of Revenue": 1.3
+    },
+    {
+      "product_id": 61,
+      "Product": "Pizza Vegetarian",
+      "Units Sold": 4.0,
+      "Revenue (KSh)": 69.64,
+      "# Orders": 4,
+      "Avg Units / Day": 0.04,
+      "Projected Units (next 8w)": 2.2,
+      "% of Revenue": 0.3
+    },
+    {
+      "product_id": 16,
+      "Product": "Corner Desk Right Sit",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 441.0,
+      "# Orders": 3,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 1.6
+    },
+    {
+      "product_id": 79,
+      "Product": "Ice Tea",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 7.6499999999999995,
+      "# Orders": 3,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 58,
+      "Product": "Bacon Burger",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 27.34,
+      "# Orders": 3,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 60,
+      "Product": "Pizza Margherita",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 41.8,
+      "# Orders": 3,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 0.2
+    },
+    {
+      "product_id": 77,
+      "Product": "Green Tea",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 16.35,
+      "# Orders": 3,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 74,
+      "Product": "Water",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 5.5600000000000005,
+      "# Orders": 3,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 64,
+      "Product": "Pasta Bolognese",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 14.94,
+      "# Orders": 3,
+      "Avg Units / Day": 0.03,
+      "Projected Units (next 8w)": 1.7,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 101,
+      "Product": "Letter Tray",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 9.6,
+      "# Orders": 2,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 98,
+      "Product": "dhaylo macaan",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 18000.0,
+      "# Orders": 2,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 67.0
+    },
+    {
+      "product_id": 82,
+      "Product": "Burger Menu Combo",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 0.0,
+      "# Orders": 2,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 73,
+      "Product": "Coca-Cola",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 4.4,
+      "# Orders": 1,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 72,
+      "Product": "Salmon and Avocado",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 18.5,
+      "# Orders": 1,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 102,
+      "Product": "Magnetic Board",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 3.96,
+      "# Orders": 2,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 67,
+      "Product": "Mozzarella Sandwich",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 7.8,
+      "# Orders": 1,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 65,
+      "Product": "Chicken Curry Sandwich",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 6.48,
+      "# Orders": 2,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 42,
+      "Product": "Monitor Stand",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 6.38,
+      "# Orders": 1,
+      "Avg Units / Day": 0.02,
+      "Projected Units (next 8w)": 1.1,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 69,
+      "Product": "Lunch Maki 18pc",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 13.92,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 41,
+      "Product": "Desk Pad",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 1.98,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 27,
+      "Product": "Drawer Black",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 25.0,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 100,
+      "Product": "Small Shelf",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 2.83,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 99,
+      "Product": "Wall Shelf Unit",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 1.98,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 29,
+      "Product": "Desk Stand with Screen",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 2100.0,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 7.8
+    },
+    {
+      "product_id": 40,
+      "Product": "Desk Organizer",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 5.1,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 80,
+      "Product": "Schweppes",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 2.55,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 81,
+      "Product": "Fanta",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 2.55,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 71,
+      "Product": "Lunch Temaki mix 3pc",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 14.0,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 78,
+      "Product": "Milkshake Banana",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 4.18,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 62,
+      "Product": "Pasta 4 Formaggi",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 5.5,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 63,
+      "Product": "Funghi",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 7.0,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.0
+    },
+    {
+      "product_id": 70,
+      "Product": "Lunch Salmon 20pc",
+      "Units Sold": 1.0,
+      "Revenue (KSh)": 16.01,
+      "# Orders": 1,
+      "Avg Units / Day": 0.01,
+      "Projected Units (next 8w)": 0.6,
+      "% of Revenue": 0.1
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "product_name",
+    "y": "revenue",
+    "title": "Top 34 products by revenue \u2014 last 90 days",
+    "data": [
+      {
+        "product_name": "lahmimandi",
+        "units_sold": 7.0,
+        "revenue": 5600.0,
+        "n_orders": 7,
+        "share_of_revenue_pct": 20.8,
+        "projected_next_period": 4.5
+      },
+      {
+        "product_name": "Cheese Burger",
+        "units_sold": 5.0,
+        "revenue": 43.08,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.2,
+        "projected_next_period": 3.4
+      },
+      {
+        "product_name": "Corner Desk Left Sit",
+        "units_sold": 4.0,
+        "revenue": 340.0,
+        "n_orders": 4,
+        "share_of_revenue_pct": 1.3,
+        "projected_next_period": 2.2
+      },
+      {
+        "product_name": "Pizza Vegetarian",
+        "units_sold": 4.0,
+        "revenue": 69.64,
+        "n_orders": 4,
+        "share_of_revenue_pct": 0.3,
+        "projected_next_period": 2.2
+      },
+      {
+        "product_name": "Corner Desk Right Sit",
+        "units_sold": 3.0,
+        "revenue": 441.0,
+        "n_orders": 3,
+        "share_of_revenue_pct": 1.6,
+        "projected_next_period": 1.7
+      },
+      {
+        "product_name": "Ice Tea",
+        "units_sold": 3.0,
+        "revenue": 7.6499999999999995,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.7
+      },
+      {
+        "product_name": "Bacon Burger",
+        "units_sold": 3.0,
+        "revenue": 27.34,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 1.7
+      },
+      {
+        "product_name": "Pizza Margherita",
+        "units_sold": 3.0,
+        "revenue": 41.8,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.2,
+        "projected_next_period": 1.7
+      },
+      {
+        "product_name": "Green Tea",
+        "units_sold": 3.0,
+        "revenue": 16.35,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 1.7
+      },
+      {
+        "product_name": "Water",
+        "units_sold": 3.0,
+        "revenue": 5.5600000000000005,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.7
+      },
+      {
+        "product_name": "Pasta Bolognese",
+        "units_sold": 3.0,
+        "revenue": 14.94,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 1.7
+      },
+      {
+        "product_name": "Letter Tray",
+        "units_sold": 2.0,
+        "revenue": 9.6,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "dhaylo macaan",
+        "units_sold": 2.0,
+        "revenue": 18000.0,
+        "n_orders": 2,
+        "share_of_revenue_pct": 67.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Burger Menu Combo",
+        "units_sold": 2.0,
+        "revenue": 0.0,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Coca-Cola",
+        "units_sold": 2.0,
+        "revenue": 4.4,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Salmon and Avocado",
+        "units_sold": 2.0,
+        "revenue": 18.5,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Magnetic Board",
+        "units_sold": 2.0,
+        "revenue": 3.96,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Mozzarella Sandwich",
+        "units_sold": 2.0,
+        "revenue": 7.8,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Chicken Curry Sandwich",
+        "units_sold": 2.0,
+        "revenue": 6.48,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Monitor Stand",
+        "units_sold": 2.0,
+        "revenue": 6.38,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 1.1
+      },
+      {
+        "product_name": "Lunch Maki 18pc",
+        "units_sold": 1.0,
+        "revenue": 13.92,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Desk Pad",
+        "units_sold": 1.0,
+        "revenue": 1.98,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Drawer Black",
+        "units_sold": 1.0,
+        "revenue": 25.0,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Small Shelf",
+        "units_sold": 1.0,
+        "revenue": 2.83,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Wall Shelf Unit",
+        "units_sold": 1.0,
+        "revenue": 1.98,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Desk Stand with Screen",
+        "units_sold": 1.0,
+        "revenue": 2100.0,
+        "n_orders": 1,
+        "share_of_revenue_pct": 7.8,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Desk Organizer",
+        "units_sold": 1.0,
+        "revenue": 5.1,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Schweppes",
+        "units_sold": 1.0,
+        "revenue": 2.55,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Fanta",
+        "units_sold": 1.0,
+        "revenue": 2.55,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Lunch Temaki mix 3pc",
+        "units_sold": 1.0,
+        "revenue": 14.0,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Milkshake Banana",
+        "units_sold": 1.0,
+        "revenue": 4.18,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Pasta 4 Formaggi",
+        "units_sold": 1.0,
+        "revenue": 5.5,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Funghi",
+        "units_sold": 1.0,
+        "revenue": 7.0,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.0,
+        "projected_next_period": 0.6
+      },
+      {
+        "product_name": "Lunch Salmon 20pc",
+        "units_sold": 1.0,
+        "revenue": 16.01,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 0.6
+      }
+    ]
+  },
+  "model_metrics": {
+    "n_products": 34,
+    "total_units": 73.0,
+    "total_revenue": 26867.08,
+    "top3_concentration_pct": 22.3,
+    "avg_daily_revenue": 298.52,
+    "forecast_horizon_weeks": 8,
+    "forecast_revenue": 16717.29,
+    "top1_name": "lahmimandi",
+    "top1_monthly_revenue": 1866.67,
+    "stockout_cost_per_day": 62.22,
+    "slow_movers_count": 31,
+    "slow_movers_revenue_share_pct": 4.3,
+    "slow_movers_revenue": 1167.08,
+    "lookback_days": 90
+  },
+  "model_demo": {
+    "available": true,
+    "algorithm": "XGBoost Regressor",
+    "model_file": "ml\\_artifacts\\v1\\sales_xgboost.pkl",
+    "trained_on": "Kaggle \u2014 Superstore Sales (3,503 sub-category \u00d7 weekly rows, log-target)",
+    "benchmark_metrics": {
+      "R2_log": 0.218,
+      "MAE_log": 2.0245,
+      "RMSE_log": 2.6305
+    },
+    "n_predictions": 3503,
+    "sample_predictions": [
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-05",
+        "Actual": 31.2,
+        "Predicted": 33.20000076293945,
+        "Abs Error": 2.0
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-12",
+        "Actual": 796.69,
+        "Predicted": 680.9299926757812,
+        "Abs Error": 115.76
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-19",
+        "Actual": 0.0,
+        "Predicted": 1.25,
+        "Abs Error": 1.25
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-26",
+        "Actual": 468.9,
+        "Predicted": 285.0199890136719,
+        "Abs Error": 183.88
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-02",
+        "Actual": 115.36,
+        "Predicted": 89.43000030517578,
+        "Abs Error": 25.93
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-09",
+        "Actual": 474.42,
+        "Predicted": 210.42999267578125,
+        "Abs Error": 263.99
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-16",
+        "Actual": 62.31,
+        "Predicted": 33.7599983215332,
+        "Abs Error": 28.55
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-23",
+        "Actual": 0.0,
+        "Predicted": 2.4600000381469727,
+        "Abs Error": 2.46
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-03-02",
+        "Actual": 479.97,
+        "Predicted": 221.3000030517578,
+        "Abs Error": 258.67
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-03-09",
+        "Actual": 115.76,
+        "Predicted": 208.35000610351562,
+        "Abs Error": 92.59
+      }
+    ],
+    "top_features": [
+      {
+        "feature": "roll_mean_13",
+        "importance": 0.1816
+      },
+      {
+        "feature": "quarter",
+        "importance": 0.1403
+      },
+      {
+        "feature": "roll_mean_8",
+        "importance": 0.0705
+      },
+      {
+        "feature": "roll_mean_4",
+        "importance": 0.0648
+      },
+      {
+        "feature": "weekofyear",
+        "importance": 0.0632
+      },
+      {
+        "feature": "roll_std_8",
+        "importance": 0.0527
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.0465
+      },
+      {
+        "feature": "roll_std_13",
+        "importance": 0.0457
+      }
+    ],
+    "explanation": "The XGBoost regressor was trained on weekly sales per sub-category (log-transformed target). It is loaded fresh and predicts on the Superstore benchmark at request time, showing actual-vs-predicted alongside the features that drive sales."
+  },
+  "business_summary": {
+    "headline": "22% of revenue depends on 3 products. A stockout costs about KSh62 per day.",
+    "business_questions": [
+      {
+        "q": "Am I about to lose revenue to a bestseller stockout?",
+        "a": "22% of your POS revenue rides on just 3 products. If your #1 seller (lahmimandi) runs out you lose about KSh62 every day it's gone. Keep the top 3 well stocked."
+      },
+      {
+        "q": "What is wasting my shelf space and cash?",
+        "a": "31 products each earn under 10% of your top seller \u2014 together only 4.3% of revenue. Clear or replace them to free up shelf space and working capital."
+      }
+    ],
+    "tiles": [
+      {
+        "label": "lahmimandi \u2014 monthly revenue",
+        "value": "KSh1,867"
+      },
+      {
+        "label": "Slow movers \u2014 earn under 10% of #1 seller",
+        "value": "31 products  \u00b7  4.3% of revenue"
+      },
+      {
+        "label": "Forecast revenue (8w)",
+        "value": "KSh16,717"
+      }
+    ],
+    "action_lists": [
+      {
+        "title": "Protect \u2014 never let these stock out",
+        "rows": [
+          {
+            "Product": "lahmimandi",
+            "Revenue": "KSh5,600",
+            "Units": 7,
+            "Orders": 7
+          },
+          {
+            "Product": "Cheese Burger",
+            "Revenue": "KSh43",
+            "Units": 5,
+            "Orders": 2
+          },
+          {
+            "Product": "Corner Desk Left Sit",
+            "Revenue": "KSh340",
+            "Units": 4,
+            "Orders": 4
+          }
+        ]
+      },
+      {
+        "title": "Clear \u2014 slow movers under 10% of top seller",
+        "rows": [
+          {
+            "Product": "Burger Menu Combo",
+            "Revenue": "KSh0",
+            "Units": 2,
+            "Orders": 2
+          },
+          {
+            "Product": "Desk Pad",
+            "Revenue": "KSh2",
+            "Units": 1,
+            "Orders": 1
+          },
+          {
+            "Product": "Wall Shelf Unit",
+            "Revenue": "KSh2",
+            "Units": 1,
+            "Orders": 1
+          },
+          {
+            "Product": "Fanta",
+            "Revenue": "KSh3",
+            "Units": 1,
+            "Orders": 1
+          },
+          {
+            "Product": "Schweppes",
+            "Revenue": "KSh3",
+            "Units": 1,
+            "Orders": 1
+          },
+          {
+            "Product": "Small Shelf",
+            "Revenue": "KSh3",
+            "Units": 1,
+            "Orders": 1
+          },
+          {
+            "Product": "Magnetic Board",
+            "Revenue": "KSh4",
+            "Units": 2,
+            "Orders": 2
+          },
+          {
+            "Product": "Milkshake Banana",
+            "Revenue": "KSh4",
+            "Units": 1,
+            "Orders": 1
+          },
+          {
+            "Product": "Coca-Cola",
+            "Revenue": "KSh4",
+            "Units": 2,
+            "Orders": 1
+          },
+          {
+            "Product": "Desk Organizer",
+            "Revenue": "KSh5",
+            "Units": 1,
+            "Orders": 1
+          }
+        ]
+      }
+    ],
+    "footnote": "From 90 days of POS orders \u00d7 XGBoost regressor projection. 34 products active in window. Currency: KES."
+  },
+  "notes": "### POS performance overview\n\nIn the last **90 days** you sold **73 units** of **34 products** for **KSh26,867** in revenue.\n\n### Best-sellers\n- **lahmimandi** is your #1 seller \u2014 KSh5,600 (20.8% of total revenue).\n- **Cheese Burger** \u2014 KSh43.\n- **Corner Desk Left Sit** \u2014 KSh340.\n\nYour top 3 products account for **22.3%** of POS revenue. This is healthy diversification \u2014 your revenue isn't dangerously concentrated.\n\n### Forecast\n- Projected POS revenue for the **next 8 weeks**: **KSh16,717** (based on the current daily run-rate of KSh299/day).\n- Each product's projected units for the same window appear in the table column **Projected Units**.",
+  "n_rows": 34
+}

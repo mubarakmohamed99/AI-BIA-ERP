@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_ai_bia_dataset_browser_form" model="ir.ui.view">
+        <field name="name">ai.bia.dataset.browser.form</field>
+        <field name="model">ai.bia.dataset.browser</field>
+        <field name="arch" type="xml">
+            <form string="Browse Datasets">
+                <sheet>
+                    <div class="oe_title">
+                        <h1>Browse Datasets</h1>
+                        <p class="text-muted">
+                            See the raw data extracted from Odoo, then pick an analysis to run.
+                        </p>
+                    </div>
+                    <group>
+                        <group string="Pick a dataset">
+                            <field name="app"/>
+                            <field name="object"/>
+                            <field name="days_window"/>
+                            <field name="description" readonly="1"/>
+                        </group>
+                    </group>
+                    <div invisible="not row_count">
+                        <field name="preview_summary" nolabel="1" readonly="1"/>
+                    </div>
+                    <field name="preview_html" nolabel="1" readonly="1" widget="html"
+                           invisible="not row_count"/>
+                    <!-- Keep these json fields available but hidden — used by action_run_analysis -->
+                    <field name="columns_json" invisible="1"/>
+                    <field name="rows_json" invisible="1"/>
+                    <field name="analyses_json" invisible="1"/>
+                </sheet>
+                <footer>
+                    <button name="action_preview" type="object"
+                            string="Preview Data" class="btn-primary"/>
+                    <button name="action_run_analysis" type="object"
+                            string="Run analysis on this data" class="btn-secondary"
+                            invisible="not row_count"/>
+                    <button special="cancel" string="Close" class="btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_ai_bia_dataset_browser" model="ir.actions.act_window">
+        <field name="name">Browse Datasets</field>
+        <field name="res_model">ai.bia.dataset.browser</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+</odoo>

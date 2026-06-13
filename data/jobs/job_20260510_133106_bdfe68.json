@@ -1,0 +1,277 @@
+{
+  "job_id": "job_20260510_133106_bdfe68",
+  "app": "crm",
+  "object": "customers",
+  "analysis": "rfm_segmentation",
+  "label": "RFM Customer Segmentation",
+  "generated_at": "2026-05-10T13:31:06.499658",
+  "params": {
+    "days_window": 90,
+    "k": 4
+  },
+  "kpis": [
+    {
+      "label": "Total customers",
+      "value": 20
+    },
+    {
+      "label": "Total revenue (window)",
+      "value": 69410.0
+    },
+    {
+      "label": "Avg recency (days)",
+      "value": 54.9
+    },
+    {
+      "label": "Avg frequency",
+      "value": 7.1
+    },
+    {
+      "label": "Champions customers",
+      "value": 5,
+      "delta": "$36,300"
+    },
+    {
+      "label": "Loyal customers",
+      "value": 8,
+      "delta": "$31,300"
+    },
+    {
+      "label": "At-Risk customers",
+      "value": 3,
+      "delta": "$1,500"
+    },
+    {
+      "label": "Lost customers",
+      "value": 4,
+      "delta": "$310"
+    }
+  ],
+  "table": [
+    {
+      "partner_id": 8,
+      "customer_name": "Cust 8",
+      "recency_days": 60,
+      "frequency": 3,
+      "monetary": 700,
+      "cluster_id": 0,
+      "segment": "At-Risk"
+    },
+    {
+      "partner_id": 18,
+      "customer_name": "Cust 18",
+      "recency_days": 75,
+      "frequency": 3,
+      "monetary": 600,
+      "cluster_id": 0,
+      "segment": "At-Risk"
+    },
+    {
+      "partner_id": 3,
+      "customer_name": "Cust 3",
+      "recency_days": 90,
+      "frequency": 2,
+      "monetary": 200,
+      "cluster_id": 0,
+      "segment": "At-Risk"
+    },
+    {
+      "partner_id": 15,
+      "customer_name": "Cust 15",
+      "recency_days": 2,
+      "frequency": 15,
+      "monetary": 9500,
+      "cluster_id": 3,
+      "segment": "Champions"
+    },
+    {
+      "partner_id": 5,
+      "customer_name": "Cust 5",
+      "recency_days": 1,
+      "frequency": 14,
+      "monetary": 8000,
+      "cluster_id": 3,
+      "segment": "Champions"
+    },
+    {
+      "partner_id": 12,
+      "customer_name": "Cust 12",
+      "recency_days": 4,
+      "frequency": 13,
+      "monetary": 7100,
+      "cluster_id": 3,
+      "segment": "Champions"
+    },
+    {
+      "partner_id": 2,
+      "customer_name": "Cust 2",
+      "recency_days": 3,
+      "frequency": 12,
+      "monetary": 6500,
+      "cluster_id": 3,
+      "segment": "Champions"
+    },
+    {
+      "partner_id": 11,
+      "customer_name": "Cust 11",
+      "recency_days": 7,
+      "frequency": 11,
+      "monetary": 5200,
+      "cluster_id": 3,
+      "segment": "Champions"
+    },
+    {
+      "partner_id": 19,
+      "customer_name": "Cust 19",
+      "recency_days": 150,
+      "frequency": 2,
+      "monetary": 150,
+      "cluster_id": 2,
+      "segment": "Lost"
+    },
+    {
+      "partner_id": 9,
+      "customer_name": "Cust 9",
+      "recency_days": 180,
+      "frequency": 1,
+      "monetary": 80,
+      "cluster_id": 2,
+      "segment": "Lost"
+    },
+    {
+      "partner_id": 4,
+      "customer_name": "Cust 4",
+      "recency_days": 200,
+      "frequency": 1,
+      "monetary": 50,
+      "cluster_id": 2,
+      "segment": "Lost"
+    },
+    {
+      "partner_id": 14,
+      "customer_name": "Cust 14",
+      "recency_days": 220,
+      "frequency": 1,
+      "monetary": 30,
+      "cluster_id": 2,
+      "segment": "Lost"
+    },
+    {
+      "partner_id": 1,
+      "customer_name": "Cust 1",
+      "recency_days": 5,
+      "frequency": 10,
+      "monetary": 5000,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 20,
+      "customer_name": "Cust 20",
+      "recency_days": 6,
+      "frequency": 10,
+      "monetary": 5000,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 16,
+      "customer_name": "Cust 16",
+      "recency_days": 10,
+      "frequency": 9,
+      "monetary": 4700,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 6,
+      "customer_name": "Cust 6",
+      "recency_days": 8,
+      "frequency": 9,
+      "monetary": 4500,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 10,
+      "customer_name": "Cust 10",
+      "recency_days": 12,
+      "frequency": 8,
+      "monetary": 4000,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 7,
+      "customer_name": "Cust 7",
+      "recency_days": 14,
+      "frequency": 7,
+      "monetary": 3200,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 13,
+      "customer_name": "Cust 13",
+      "recency_days": 30,
+      "frequency": 6,
+      "monetary": 2800,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    },
+    {
+      "partner_id": 17,
+      "customer_name": "Cust 17",
+      "recency_days": 21,
+      "frequency": 5,
+      "monetary": 2100,
+      "cluster_id": 1,
+      "segment": "Loyal"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "segment",
+    "y": "n_customers",
+    "title": "RFM Segments \u2014 last 90 days",
+    "data": [
+      {
+        "segment": "Champions",
+        "n_customers": 5,
+        "total_monetary": 36300,
+        "avg_recency": 3.4,
+        "avg_frequency": 13.0
+      },
+      {
+        "segment": "Loyal",
+        "n_customers": 8,
+        "total_monetary": 31300,
+        "avg_recency": 13.25,
+        "avg_frequency": 8.0
+      },
+      {
+        "segment": "At-Risk",
+        "n_customers": 3,
+        "total_monetary": 1500,
+        "avg_recency": 75.0,
+        "avg_frequency": 2.67
+      },
+      {
+        "segment": "Lost",
+        "n_customers": 4,
+        "total_monetary": 310,
+        "avg_recency": 187.5,
+        "avg_frequency": 1.25
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "kmeans",
+    "k": 4,
+    "inertia": 3.409659849028543,
+    "n_customers_clustered": 20,
+    "days_window": 90
+  },
+  "notes": "Segmented 20 customers into 4 clusters using standardized RFM features over last 90 days.",
+  "n_rows": 20
+}

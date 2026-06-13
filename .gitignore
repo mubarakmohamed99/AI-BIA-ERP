@@ -1,0 +1,46 @@
+# Environments
+.venv/
+venv/
+env/
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ML artefacts: keep trained models + metrics so the system runs after clone.
+# Only exclude huge experimental formats we don't use.
+*.h5
+*.onnx
+
+# Data
+data/raw/
+data/processed/
+*.csv.gz
+*.parquet
+
+# Odoo
+odoo/filestore/
+odoo/sessions/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Docker volumes (if locally bind-mounted)
+postgres_data/
+odoo_data/
+pgadmin_data/
+
+# Kaggle
+kaggle.json
+.kaggle/

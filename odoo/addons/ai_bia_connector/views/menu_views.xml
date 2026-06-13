@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_ai_bia_root"
+              name="AI BIA"
+              sequence="80"/>
+
+    <menuitem id="menu_ai_bia_browse"
+              name="Browse Datasets"
+              parent="menu_ai_bia_root"
+              action="action_ai_bia_dataset_browser"
+              sequence="3"/>
+
+    <menuitem id="menu_ai_bia_new_analysis"
+              name="New Analysis"
+              parent="menu_ai_bia_root"
+              action="action_ai_bia_analysis_wizard"
+              sequence="5"/>
+
+    <menuitem id="menu_ai_bia_analyses"
+              name="Analyses"
+              parent="menu_ai_bia_root"
+              action="action_ai_bia_analysis_jobs"
+              sequence="10"/>
+
+    <menuitem id="menu_ai_bia_predictions"
+              name="Legacy Predictions"
+              parent="menu_ai_bia_root"
+              action="action_ai_bia_predictions"
+              sequence="90"/>
+</odoo>

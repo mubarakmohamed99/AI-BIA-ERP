@@ -1,0 +1,115 @@
+/* =====================================================================
+ *  AI BIA Connector — make the apps drawer horizontal
+ *  ===================================================================== */
+
+/* Aggressively target every possible class name Odoo 18 uses for the
+   apps-drawer dropdown. Force it to render as a horizontal flex row. */
+
+.o-dropdown--menu,
+.o-dropdown-menu,
+.o-app-menu,
+.o_navbar_apps_menu,
+.o_navbar_apps_menu_dropdown,
+.o-overlay-item > .o-dropdown--menu,
+.o-main-components-container .o-dropdown--menu,
+div[role="menu"].o-dropdown--menu {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: stretch !important;
+    width: auto !important;
+    max-width: 95vw !important;
+    min-width: 720px !important;
+    padding: 12px !important;
+    gap: 8px !important;
+    overflow-x: auto !important;
+    overflow-y: visible !important;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12) !important;
+}
+
+/* Each app item inside the drawer becomes a horizontal tile */
+.o-dropdown--menu .dropdown-item,
+.o-dropdown--menu .o-dropdown-item,
+.o-dropdown-menu .dropdown-item,
+.o-app-menu .dropdown-item,
+.o_navbar_apps_menu .dropdown-item,
+.o_navbar_apps_menu_dropdown .dropdown-item,
+.o_navbar_apps_menu_dropdown .o-dropdown-item,
+div[role="menu"].o-dropdown--menu > * {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    min-width: 130px !important;
+    max-width: 180px !important;
+    text-align: center !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 10px 14px !important;
+    margin: 0 !important;
+    border: 1px solid #e3e6ea !important;
+    border-radius: 8px !important;
+    background: #f7f8fa !important;
+    color: #2b2b3a !important;
+    font-weight: 500 !important;
+    white-space: nowrap !important;
+    transition: background 0.15s, border-color 0.15s, color 0.15s !important;
+}
+
+.o-dropdown--menu .dropdown-item:hover,
+.o-dropdown--menu .o-dropdown-item:hover,
+.o-dropdown-menu .dropdown-item:hover,
+.o_navbar_apps_menu_dropdown .dropdown-item:hover,
+.o_navbar_apps_menu_dropdown .o-dropdown-item:hover,
+div[role="menu"].o-dropdown--menu > *:hover {
+    background: #714b67 !important;
+    border-color: #714b67 !important;
+    color: #ffffff !important;
+}
+
+/* =====================================================================
+ *  Wizard polish (unchanged)
+ *  ===================================================================== */
+.modal-dialog .o_form_view {
+    .o_field_widget {
+        input.o_input,
+        select.o_input,
+        .o_input_dropdown > input.o_input {
+            border: 1px solid #c9ced3 !important;
+            border-radius: 4px;
+            padding: 4px 8px;
+            background: #fafbfc;
+            min-width: 160px;
+        }
+
+        .o_input_dropdown::after {
+            content: "▾";
+            position: absolute;
+            right: 10px;
+            top: 6px;
+            color: #6c7480;
+            pointer-events: none;
+        }
+
+        .o_input_dropdown {
+            position: relative;
+        }
+    }
+
+    .o_notebook .nav-link {
+        padding: 0.4rem 1rem;
+        font-weight: 500;
+    }
+
+    .oe_title h3 {
+        font-weight: 400;
+        font-size: 14px;
+        color: #6c7480;
+        margin-top: 4px;
+    }
+}
+
+.modal-dialog .o_form_view .o_field_html table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}

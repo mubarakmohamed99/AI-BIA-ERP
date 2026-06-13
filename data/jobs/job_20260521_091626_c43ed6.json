@@ -1,0 +1,1400 @@
+{
+  "job_id": "job_20260521_091626_c43ed6",
+  "app": "inventory",
+  "object": "products",
+  "analysis": "demand_forecast",
+  "label": "Stock Health + Demand Forecast",
+  "generated_at": "2026-05-21T09:16:26.233839",
+  "params": {},
+  "kpis": [
+    {
+      "label": "Products tracked",
+      "value": 85
+    },
+    {
+      "label": "Out of stock",
+      "value": 1
+    },
+    {
+      "label": "Understocked",
+      "value": 0
+    },
+    {
+      "label": "Incoming soon",
+      "value": 0
+    },
+    {
+      "label": "Dead stock",
+      "value": 0
+    },
+    {
+      "label": "Healthy / OK",
+      "value": 0
+    },
+    {
+      "label": "Total on-hand units",
+      "value": "0"
+    },
+    {
+      "label": "Total incoming units",
+      "value": "336"
+    },
+    {
+      "label": "Total stock value",
+      "value": "KSh0"
+    },
+    {
+      "label": "Units sold (window)",
+      "value": "54"
+    },
+    {
+      "label": "Sales revenue (window)",
+      "value": "KSh23,929"
+    },
+    {
+      "label": "Cash in dead stock",
+      "value": "KSh0"
+    }
+  ],
+  "table": [
+    {
+      "Product": "Restaurant Expenses",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Hotel Accommodation",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Virtual Interior Design",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Virtual Home Staging",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Office Chair",
+      "SKU": "FURN_7777",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 35.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Office Lamp",
+      "SKU": "FURN_8888",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 10.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Office Design Software",
+      "SKU": "FURN_9999",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Desk Combination",
+      "SKU": "FURN_7800",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 3.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Customizable Desk",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Customizable Desk",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Customizable Desk",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Corner Desk Right Sit",
+      "SKU": "E-COM06",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Large Cabinet",
+      "SKU": "E-COM07",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Storage Box",
+      "SKU": "E-COM08",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Large Desk",
+      "SKU": "E-COM09",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pedal Bin",
+      "SKU": "E-COM10",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Cabinet with Doors",
+      "SKU": "E-COM11",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 120.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Conference Chair",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Conference Chair",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Office Chair Black",
+      "SKU": "FURN_0269",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Corner Desk Left Sit",
+      "SKU": "FURN_1118",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Drawer Black",
+      "SKU": "FURN_8900",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Flipover",
+      "SKU": "FURN_9001",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 22.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Desk Stand with Screen",
+      "SKU": "FURN_7888",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 125.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Individual Workplace",
+      "SKU": "FURN_0789",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Acoustic Bloc Screens",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Acoustic Bloc Screens",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 20.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Drawer",
+      "SKU": "FURN_8855",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Four Person Desk",
+      "SKU": "FURN_8220",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Large Meeting Table",
+      "SKU": "FURN_6741",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Three-Seat Sofa",
+      "SKU": "FURN_8999",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Local Delivery",
+      "SKU": "Delivery_010",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Furniture Assembly",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Outdoor dining table",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Desk Organizer",
+      "SKU": "FURN_0001",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Desk Pad",
+      "SKU": "FURN_0002",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Monitor Stand",
+      "SKU": "FURN_0006",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Office Combo",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Cable Management Box",
+      "SKU": "FURN_5555",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Tips",
+      "SKU": "TIPS",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Customizable Desk",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Customizable Desk",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Deposit",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Chair floor protection",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Bacon Burger",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 27.34,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Cheese Burger",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 5.0,
+      "Avg / day": 0.17,
+      "Days left": 0.0,
+      "Need (7d)": 1.2,
+      "Revenue (KSh)": 43.08,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pizza Margherita",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 41.8,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pizza Vegetarian",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 4.0,
+      "Avg / day": 0.13,
+      "Days left": 0.0,
+      "Need (7d)": 0.9,
+      "Revenue (KSh)": 69.64,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pasta 4 Formaggi",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 5.5,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Funghi",
+      "SKU": null,
+      "Status": "Out of stock",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 7.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pasta Bolognese",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 14.94,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Chicken Curry Sandwich",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 6.48,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Spicy Tuna Sandwich",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Mozzarella Sandwich",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 7.8,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Club Sandwich",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Lunch Maki 18pc",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 13.92,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Lunch Salmon 20pc",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 16.01,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Lunch Temaki mix 3pc",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 14.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Salmon and Avocado",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 18.5,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Coca-Cola",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 4.4,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Water",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 5.56,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Minute Maid",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Espresso",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Green Tea",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 16.35,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Milkshake Banana",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 4.18,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Ice Tea",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 7.65,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Schweppes",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 2.55,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Fanta",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 2.55,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Burger Menu Combo",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "lahmimandi",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 7.0,
+      "Avg / day": 0.23,
+      "Days left": 0.0,
+      "Need (7d)": 1.6,
+      "Revenue (KSh)": 5600.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "lahmimandi",
+      "SKU": null,
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Table",
+      "SKU": "FURN_9666",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Table Top",
+      "SKU": "FURN_8522",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 1.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Table Leg",
+      "SKU": "FURN_2333",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Bolt",
+      "SKU": "CONS_89957",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Screw",
+      "SKU": "CONS_25630",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Ply Layer",
+      "SKU": "FURN_7111",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Wear Layer",
+      "SKU": "FURN_8111",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Ply Veneer",
+      "SKU": "FURN_9111",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Wood Panel",
+      "SKU": "FURN_7023",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Plastic Laminate",
+      "SKU": "FURN_8621",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Table Kit",
+      "SKU": "FURN_78236",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Drawer Black",
+      "SKU": "FURN_2100",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Drawer Case Black",
+      "SKU": "FURN_5623",
+      "Status": "Inactive",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 0.0,
+      "Avg / day": 0.0,
+      "Days left": 0.0,
+      "Need (7d)": 0.0,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "dhaylo macaan",
+      "SKU": null,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 18000.0,
+      "Stock value (KSh)": 0.0
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "status",
+    "y": "count",
+    "title": "Stock-health distribution",
+    "data": [
+      {
+        "status": "Out of stock",
+        "count": 1
+      },
+      {
+        "status": "Understocked",
+        "count": 0
+      },
+      {
+        "status": "Incoming soon",
+        "count": 0
+      },
+      {
+        "status": "Dead stock",
+        "count": 0
+      },
+      {
+        "status": "OK",
+        "count": 0
+      },
+      {
+        "status": "Not stockable",
+        "count": 22
+      },
+      {
+        "status": "Inactive",
+        "count": 62
+      }
+    ]
+  },
+  "model_metrics": {
+    "n_products": 85,
+    "n_out_of_stock": 1,
+    "n_understocked": 0,
+    "n_incoming": 0,
+    "n_dead_stock": 0,
+    "n_not_stockable": 22,
+    "n_ok": 0,
+    "total_on_hand": 0.0,
+    "total_incoming": 336.0,
+    "total_stock_value": 0.0,
+    "dead_stock_value": 0.0,
+    "total_revenue": 23929.25,
+    "lookback_days": 30,
+    "horizon_days": 7
+  },
+  "model_demo": {
+    "available": true,
+    "algorithm": "LSTM Neural Network",
+    "model_file": "ml\\_artifacts\\v1\\inventory_lstm.keras",
+    "trained_on": "Kaggle \u2014 Superstore daily totals (1,424 rolling 28-day windows)",
+    "benchmark_metrics": {
+      "Val loss (log MSE)": 6.9783,
+      "Val MAE (log)": 2.2825,
+      "Epochs run": 19
+    },
+    "architecture": "Sequential: LSTM(64) \u2192 Dropout \u2192 LSTM(32) \u2192 Dropout \u2192 Dense(7)",
+    "total_parameters": 29543,
+    "sample_predictions": [
+      {
+        "Day": "+1",
+        "Date": "2018-12-31",
+        "Predicted ($)": 244.4
+      },
+      {
+        "Day": "+2",
+        "Date": "2019-01-01",
+        "Predicted ($)": 249.32
+      },
+      {
+        "Day": "+3",
+        "Date": "2019-01-02",
+        "Predicted ($)": 237.21
+      },
+      {
+        "Day": "+4",
+        "Date": "2019-01-03",
+        "Predicted ($)": 247.4
+      },
+      {
+        "Day": "+5",
+        "Date": "2019-01-04",
+        "Predicted ($)": 254.57
+      },
+      {
+        "Day": "+6",
+        "Date": "2019-01-05",
+        "Predicted ($)": 249.68
+      },
+      {
+        "Day": "+7",
+        "Date": "2019-01-06",
+        "Predicted ($)": 243.94
+      }
+    ],
+    "explanation": "The LSTM was trained on Superstore daily totals to predict the next 7 days from the last 28. It is loaded fresh at request time and asked to forecast the 7 days after the dataset's final date."
+  },
+  "business_summary": {
+    "headline": "1 products are OUT OF STOCK with nothing on the way. Reorder before you lose more revenue.",
+    "tiles": [
+      {
+        "label": "Out of stock (nothing incoming)",
+        "value": "1 products"
+      },
+      {
+        "label": "Understocked",
+        "value": "0 products"
+      },
+      {
+        "label": "Dead stock (cash tied up)",
+        "value": "KSh0"
+      }
+    ],
+    "action_lists": [
+      {
+        "title": "Out of stock \u2014 nothing on the way, reorder now",
+        "rows": [
+          {
+            "Product": "Funghi",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "1",
+            "Need (7d)": "0",
+            "Days left": "0",
+            "Status": "Out of stock"
+          }
+        ]
+      },
+      {
+        "title": "Fast movers \u2014 top sellers this period",
+        "rows": [
+          {
+            "Product": "lahmimandi",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "7",
+            "Need (7d)": "2",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Cheese Burger",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "5",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Pizza Vegetarian",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "4",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Bacon Burger",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Pizza Margherita",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Pasta Bolognese",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Ice Tea",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Green Tea",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Water",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Salmon and Avocado",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "2",
+            "Need (7d)": "0",
+            "Days left": "0",
+            "Status": "Not stockable"
+          }
+        ]
+      }
+    ],
+    "footnote": "On-hand from stock_quant, incoming from open stock_move, sales from pos_order_line. Window 30 days, demand horizon 7 days. LSTM demand model loaded for benchmark. Currency: KES."
+  },
+  "notes": "### Stock health snapshot\n\nYou track **85 products** in your catalogue. Total on-hand: **0 units**, worth **KSh0** at cost.\n\n### Action items\n- **1 products are out of stock with nothing incoming** but customers are asking for them. Reorder immediately.\n- **22 products sell but aren't 'Storable' in Odoo**, so their stock isn't tracked. Switch them to Storable Product to get reorder alerts.\n\n### How the categories work\n- **Out of stock**: on-hand is zero, nothing incoming, and the product sells.\n- **Incoming soon**: on-hand is zero but a delivery is already on the way.\n- **Understocked**: on-hand + incoming still won't cover 7-day demand.\n- **Dead stock**: on-hand is positive AND zero sales in the window. Capital tied up.\n- **OK**: stock covers forecast demand and the product is selling.\n- **Not stockable**: product is Consumable/Service in Odoo, so stock isn't tracked.",
+  "n_rows": 85
+}

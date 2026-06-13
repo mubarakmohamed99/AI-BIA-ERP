@@ -1,0 +1,670 @@
+{
+  "job_id": "job_20260516_090233_1b7a34",
+  "app": "crm",
+  "object": "leads",
+  "analysis": "win_probability",
+  "label": "CRM Lead Win-Probability",
+  "generated_at": "2026-05-16T09:02:33.284372",
+  "params": {
+    "top_n": 50
+  },
+  "kpis": [
+    {
+      "label": "Sessions scored",
+      "value": 12330
+    },
+    {
+      "label": "High prob (\u226570%)",
+      "value": 1878
+    },
+    {
+      "label": "Medium (40\u201370%)",
+      "value": 419
+    },
+    {
+      "label": "Low (<40%)",
+      "value": 10033
+    },
+    {
+      "label": "Avg probability",
+      "value": 0.198
+    },
+    {
+      "label": "Model AUC (test)",
+      "value": 0.922
+    }
+  ],
+  "table": [
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 97.98,
+      "ProductRelated": 10,
+      "BounceRates": 0.0,
+      "ExitRates": 0.022222222,
+      "Revenue": true,
+      "win_probability": 0.9997974038124084,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": true,
+      "PageValues": 125.8939091,
+      "ProductRelated": 5,
+      "BounceRates": 0.0,
+      "ExitRates": 0.0,
+      "Revenue": true,
+      "win_probability": 0.9997962117195129,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 270.7846931,
+      "ProductRelated": 7,
+      "BounceRates": 0.0,
+      "ExitRates": 0.014285714,
+      "Revenue": true,
+      "win_probability": 0.9997827410697937,
+      "band": "high"
+    },
+    {
+      "Month": "Mar",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 88.78460596,
+      "ProductRelated": 10,
+      "BounceRates": 0.0,
+      "ExitRates": 0.022222222,
+      "Revenue": true,
+      "win_probability": 0.9997666478157043,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 128.8278691,
+      "ProductRelated": 17,
+      "BounceRates": 0.0,
+      "ExitRates": 0.013333333,
+      "Revenue": true,
+      "win_probability": 0.999708354473114,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 287.9537928,
+      "ProductRelated": 12,
+      "BounceRates": 0.0,
+      "ExitRates": 0.016666667,
+      "Revenue": true,
+      "win_probability": 0.9996509552001953,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 91.246,
+      "ProductRelated": 21,
+      "BounceRates": 0.0,
+      "ExitRates": 0.01,
+      "Revenue": true,
+      "win_probability": 0.9996453523635864,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 109.1211555,
+      "ProductRelated": 8,
+      "BounceRates": 0.0,
+      "ExitRates": 0.028571429,
+      "Revenue": true,
+      "win_probability": 0.9996402263641357,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 125.961749,
+      "ProductRelated": 10,
+      "BounceRates": 0.0,
+      "ExitRates": 0.022222222,
+      "Revenue": true,
+      "win_probability": 0.9996335506439209,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 124.9045858,
+      "ProductRelated": 6,
+      "BounceRates": 0.0,
+      "ExitRates": 0.016666667,
+      "Revenue": true,
+      "win_probability": 0.9995974898338318,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 93.77761706,
+      "ProductRelated": 16,
+      "BounceRates": 0.0,
+      "ExitRates": 0.002083333,
+      "Revenue": true,
+      "win_probability": 0.9995194673538208,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 115.98,
+      "ProductRelated": 19,
+      "BounceRates": 0.0,
+      "ExitRates": 0.011111111,
+      "Revenue": true,
+      "win_probability": 0.9994899034500122,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 151.5650523,
+      "ProductRelated": 17,
+      "BounceRates": 0.0,
+      "ExitRates": 0.013333333,
+      "Revenue": true,
+      "win_probability": 0.999488353729248,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 86.388,
+      "ProductRelated": 12,
+      "BounceRates": 0.0,
+      "ExitRates": 0.018181818,
+      "Revenue": true,
+      "win_probability": 0.9994470477104187,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 97.19657367,
+      "ProductRelated": 47,
+      "BounceRates": 0.0,
+      "ExitRates": 0.003333333,
+      "Revenue": true,
+      "win_probability": 0.999440610408783,
+      "band": "high"
+    },
+    {
+      "Month": "Oct",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 92.9041786,
+      "ProductRelated": 16,
+      "BounceRates": 0.0,
+      "ExitRates": 0.003921569,
+      "Revenue": true,
+      "win_probability": 0.999362051486969,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 103.1402899,
+      "ProductRelated": 20,
+      "BounceRates": 0.0,
+      "ExitRates": 0.00952381,
+      "Revenue": true,
+      "win_probability": 0.9993500113487244,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 124.032,
+      "ProductRelated": 14,
+      "BounceRates": 0.0,
+      "ExitRates": 0.015384615,
+      "Revenue": true,
+      "win_probability": 0.9993212223052979,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 239.98,
+      "ProductRelated": 13,
+      "BounceRates": 0.0,
+      "ExitRates": 0.016666667,
+      "Revenue": true,
+      "win_probability": 0.9992740750312805,
+      "band": "high"
+    },
+    {
+      "Month": "Sep",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 113.9293434,
+      "ProductRelated": 2,
+      "BounceRates": 0.0,
+      "ExitRates": 0.016666667,
+      "Revenue": true,
+      "win_probability": 0.9992629885673523,
+      "band": "high"
+    },
+    {
+      "Month": "Sep",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 78.56959864,
+      "ProductRelated": 9,
+      "BounceRates": 0.0,
+      "ExitRates": 0.011111111,
+      "Revenue": true,
+      "win_probability": 0.9992523789405823,
+      "band": "high"
+    },
+    {
+      "Month": "Aug",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 53.6853974,
+      "ProductRelated": 7,
+      "BounceRates": 0.0,
+      "ExitRates": 0.0,
+      "Revenue": true,
+      "win_probability": 0.9992291927337646,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 115.7819471,
+      "ProductRelated": 12,
+      "BounceRates": 0.0,
+      "ExitRates": 0.008333333,
+      "Revenue": true,
+      "win_probability": 0.9992237091064453,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 98.13692308,
+      "ProductRelated": 13,
+      "BounceRates": 0.0,
+      "ExitRates": 0.015384615,
+      "Revenue": true,
+      "win_probability": 0.9992050528526306,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 90.9285217,
+      "ProductRelated": 19,
+      "BounceRates": 0.0,
+      "ExitRates": 0.011764706,
+      "Revenue": true,
+      "win_probability": 0.9991559982299805,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 173.4697917,
+      "ProductRelated": 50,
+      "BounceRates": 0.0,
+      "ExitRates": 0.001666667,
+      "Revenue": true,
+      "win_probability": 0.9991499185562134,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 97.9922066,
+      "ProductRelated": 69,
+      "BounceRates": 0.0,
+      "ExitRates": 0.002985075,
+      "Revenue": true,
+      "win_probability": 0.9991335272789001,
+      "band": "high"
+    },
+    {
+      "Month": "Mar",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 109.176,
+      "ProductRelated": 17,
+      "BounceRates": 0.0,
+      "ExitRates": 0.001666667,
+      "Revenue": true,
+      "win_probability": 0.9991304278373718,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 58.788,
+      "ProductRelated": 8,
+      "BounceRates": 0.0,
+      "ExitRates": 0.028571429,
+      "Revenue": true,
+      "win_probability": 0.9991136193275452,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 179.307293,
+      "ProductRelated": 7,
+      "BounceRates": 0.0,
+      "ExitRates": 0.0,
+      "Revenue": true,
+      "win_probability": 0.9990243911743164,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 53.47457143,
+      "ProductRelated": 8,
+      "BounceRates": 0.0,
+      "ExitRates": 0.028571429,
+      "Revenue": true,
+      "win_probability": 0.9989689588546753,
+      "band": "high"
+    },
+    {
+      "Month": "Aug",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 50.4111604,
+      "ProductRelated": 14,
+      "BounceRates": 0.0,
+      "ExitRates": 0.0,
+      "Revenue": true,
+      "win_probability": 0.9989590644836426,
+      "band": "high"
+    },
+    {
+      "Month": "Mar",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": true,
+      "PageValues": 77.96,
+      "ProductRelated": 6,
+      "BounceRates": 0.0,
+      "ExitRates": 0.02,
+      "Revenue": true,
+      "win_probability": 0.9989234805107117,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 59.75418351,
+      "ProductRelated": 7,
+      "BounceRates": 0.0,
+      "ExitRates": 0.028571429,
+      "Revenue": true,
+      "win_probability": 0.99886155128479,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 61.58171224,
+      "ProductRelated": 60,
+      "BounceRates": 0.0,
+      "ExitRates": 0.003389831,
+      "Revenue": true,
+      "win_probability": 0.9988588094711304,
+      "band": "high"
+    },
+    {
+      "Month": "Sep",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 83.93274289,
+      "ProductRelated": 17,
+      "BounceRates": 0.0,
+      "ExitRates": 0.011111111,
+      "Revenue": true,
+      "win_probability": 0.9988319277763367,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": true,
+      "PageValues": 92.83857143,
+      "ProductRelated": 9,
+      "BounceRates": 0.0,
+      "ExitRates": 0.011428571,
+      "Revenue": true,
+      "win_probability": 0.9988270401954651,
+      "band": "high"
+    },
+    {
+      "Month": "Aug",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 37.96905976,
+      "ProductRelated": 8,
+      "BounceRates": 0.0,
+      "ExitRates": 0.0,
+      "Revenue": true,
+      "win_probability": 0.9988194108009338,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 89.2954867,
+      "ProductRelated": 36,
+      "BounceRates": 0.0,
+      "ExitRates": 0.005882353,
+      "Revenue": true,
+      "win_probability": 0.9987971782684326,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 100.7776,
+      "ProductRelated": 14,
+      "BounceRates": 0.0,
+      "ExitRates": 0.013333333,
+      "Revenue": true,
+      "win_probability": 0.9987918734550476,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 128.4686939,
+      "ProductRelated": 7,
+      "BounceRates": 0.0,
+      "ExitRates": 0.028571429,
+      "Revenue": true,
+      "win_probability": 0.9987770915031433,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": false,
+      "PageValues": 88.95486906,
+      "ProductRelated": 63,
+      "BounceRates": 0.0,
+      "ExitRates": 0.003225806,
+      "Revenue": true,
+      "win_probability": 0.9987731575965881,
+      "band": "high"
+    },
+    {
+      "Month": "Nov",
+      "VisitorType": "New_Visitor",
+      "Weekend": true,
+      "PageValues": 45.4642609,
+      "ProductRelated": 13,
+      "BounceRates": 0.0,
+      "ExitRates": 0.016666667,
+      "Revenue": true,
+      "win_probability": 0.9987651109695435,
+      "band": "high"
+    },
+    {
+      "Month": "Oct",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 83.80837784,
+      "ProductRelated": 32,
+      "BounceRates": 0.0,
+      "ExitRates": 0.0,
+      "Revenue": true,
+      "win_probability": 0.9987633228302002,
+      "band": "high"
+    },
+    {
+      "Month": "Dec",
+      "VisitorType": "Other",
+      "Weekend": false,
+      "PageValues": 360.9533839,
+      "ProductRelated": 44,
+      "BounceRates": 0.0,
+      "ExitRates": 0.004761905,
+      "Revenue": true,
+      "win_probability": 0.9987505674362183,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 43.252,
+      "ProductRelated": 14,
+      "BounceRates": 0.0,
+      "ExitRates": 0.013333333,
+      "Revenue": true,
+      "win_probability": 0.9987296462059021,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 36.256,
+      "ProductRelated": 10,
+      "BounceRates": 0.0,
+      "ExitRates": 0.022222222,
+      "Revenue": true,
+      "win_probability": 0.9987099170684814,
+      "band": "high"
+    },
+    {
+      "Month": "Mar",
+      "VisitorType": "Returning_Visitor",
+      "Weekend": true,
+      "PageValues": 81.2475,
+      "ProductRelated": 9,
+      "BounceRates": 0.0,
+      "ExitRates": 0.025,
+      "Revenue": true,
+      "win_probability": 0.9986862540245056,
+      "band": "high"
+    },
+    {
+      "Month": "Mar",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 74.088,
+      "ProductRelated": 12,
+      "BounceRates": 0.0,
+      "ExitRates": 0.018181818,
+      "Revenue": true,
+      "win_probability": 0.9986857771873474,
+      "band": "high"
+    },
+    {
+      "Month": "May",
+      "VisitorType": "New_Visitor",
+      "Weekend": false,
+      "PageValues": 72.30208696,
+      "ProductRelated": 24,
+      "BounceRates": 0.0,
+      "ExitRates": 0.004347826,
+      "Revenue": true,
+      "win_probability": 0.9986305236816406,
+      "band": "high"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "band",
+    "y": "n_leads",
+    "title": "CRM Lead Bands \u2014 XGBoost predictions on Online Shoppers benchmark",
+    "data": [
+      {
+        "band": "high",
+        "n_leads": 1878
+      },
+      {
+        "band": "medium",
+        "n_leads": 419
+      },
+      {
+        "band": "low",
+        "n_leads": 10033
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "XGBoost classifier (trained)",
+    "trained_on": "UCI / Kaggle Online Shoppers Intention",
+    "training_roc_auc": 0.9223226577966255,
+    "training_accuracy": 0.8828061638280617,
+    "training_f1": 0.6496969696969697,
+    "n_predictions": 12330,
+    "model_artifact": "ml\\_artifacts\\v1\\crm_xgboost.pkl"
+  },
+  "notes": "Scored 12330 sessions with the trained XGBoost classifier (training AUC = 0.922). Top 50 highest-probability sessions are shown in the table. Model: ml/_artifacts/v1/crm_xgboost.pkl",
+  "n_rows": 12330
+}

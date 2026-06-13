@@ -1,0 +1,44 @@
+<svg viewBox="0 0 760 540" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs><marker id="ar4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+  <text x="140" y="34" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">Odoo source tables</text>
+  <text x="640" y="34" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">Trained models</text>
+  <rect x="30" y="60" width="220" height="90" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <rect x="30" y="60" width="220" height="24" rx="6" fill="#534AB7"/>
+  <text x="140" y="76" text-anchor="middle" font-size="12" font-weight="500" fill="#FFFFFF" font-family="monospace, Arial">crm_lead</text>
+  <text x="140" y="106" text-anchor="middle" font-size="11" fill="#3C3489">partner_id, probability</text>
+  <text x="140" y="122" text-anchor="middle" font-size="11" fill="#3C3489">expected_revenue</text>
+  <text x="140" y="140" text-anchor="middle" font-size="10" fill="#534AB7">Odoo PostgreSQL</text>
+  <rect x="30" y="180" width="220" height="90" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <rect x="30" y="180" width="220" height="24" rx="6" fill="#534AB7"/>
+  <text x="140" y="196" text-anchor="middle" font-size="12" font-weight="500" fill="#FFFFFF" font-family="monospace, Arial">pos_order_line</text>
+  <text x="140" y="226" text-anchor="middle" font-size="11" fill="#3C3489">product_id, qty</text>
+  <text x="140" y="242" text-anchor="middle" font-size="11" fill="#3C3489">price_unit, date_order</text>
+  <text x="140" y="260" text-anchor="middle" font-size="10" fill="#534AB7">Odoo PostgreSQL</text>
+  <rect x="30" y="300" width="220" height="90" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <rect x="30" y="300" width="220" height="24" rx="6" fill="#534AB7"/>
+  <text x="140" y="316" text-anchor="middle" font-size="12" font-weight="500" fill="#FFFFFF" font-family="monospace, Arial">stock_move</text>
+  <text x="140" y="346" text-anchor="middle" font-size="11" fill="#3C3489">product_id, qty</text>
+  <text x="140" y="362" text-anchor="middle" font-size="11" fill="#3C3489">date, location_id</text>
+  <text x="140" y="380" text-anchor="middle" font-size="10" fill="#534AB7">Odoo PostgreSQL</text>
+  <rect x="30" y="420" width="220" height="90" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <rect x="30" y="420" width="220" height="24" rx="6" fill="#534AB7"/>
+  <text x="140" y="436" text-anchor="middle" font-size="12" font-weight="500" fill="#FFFFFF" font-family="monospace, Arial">account_move</text>
+  <text x="140" y="466" text-anchor="middle" font-size="11" fill="#3C3489">date, amount_total</text>
+  <text x="140" y="482" text-anchor="middle" font-size="11" fill="#3C3489">move_type, partner_id</text>
+  <text x="140" y="500" text-anchor="middle" font-size="10" fill="#534AB7">Odoo PostgreSQL</text>
+  <rect x="540" y="60" width="200" height="64" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="640" y="88" text-anchor="middle" font-size="12" font-weight="500" fill="#085041">XGBoost (CRM)</text>
+  <text x="640" y="108" text-anchor="middle" font-size="11" fill="#0F6E56">Lead win-probability</text>
+  <rect x="540" y="152" width="200" height="64" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="640" y="180" text-anchor="middle" font-size="12" font-weight="500" fill="#085041">XGBoost (POS)</text>
+  <text x="640" y="200" text-anchor="middle" font-size="11" fill="#0F6E56">Weekly demand</text>
+  <rect x="540" y="244" width="200" height="64" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="640" y="272" text-anchor="middle" font-size="12" font-weight="500" fill="#085041">LSTM (inventory)</text>
+  <text x="640" y="292" text-anchor="middle" font-size="11" fill="#0F6E56">Stock health</text>
+  <path d="M 250,105 C 395,105 395,92 540,92" fill="none" stroke="#6B7280" stroke-width="1.3" marker-end="url(#ar4)"/>
+  <path d="M 250,225 C 395,225 395,184 540,184" fill="none" stroke="#6B7280" stroke-width="1.3" marker-end="url(#ar4)"/>
+  <path d="M 250,345 C 395,345 395,276 540,276" fill="none" stroke="#6B7280" stroke-width="1.3" marker-end="url(#ar4)"/>
+  <path d="M 250,105 C 395,105 395,184 540,184" fill="none" stroke="#6B7280" stroke-width="1.3" marker-end="url(#ar4)"/>
+  <path d="M 250,225 C 395,225 395,276 540,276" fill="none" stroke="#6B7280" stroke-width="1.3" marker-end="url(#ar4)"/>
+  <text x="380" y="525" text-anchor="middle" font-size="11" font-style="italic" fill="#6B7280">Logical data model, ERP tables to model features</text>
+</svg>

@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ai_bia_prediction_user,ai.bia.prediction.user,model_ai_bia_prediction,base.group_user,1,0,0,0
+access_ai_bia_prediction_manager,ai.bia.prediction.manager,model_ai_bia_prediction,base.group_system,1,1,1,1
+access_ai_bia_analysis_job_user,ai.bia.analysis.job.user,model_ai_bia_analysis_job,base.group_user,1,0,0,0
+access_ai_bia_analysis_job_manager,ai.bia.analysis.job.manager,model_ai_bia_analysis_job,base.group_system,1,1,1,1
+access_ai_bia_analysis_wizard_user,ai.bia.analysis.wizard.user,model_ai_bia_analysis_wizard,base.group_user,1,1,1,1
+access_ai_bia_dataset_browser_user,ai.bia.dataset.browser.user,model_ai_bia_dataset_browser,base.group_user,1,1,1,1

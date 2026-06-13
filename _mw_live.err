@@ -1,0 +1,58 @@
+INFO:     Started server process [7012]
+INFO:     Waiting for application startup.
+INFO:middleware:Starting middleware against Odoo at http://localhost:8069/bia_dev
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+INFO:middleware.services.analysis_engine:Running analysis pos/products/top_sellers with params={'top_n': 200, 'horizon_weeks': 8, 'days_window': 90}
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+INFO:middleware.services.job_store:Job job_20260525_184508_719c94 saved to data\jobs\job_20260525_184508_719c94.json
+INFO:middleware.services.odoo_client:Connecting to Odoo jsonrpc://localhost:8069 db=bia_dev
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+INFO:middleware.services.analysis_engine:Running analysis pos/products/top_sellers with params={'top_n': 200, 'horizon_weeks': 8, 'days_window': 90}
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+INFO:middleware.services.job_store:Job job_20260526_053509_22d69d saved to data\jobs\job_20260526_053509_22d69d.json
+INFO:middleware.services.odoo_client:Connecting to Odoo jsonrpc://localhost:8069 db=bia_dev
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+INFO:middleware.services.analysis_engine:Running analysis crm/leads/win_probability with params={'top_n': 50, 'days_window': 90}
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+INFO:middleware.services.job_store:Job job_20260526_053815_d2cb8c saved to data\jobs\job_20260526_053815_d2cb8c.json
+INFO:middleware.services.odoo_client:Connecting to Odoo jsonrpc://localhost:8069 db=bia_dev
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+INFO:middleware.services.analysis_engine:Running analysis inventory/products/demand_forecast with params={'days_window': 90}
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+C:\Users\ADMIN\OneDrive\Desktop\AI-BIA-ERP\extraction\extractor.py:82: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  return pd.read_sql_query(sql, conn, params=params)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1779774399.844469    1112 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1779774410.106804    1112 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1779774413.261807    1112 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO:middleware.services.job_store:Job job_20260526_054654_f52ed5 saved to data\jobs\job_20260526_054654_f52ed5.json
+INFO:middleware.services.odoo_client:Connecting to Odoo jsonrpc://localhost:8069 db=bia_dev

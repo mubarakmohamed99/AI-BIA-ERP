@@ -1,0 +1,343 @@
+{
+  "job_id": "job_20260519_095840_401f4f",
+  "app": "inventory",
+  "object": "products",
+  "analysis": "demand_forecast",
+  "label": "7-Day Demand Forecast (LSTM)",
+  "generated_at": "2026-05-19T09:58:40.941112",
+  "params": {},
+  "kpis": [
+    {
+      "label": "Active SKUs (last 28 days)",
+      "value": 46
+    },
+    {
+      "label": "Days with activity",
+      "value": "8 / 28",
+      "delta": "29% utilization"
+    },
+    {
+      "label": "Total units moved",
+      "value": "1,550"
+    },
+    {
+      "label": "Avg daily units",
+      "value": "193.8"
+    },
+    {
+      "label": "Forecast units (next 7 days)",
+      "value": "1,356"
+    },
+    {
+      "label": "Top-3 demand concentration",
+      "value": "49.9%"
+    }
+  ],
+  "table": [
+    {
+      "Product": "Large Cabinet",
+      "Total Units (last 28d)": 500.0,
+      "Avg Units / Day": 17.86,
+      "Forecast (next 7d)": 125.0,
+      "% of Demand": 32.3
+    },
+    {
+      "Product": "Drawer",
+      "Total Units (last 28d)": 183.0,
+      "Avg Units / Day": 6.54,
+      "Forecast (next 7d)": 45.8,
+      "% of Demand": 11.8
+    },
+    {
+      "Product": "Cable Management Box",
+      "Total Units (last 28d)": 90.0,
+      "Avg Units / Day": 3.21,
+      "Forecast (next 7d)": 22.5,
+      "% of Demand": 5.8
+    },
+    {
+      "Product": "Customizable Desk",
+      "Total Units (last 28d)": 70.0,
+      "Avg Units / Day": 2.5,
+      "Forecast (next 7d)": 17.5,
+      "% of Demand": 4.5
+    },
+    {
+      "Product": "Customizable Desk",
+      "Total Units (last 28d)": 65.0,
+      "Avg Units / Day": 2.32,
+      "Forecast (next 7d)": 16.2,
+      "% of Demand": 4.2
+    },
+    {
+      "Product": "Desk Combination",
+      "Total Units (last 28d)": 60.0,
+      "Avg Units / Day": 2.14,
+      "Forecast (next 7d)": 15.0,
+      "% of Demand": 3.9
+    },
+    {
+      "Product": "Customizable Desk",
+      "Total Units (last 28d)": 55.0,
+      "Avg Units / Day": 1.96,
+      "Forecast (next 7d)": 13.7,
+      "% of Demand": 3.5
+    },
+    {
+      "Product": "Drawer Case Black",
+      "Total Units (last 28d)": 55.0,
+      "Avg Units / Day": 1.96,
+      "Forecast (next 7d)": 13.7,
+      "% of Demand": 3.5
+    },
+    {
+      "Product": "Drawer Black",
+      "Total Units (last 28d)": 55.0,
+      "Avg Units / Day": 1.96,
+      "Forecast (next 7d)": 13.7,
+      "% of Demand": 3.5
+    },
+    {
+      "Product": "Customizable Desk",
+      "Total Units (last 28d)": 50.0,
+      "Avg Units / Day": 1.79,
+      "Forecast (next 7d)": 12.5,
+      "% of Demand": 3.2
+    }
+  ],
+  "chart_spec": {
+    "type": "line",
+    "x": "date",
+    "y": "units",
+    "color": "kind",
+    "title": "Recent demand (actual) + next 7-day forecast",
+    "data": [
+      {
+        "date": "2026-05-03",
+        "kind": "actual",
+        "units": 5.0
+      },
+      {
+        "date": "2026-05-06",
+        "kind": "actual",
+        "units": 1188.0
+      },
+      {
+        "date": "2026-05-10",
+        "kind": "actual",
+        "units": 16.0
+      },
+      {
+        "date": "2026-05-12",
+        "kind": "actual",
+        "units": 4.0
+      },
+      {
+        "date": "2026-05-13",
+        "kind": "actual",
+        "units": 5.0
+      },
+      {
+        "date": "2026-05-17",
+        "kind": "actual",
+        "units": 311.0
+      },
+      {
+        "date": "2026-05-18",
+        "kind": "actual",
+        "units": 1.0
+      },
+      {
+        "date": "2026-05-19",
+        "kind": "actual",
+        "units": 20.0
+      },
+      {
+        "date": "2026-05-20",
+        "kind": "forecast",
+        "units": 193.8
+      },
+      {
+        "date": "2026-05-21",
+        "kind": "forecast",
+        "units": 193.8
+      },
+      {
+        "date": "2026-05-22",
+        "kind": "forecast",
+        "units": 193.8
+      },
+      {
+        "date": "2026-05-23",
+        "kind": "forecast",
+        "units": 193.8
+      },
+      {
+        "date": "2026-05-24",
+        "kind": "forecast",
+        "units": 193.8
+      },
+      {
+        "date": "2026-05-25",
+        "kind": "forecast",
+        "units": 193.8
+      },
+      {
+        "date": "2026-05-26",
+        "kind": "forecast",
+        "units": 193.8
+      }
+    ]
+  },
+  "model_metrics": {
+    "n_skus": 46,
+    "total_units_moved": 1550.0,
+    "avg_daily_units": 193.75,
+    "forecast_units": 1356.25,
+    "forecast_horizon_days": 7,
+    "top3_concentration_pct": 49.9,
+    "days_of_stock": 8.0,
+    "reorder_cost": 0.0,
+    "sales_at_risk": 0.0,
+    "lookback_days": 28
+  },
+  "model_demo": {
+    "available": true,
+    "algorithm": "LSTM Neural Network",
+    "model_file": "ml\\_artifacts\\v1\\inventory_lstm.keras",
+    "trained_on": "Kaggle \u2014 Superstore daily totals (1,424 rolling 28-day windows)",
+    "benchmark_metrics": {
+      "Val loss (log MSE)": 6.9783,
+      "Val MAE (log)": 2.2825,
+      "Epochs run": 19
+    },
+    "architecture": "Sequential: LSTM(64) \u2192 Dropout \u2192 LSTM(32) \u2192 Dropout \u2192 Dense(7)",
+    "total_parameters": 29543,
+    "sample_predictions": [
+      {
+        "Day": "+1",
+        "Date": "2018-12-31",
+        "Predicted ($)": 244.4
+      },
+      {
+        "Day": "+2",
+        "Date": "2019-01-01",
+        "Predicted ($)": 249.32
+      },
+      {
+        "Day": "+3",
+        "Date": "2019-01-02",
+        "Predicted ($)": 237.21
+      },
+      {
+        "Day": "+4",
+        "Date": "2019-01-03",
+        "Predicted ($)": 247.4
+      },
+      {
+        "Day": "+5",
+        "Date": "2019-01-04",
+        "Predicted ($)": 254.57
+      },
+      {
+        "Day": "+6",
+        "Date": "2019-01-05",
+        "Predicted ($)": 249.68
+      },
+      {
+        "Day": "+7",
+        "Date": "2019-01-06",
+        "Predicted ($)": 243.94
+      }
+    ],
+    "explanation": "The LSTM was trained on Superstore daily totals to predict the next 7 days from the last 28. It is loaded fresh at request time and asked to forecast the 7 days after the dataset's final date."
+  },
+  "business_summary": {
+    "headline": "Stock covers the next 8 days. No reorder needed.",
+    "tiles": [
+      {
+        "label": "Days of stock remaining",
+        "value": "8"
+      },
+      {
+        "label": "Cost to reorder now",
+        "value": "KSh0"
+      },
+      {
+        "label": "Sales at risk if you wait",
+        "value": "KSh0",
+        "emphasis": false
+      }
+    ],
+    "action_lists": [
+      {
+        "title": "Reorder priority \u2014 top SKUs by forecasted demand (next 7d)",
+        "rows": [
+          {
+            "Product": "Large Cabinet",
+            "Forecast": "125.0",
+            "Avg/Day": "17.9",
+            "Share": "32.3%"
+          },
+          {
+            "Product": "Drawer",
+            "Forecast": "45.8",
+            "Avg/Day": "6.5",
+            "Share": "11.8%"
+          },
+          {
+            "Product": "Cable Management Box",
+            "Forecast": "22.5",
+            "Avg/Day": "3.2",
+            "Share": "5.8%"
+          },
+          {
+            "Product": "Customizable Desk",
+            "Forecast": "17.5",
+            "Avg/Day": "2.5",
+            "Share": "4.5%"
+          },
+          {
+            "Product": "Customizable Desk",
+            "Forecast": "16.2",
+            "Avg/Day": "2.3",
+            "Share": "4.2%"
+          },
+          {
+            "Product": "Desk Combination",
+            "Forecast": "15.0",
+            "Avg/Day": "2.1",
+            "Share": "3.9%"
+          },
+          {
+            "Product": "Customizable Desk",
+            "Forecast": "13.7",
+            "Avg/Day": "2.0",
+            "Share": "3.5%"
+          },
+          {
+            "Product": "Drawer Case Black",
+            "Forecast": "13.7",
+            "Avg/Day": "2.0",
+            "Share": "3.5%"
+          },
+          {
+            "Product": "Drawer Black",
+            "Forecast": "13.7",
+            "Avg/Day": "2.0",
+            "Share": "3.5%"
+          },
+          {
+            "Product": "Customizable Desk",
+            "Forecast": "12.5",
+            "Avg/Day": "1.8",
+            "Share": "3.2%"
+          }
+        ]
+      }
+    ],
+    "footnote": "LSTM 7-day forecast vs current on-hand \u00d7 unit value. 46 active SKUs. Currency: KES."
+  },
+  "notes": "### Inventory demand snapshot\n\nOver the last **28 days** there were **1,550 unit movements** across **46 products**, on **8 of 28 days** (29% of days had activity).\n\n### Next 7 days \u2014 what to expect\n- Projected demand: **1,356 units** (193.8 units/day on average).\n- Top product right now: **Large Cabinet** \u2014 500 units moved.\n- Demand is well-distributed across products (49.9% in top 3) \u2014 healthy diversification.\n\n### Recommended action\n- Open the table below, sort by **Forecast (next 7d)**, and confirm you have at least that much stock on hand for the top 10 products.\n- Use the chart to see if recent demand is **trending up or down** \u2014 if the forecast line looks too flat compared to recent peaks, consider over-ordering by 10\u201320% on key SKUs.",
+  "n_rows": 46
+}

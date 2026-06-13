@@ -1,0 +1,473 @@
+{
+  "job_id": "job_20260519_131111_cf2bd1",
+  "app": "pos",
+  "object": "products",
+  "analysis": "top_sellers",
+  "label": "POS Top-Sellers + Demand Forecast",
+  "generated_at": "2026-05-19T13:11:11.466644",
+  "params": {
+    "top_n": 10,
+    "horizon_weeks": 8
+  },
+  "kpis": [
+    {
+      "label": "Products sold (last 30 days)",
+      "value": 10
+    },
+    {
+      "label": "Total units sold",
+      "value": "36"
+    },
+    {
+      "label": "Total revenue",
+      "value": "KSh5,845"
+    },
+    {
+      "label": "Avg daily revenue",
+      "value": "KSh195"
+    },
+    {
+      "label": "#1 best-seller",
+      "value": "lahmimandi",
+      "delta": "KSh5,600"
+    },
+    {
+      "label": "Top-3 concentration",
+      "value": "97.7%",
+      "delta": "KSh5,713 of KSh5,845"
+    },
+    {
+      "label": "Forecast revenue (next 8 weeks)",
+      "value": "KSh10,910"
+    }
+  ],
+  "table": [
+    {
+      "product_id": 83,
+      "Product": "lahmimandi",
+      "Units Sold": 7.0,
+      "Revenue (KSh)": 5600.0,
+      "# Orders": 7,
+      "Avg Units / Day": 0.23,
+      "Projected Units (next 8w)": 12.9,
+      "% of Revenue": 95.8
+    },
+    {
+      "product_id": 59,
+      "Product": "Cheese Burger",
+      "Units Sold": 5.0,
+      "Revenue (KSh)": 43.08,
+      "# Orders": 2,
+      "Avg Units / Day": 0.17,
+      "Projected Units (next 8w)": 9.5,
+      "% of Revenue": 0.7
+    },
+    {
+      "product_id": 61,
+      "Product": "Pizza Vegetarian",
+      "Units Sold": 4.0,
+      "Revenue (KSh)": 69.64,
+      "# Orders": 4,
+      "Avg Units / Day": 0.13,
+      "Projected Units (next 8w)": 7.3,
+      "% of Revenue": 1.2
+    },
+    {
+      "product_id": 58,
+      "Product": "Bacon Burger",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 27.34,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 0.5
+    },
+    {
+      "product_id": 60,
+      "Product": "Pizza Margherita",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 41.8,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 0.7
+    },
+    {
+      "product_id": 64,
+      "Product": "Pasta Bolognese",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 14.94,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 0.3
+    },
+    {
+      "product_id": 79,
+      "Product": "Ice Tea",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 7.6499999999999995,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 77,
+      "Product": "Green Tea",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 16.35,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 0.3
+    },
+    {
+      "product_id": 74,
+      "Product": "Water",
+      "Units Sold": 3.0,
+      "Revenue (KSh)": 5.5600000000000005,
+      "# Orders": 3,
+      "Avg Units / Day": 0.1,
+      "Projected Units (next 8w)": 5.6,
+      "% of Revenue": 0.1
+    },
+    {
+      "product_id": 72,
+      "Product": "Salmon and Avocado",
+      "Units Sold": 2.0,
+      "Revenue (KSh)": 18.5,
+      "# Orders": 1,
+      "Avg Units / Day": 0.07,
+      "Projected Units (next 8w)": 3.9,
+      "% of Revenue": 0.3
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "product_name",
+    "y": "revenue",
+    "title": "Top 10 products by revenue \u2014 last 30 days",
+    "data": [
+      {
+        "product_name": "lahmimandi",
+        "units_sold": 7.0,
+        "revenue": 5600.0,
+        "n_orders": 7,
+        "share_of_revenue_pct": 95.8,
+        "projected_next_period": 12.9
+      },
+      {
+        "product_name": "Cheese Burger",
+        "units_sold": 5.0,
+        "revenue": 43.08,
+        "n_orders": 2,
+        "share_of_revenue_pct": 0.7,
+        "projected_next_period": 9.5
+      },
+      {
+        "product_name": "Pizza Vegetarian",
+        "units_sold": 4.0,
+        "revenue": 69.64,
+        "n_orders": 4,
+        "share_of_revenue_pct": 1.2,
+        "projected_next_period": 7.3
+      },
+      {
+        "product_name": "Bacon Burger",
+        "units_sold": 3.0,
+        "revenue": 27.34,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.5,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Pizza Margherita",
+        "units_sold": 3.0,
+        "revenue": 41.8,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.7,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Pasta Bolognese",
+        "units_sold": 3.0,
+        "revenue": 14.94,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.3,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Ice Tea",
+        "units_sold": 3.0,
+        "revenue": 7.6499999999999995,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Green Tea",
+        "units_sold": 3.0,
+        "revenue": 16.35,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.3,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Water",
+        "units_sold": 3.0,
+        "revenue": 5.5600000000000005,
+        "n_orders": 3,
+        "share_of_revenue_pct": 0.1,
+        "projected_next_period": 5.6
+      },
+      {
+        "product_name": "Salmon and Avocado",
+        "units_sold": 2.0,
+        "revenue": 18.5,
+        "n_orders": 1,
+        "share_of_revenue_pct": 0.3,
+        "projected_next_period": 3.9
+      }
+    ]
+  },
+  "model_metrics": {
+    "n_products": 10,
+    "total_units": 36.0,
+    "total_revenue": 5844.86,
+    "top3_concentration_pct": 97.7,
+    "avg_daily_revenue": 194.83,
+    "forecast_horizon_weeks": 8,
+    "forecast_revenue": 10910.41,
+    "top1_name": "lahmimandi",
+    "top1_monthly_revenue": 5600.0,
+    "stockout_cost_per_day": 186.67,
+    "slow_movers_count": 9,
+    "slow_movers_revenue_share_pct": 4.2,
+    "slow_movers_revenue": 244.86,
+    "lookback_days": 30
+  },
+  "model_demo": {
+    "available": true,
+    "algorithm": "XGBoost Regressor",
+    "model_file": "ml\\_artifacts\\v1\\sales_xgboost.pkl",
+    "trained_on": "Kaggle \u2014 Superstore Sales (3,503 sub-category \u00d7 weekly rows, log-target)",
+    "benchmark_metrics": {
+      "R2_log": 0.218,
+      "MAE_log": 2.0245,
+      "RMSE_log": 2.6305
+    },
+    "n_predictions": 3503,
+    "sample_predictions": [
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-05",
+        "Actual": 31.2,
+        "Predicted": 33.20000076293945,
+        "Abs Error": 2.0
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-12",
+        "Actual": 796.69,
+        "Predicted": 680.9299926757812,
+        "Abs Error": 115.76
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-19",
+        "Actual": 0.0,
+        "Predicted": 1.25,
+        "Abs Error": 1.25
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-01-26",
+        "Actual": 468.9,
+        "Predicted": 285.0199890136719,
+        "Abs Error": 183.88
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-02",
+        "Actual": 115.36,
+        "Predicted": 89.43000030517578,
+        "Abs Error": 25.93
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-09",
+        "Actual": 474.42,
+        "Predicted": 210.42999267578125,
+        "Abs Error": 263.99
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-16",
+        "Actual": 62.31,
+        "Predicted": 33.7599983215332,
+        "Abs Error": 28.55
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-02-23",
+        "Actual": 0.0,
+        "Predicted": 2.4600000381469727,
+        "Abs Error": 2.46
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-03-02",
+        "Actual": 479.97,
+        "Predicted": 221.3000030517578,
+        "Abs Error": 258.67
+      },
+      {
+        "Sub-Category": "Accessories",
+        "Week": "2015-03-09",
+        "Actual": 115.76,
+        "Predicted": 208.35000610351562,
+        "Abs Error": 92.59
+      }
+    ],
+    "top_features": [
+      {
+        "feature": "roll_mean_13",
+        "importance": 0.1816
+      },
+      {
+        "feature": "quarter",
+        "importance": 0.1403
+      },
+      {
+        "feature": "roll_mean_8",
+        "importance": 0.0705
+      },
+      {
+        "feature": "roll_mean_4",
+        "importance": 0.0648
+      },
+      {
+        "feature": "weekofyear",
+        "importance": 0.0632
+      },
+      {
+        "feature": "roll_std_8",
+        "importance": 0.0527
+      },
+      {
+        "feature": "lag_4",
+        "importance": 0.0465
+      },
+      {
+        "feature": "roll_std_13",
+        "importance": 0.0457
+      }
+    ],
+    "explanation": "The XGBoost regressor was trained on weekly sales per sub-category (log-transformed target). It is loaded fresh and predicts on the Superstore benchmark at request time, showing actual-vs-predicted alongside the features that drive sales."
+  },
+  "business_summary": {
+    "headline": "98% of revenue depends on 3 products. A stockout costs about KSh187 per day.",
+    "tiles": [
+      {
+        "label": "lahmimandi \u2014 monthly revenue",
+        "value": "KSh5,600"
+      },
+      {
+        "label": "Slow movers \u2014 earn under 10% of #1 seller",
+        "value": "9 products  \u00b7  4.2% of revenue"
+      },
+      {
+        "label": "Forecast revenue (8w)",
+        "value": "KSh10,910"
+      }
+    ],
+    "action_lists": [
+      {
+        "title": "Protect \u2014 never let these stock out",
+        "rows": [
+          {
+            "Product": "lahmimandi",
+            "Revenue": "KSh5,600",
+            "Units": 7,
+            "Orders": 7
+          },
+          {
+            "Product": "Cheese Burger",
+            "Revenue": "KSh43",
+            "Units": 5,
+            "Orders": 2
+          },
+          {
+            "Product": "Pizza Vegetarian",
+            "Revenue": "KSh70",
+            "Units": 4,
+            "Orders": 4
+          }
+        ]
+      },
+      {
+        "title": "Clear \u2014 slow movers under 10% of top seller",
+        "rows": [
+          {
+            "Product": "Water",
+            "Revenue": "KSh6",
+            "Units": 3,
+            "Orders": 3
+          },
+          {
+            "Product": "Ice Tea",
+            "Revenue": "KSh8",
+            "Units": 3,
+            "Orders": 3
+          },
+          {
+            "Product": "Pasta Bolognese",
+            "Revenue": "KSh15",
+            "Units": 3,
+            "Orders": 3
+          },
+          {
+            "Product": "Green Tea",
+            "Revenue": "KSh16",
+            "Units": 3,
+            "Orders": 3
+          },
+          {
+            "Product": "Salmon and Avocado",
+            "Revenue": "KSh18",
+            "Units": 2,
+            "Orders": 1
+          },
+          {
+            "Product": "Bacon Burger",
+            "Revenue": "KSh27",
+            "Units": 3,
+            "Orders": 3
+          },
+          {
+            "Product": "Pizza Margherita",
+            "Revenue": "KSh42",
+            "Units": 3,
+            "Orders": 3
+          },
+          {
+            "Product": "Cheese Burger",
+            "Revenue": "KSh43",
+            "Units": 5,
+            "Orders": 2
+          },
+          {
+            "Product": "Pizza Vegetarian",
+            "Revenue": "KSh70",
+            "Units": 4,
+            "Orders": 4
+          }
+        ]
+      }
+    ],
+    "footnote": "From 30 days of POS orders \u00d7 XGBoost regressor projection. 10 products active in window. Currency: KES."
+  },
+  "notes": "### POS performance overview\n\nIn the last **30 days** you sold **36 units** of **10 products** for **KSh5,845** in revenue.\n\n### Best-sellers\n- **lahmimandi** is your #1 seller \u2014 KSh5,600 (95.8% of total revenue).\n- **Cheese Burger** \u2014 KSh43.\n- **Pizza Vegetarian** \u2014 KSh70.\n\nYour top 3 products account for **97.7%** of POS revenue. Revenue is concentrated in the top 3 \u2014 consider diversifying or protecting these SKUs against stockouts.\n\n### Forecast\n- Projected POS revenue for the **next 8 weeks**: **KSh10,910** (based on the current daily run-rate of KSh195/day).\n- Each product's projected units for the same window appear in the table column **Projected Units**.",
+  "n_rows": 10
+}

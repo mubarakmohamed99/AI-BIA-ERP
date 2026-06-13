@@ -1,0 +1,717 @@
+{
+  "job_id": "job_20260517_053850_fd74e4",
+  "app": "crm",
+  "object": "leads",
+  "analysis": "win_probability",
+  "label": "CRM Lead Win-Probability",
+  "generated_at": "2026-05-17T05:38:50.524547",
+  "params": {
+    "days_window": 365
+  },
+  "kpis": [
+    {
+      "label": "Total leads",
+      "value": 48,
+      "delta": "last 365 days"
+    },
+    {
+      "label": "\ud83d\udd25 Hot leads (\u226570%)",
+      "value": 7,
+      "delta": "14.6% of pipeline"
+    },
+    {
+      "label": "\ud83c\udf24 Warm leads (40\u201370%)",
+      "value": 25,
+      "delta": "52.1%"
+    },
+    {
+      "label": "\u2744 Cold leads (<40%)",
+      "value": 16,
+      "delta": "33.3%"
+    },
+    {
+      "label": "Average win-likelihood",
+      "value": "48.7%"
+    },
+    {
+      "label": "Total pipeline value",
+      "value": "$788,475,611,809"
+    },
+    {
+      "label": "Hot pipeline value",
+      "value": "$788,474,897,065",
+      "delta": "100.0% of pipeline"
+    },
+    {
+      "label": "At-risk (Cold) pipeline",
+      "value": "$33,975"
+    }
+  ],
+  "table": [
+    {
+      "Lead": "68kdkf",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 78000.0,
+      "Sales Probability %": 99.0,
+      "Age (days)": 0,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 79.8,
+      "Status": "Hot"
+    },
+    {
+      "Lead": "jhdfhhdf",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 9899.0,
+      "Sales Probability %": 99.0,
+      "Age (days)": 0,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 79.8,
+      "Status": "Hot"
+    },
+    {
+      "Lead": "YYYYYYYYYYYYY",
+      "Stage": {
+        "en_US": "Won"
+      },
+      "Expected Revenue ($)": 787887888788.0,
+      "Sales Probability %": 90.0,
+      "Age (days)": 0,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 78.0,
+      "Status": "Hot"
+    },
+    {
+      "Lead": "Interest in your products",
+      "Stage": {
+        "en_US": "Won"
+      },
+      "Expected Revenue ($)": 2000.0,
+      "Sales Probability %": 100.0,
+      "Age (days)": 11,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 77.6,
+      "Status": "Hot"
+    },
+    {
+      "Lead": "Distributor Contract",
+      "Stage": {
+        "en_US": "Won"
+      },
+      "Expected Revenue ($)": 19800.0,
+      "Sales Probability %": 100.0,
+      "Age (days)": 17,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 76.2,
+      "Status": "Hot"
+    },
+    {
+      "Lead": "Access to Online Catalog",
+      "Stage": {
+        "en_US": "Won"
+      },
+      "Expected Revenue ($)": 2000.0,
+      "Sales Probability %": 100.0,
+      "Age (days)": 17,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 76.2,
+      "Status": "Hot"
+    },
+    {
+      "Lead": "SJHFKSDJHSK",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 586896578.0,
+      "Sales Probability %": 71.62,
+      "Age (days)": 0,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 74.3,
+      "Status": "Hot"
+    },
+    {
+      "Lead": "Customizable Desk",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 15000.0,
+      "Sales Probability %": 65.5,
+      "Age (days)": 17,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 69.3,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Need 20 Desks",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 60000.0,
+      "Sales Probability %": 90.0,
+      "Age (days)": 17,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 64.2,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Balmer Inc: Potential Distributor",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 1000.0,
+      "Sales Probability %": 35.0,
+      "Age (days)": 13,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 64.1,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Info about services",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 25000.0,
+      "Sales Probability %": 30.0,
+      "Age (days)": 11,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 63.6,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "5 VP Chairs",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 5600.0,
+      "Sales Probability %": 30.0,
+      "Age (days)": 18,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 62.0,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "DeltaPC: 10 Computer Desks",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 35000.0,
+      "Sales Probability %": 25.0,
+      "Age (days)": 17,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 61.2,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Need info about pricing",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 28443.0,
+      "Sales Probability %": 80.0,
+      "Age (days)": 28,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 59.8,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Modern Open Space",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 4500.0,
+      "Sales Probability %": 60.0,
+      "Age (days)": 11,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 59.6,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Need a price: urgent",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 4482.0,
+      "Sales Probability %": 90.0,
+      "Age (days)": 42,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 58.7,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Office Design and Architecture",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 9000.0,
+      "Sales Probability %": 1.84,
+      "Age (days)": 11,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 57.9,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Office Design Project",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 24000.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 11,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 57.6,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Furnish a 60m\u00b2 office",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 7500.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 11,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 57.6,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Global Solutions: Furnitures",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 3800.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 12,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 57.3,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Open Space Design",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 11000.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 16,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 56.4,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Design New Shelves",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 54587.0,
+      "Sales Probability %": 81.0,
+      "Age (days)": 55,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 54.0,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Devis pour 150 tapis",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 40000.0,
+      "Sales Probability %": 10.0,
+      "Age (days)": 40,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 53.1,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Quote for 12 Tables",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 40000.0,
+      "Sales Probability %": 10.0,
+      "Age (days)": 11,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 49.6,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Furnitures for new location",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 22500.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 28,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 47.8,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Recurring delivery contract",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 36221.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 40,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 45.1,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Trelian New Offices",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 88715.0,
+      "Sales Probability %": 12.0,
+      "Age (days)": 34,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 44.8,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Custom Desks (100 pieces)",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 9987.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 47,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 43.6,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Branded Furniture",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 7784.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 50,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 42.9,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Office chairs",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 5474.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 58,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 41.1,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Quote for 35 windows",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 41421.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 62,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 40.2,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Modernize old offices",
+      "Stage": {
+        "en_US": "Proposition"
+      },
+      "Expected Revenue ($)": 99755.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 62,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 40.2,
+      "Status": "Warm"
+    },
+    {
+      "Lead": "Quote for 600 Chairs",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 22500.0,
+      "Sales Probability %": 20.0,
+      "Age (days)": 71,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 38.2,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Pricing for 25 desks",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 50.0,
+      "Age (days)": 12,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 37.3,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Quotation for 50 Chairs",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 50.0,
+      "Age (days)": 14,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 36.9,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Design Software",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 50.0,
+      "Age (days)": 18,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 36.0,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Cleaning subscription",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 11475.0,
+      "Sales Probability %": 25.0,
+      "Age (days)": 90,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 35.0,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Design Software Info",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 50.0,
+      "Age (days)": 12,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 27.3,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Campbell: Chairs",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 50.0,
+      "Age (days)": 12,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 27.3,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Estimation for Office Furnitures",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 15,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 26.7,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Opensides: Need Info",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 50.0,
+      "Age (days)": 15,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 26.7,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Quotation for 100 Desks",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 18,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 26.0,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Product Catalog",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 50.0,
+      "Age (days)": 18,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 26.0,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Club Office Furnitures",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 18,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 26.0,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Club Office More Desks",
+      "Stage": {
+        "en_US": "Qualified"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 5.27,
+      "Age (days)": 40,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 22.2,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Gardner: Desks Replacement",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 10.73,
+      "Age (days)": 15,
+      "Email": 0,
+      "Phone": 1,
+      "Win Likelihood %": 18.8,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Reseller: Office furnitures",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 0.0,
+      "Age (days)": 14,
+      "Email": 1,
+      "Phone": 0,
+      "Win Likelihood %": 16.9,
+      "Status": "Cold"
+    },
+    {
+      "Lead": "Acadia College Furnitures",
+      "Stage": {
+        "en_US": "New"
+      },
+      "Expected Revenue ($)": 0.0,
+      "Sales Probability %": 5.27,
+      "Age (days)": 71,
+      "Email": 1,
+      "Phone": 1,
+      "Win Likelihood %": 15.3,
+      "Status": "Cold"
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "band",
+    "y": "n_leads",
+    "title": "Lead Distribution \u2014 48 leads",
+    "data": [
+      {
+        "band": "Hot",
+        "n_leads": 7,
+        "pct": 14.6,
+        "total_revenue": 788474897065.0,
+        "avg_prob": 0.7741771428571429
+      },
+      {
+        "band": "Warm",
+        "n_leads": 25,
+        "pct": 52.1,
+        "total_revenue": 680769.0,
+        "avg_prob": 0.5406494222222222
+      },
+      {
+        "band": "Cold",
+        "n_leads": 16,
+        "pct": 33.3,
+        "total_revenue": 33975.0,
+        "avg_prob": 0.27661708333333335
+      }
+    ]
+  },
+  "model_metrics": {
+    "total_leads": 48,
+    "hot_leads": 7,
+    "warm_leads": 25,
+    "cold_leads": 16,
+    "total_pipeline": 788475611809.0,
+    "hot_pipeline": 788474897065.0,
+    "average_likelihood": 48.7,
+    "lookback_days": 365
+  },
+  "notes": "### Pipeline overview \u2014 48 active leads\n\nYou have **48 leads** in CRM from the last **365 days**, worth a combined **$788,475,611,809**.\n\n### What to do this week\n- \ud83d\udd25 **Focus on the 7 Hot leads** (14.6% of pipeline). They represent **$788,474,897,065** (100.0% of total pipeline value). Call them today.\n- \ud83c\udf24 **Nurture the 25 Warm leads** (52.1%). Send a personalized follow-up email; book a discovery call.\n- \u2744 **Re-engage or disqualify the 16 Cold leads** (33.3%). They have low contact data, low revenue, or are aging out. Don't waste senior salesperson time on them.\n\n### How leads were scored\nEach lead's win-likelihood combines: **(1)** how complete their contact info is (email + phone), **(2)** the size of the deal (expected revenue), **(3)** the salesperson's manual probability if set, and **(4)** how recently the lead was created (older leads decay).",
+  "n_rows": 48
+}

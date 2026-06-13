@@ -1,0 +1,427 @@
+{
+  "job_id": "job_20260516_130149_e813b7",
+  "app": "accounting",
+  "object": "cashflow",
+  "analysis": "forecast",
+  "label": "Cash-flow Forecast",
+  "generated_at": "2026-05-16T13:01:49.610829",
+  "params": {
+    "horizon_days": 30
+  },
+  "kpis": [
+    {
+      "label": "Horizon",
+      "value": "30 days"
+    },
+    {
+      "label": "Expected inflows",
+      "value": 118068.86
+    },
+    {
+      "label": "Expected outflows",
+      "value": 81592.63
+    },
+    {
+      "label": "Net position",
+      "value": 36476.23
+    },
+    {
+      "label": "Inflow training MAE",
+      "value": 1669.62
+    },
+    {
+      "label": "Outflow training MAE",
+      "value": 1087.08
+    }
+  ],
+  "table": [
+    {
+      "date": "2026-05-17",
+      "expected_inflow": 3831.83,
+      "expected_outflow": 2648.04,
+      "net": 1183.79
+    },
+    {
+      "date": "2026-05-18",
+      "expected_inflow": 3756.33,
+      "expected_outflow": 2593.42,
+      "net": 1162.9
+    },
+    {
+      "date": "2026-05-19",
+      "expected_inflow": 4197.33,
+      "expected_outflow": 2884.59,
+      "net": 1312.73
+    },
+    {
+      "date": "2026-05-20",
+      "expected_inflow": 4021.45,
+      "expected_outflow": 2766.93,
+      "net": 1254.52
+    },
+    {
+      "date": "2026-05-21",
+      "expected_inflow": 3176.12,
+      "expected_outflow": 2221.29,
+      "net": 954.83
+    },
+    {
+      "date": "2026-05-22",
+      "expected_inflow": 3215.36,
+      "expected_outflow": 2243.27,
+      "net": 972.09
+    },
+    {
+      "date": "2026-05-23",
+      "expected_inflow": 4297.81,
+      "expected_outflow": 2949.71,
+      "net": 1348.1
+    },
+    {
+      "date": "2026-05-24",
+      "expected_inflow": 4161.04,
+      "expected_outflow": 2859.76,
+      "net": 1301.28
+    },
+    {
+      "date": "2026-05-25",
+      "expected_inflow": 4071.66,
+      "expected_outflow": 2797.78,
+      "net": 1273.88
+    },
+    {
+      "date": "2026-05-26",
+      "expected_inflow": 4493.24,
+      "expected_outflow": 3077.92,
+      "net": 1415.32
+    },
+    {
+      "date": "2026-05-27",
+      "expected_inflow": 4292.9,
+      "expected_outflow": 2945.84,
+      "net": 1347.06
+    },
+    {
+      "date": "2026-05-28",
+      "expected_inflow": 3418.65,
+      "expected_outflow": 2382.76,
+      "net": 1035.9
+    },
+    {
+      "date": "2026-05-29",
+      "expected_inflow": 3425.19,
+      "expected_outflow": 2384.67,
+      "net": 1040.52
+    },
+    {
+      "date": "2026-05-30",
+      "expected_inflow": 4471.88,
+      "expected_outflow": 3068.87,
+      "net": 1403.02
+    },
+    {
+      "date": "2026-05-31",
+      "expected_inflow": 4297.09,
+      "expected_outflow": 2955.0,
+      "net": 1342.09
+    },
+    {
+      "date": "2026-06-01",
+      "expected_inflow": 4168.23,
+      "expected_outflow": 2867.94,
+      "net": 1300.29
+    },
+    {
+      "date": "2026-06-02",
+      "expected_inflow": 4549.68,
+      "expected_outflow": 3122.35,
+      "net": 1427.33
+    },
+    {
+      "date": "2026-06-03",
+      "expected_inflow": 4309.36,
+      "expected_outflow": 2964.43,
+      "net": 1344.93
+    },
+    {
+      "date": "2026-06-04",
+      "expected_inflow": 3396.04,
+      "expected_outflow": 2375.87,
+      "net": 1020.17
+    },
+    {
+      "date": "2026-06-05",
+      "expected_inflow": 3365.12,
+      "expected_outflow": 2353.15,
+      "net": 1011.97
+    },
+    {
+      "date": "2026-06-06",
+      "expected_inflow": 4376.6,
+      "expected_outflow": 3014.0,
+      "net": 1362.6
+    },
+    {
+      "date": "2026-06-07",
+      "expected_inflow": 4169.42,
+      "expected_outflow": 2878.46,
+      "net": 1290.96
+    },
+    {
+      "date": "2026-06-08",
+      "expected_inflow": 4011.46,
+      "expected_outflow": 2771.72,
+      "net": 1239.74
+    },
+    {
+      "date": "2026-06-09",
+      "expected_inflow": 4367.48,
+      "expected_outflow": 3008.73,
+      "net": 1358.75
+    },
+    {
+      "date": "2026-06-10",
+      "expected_inflow": 4105.65,
+      "expected_outflow": 2835.88,
+      "net": 1269.77
+    },
+    {
+      "date": "2026-06-11",
+      "expected_inflow": 3174.93,
+      "expected_outflow": 2235.03,
+      "net": 939.9
+    },
+    {
+      "date": "2026-06-12",
+      "expected_inflow": 3130.8,
+      "expected_outflow": 2202.73,
+      "net": 928.07
+    },
+    {
+      "date": "2026-06-13",
+      "expected_inflow": 4133.23,
+      "expected_outflow": 2856.73,
+      "net": 1276.5
+    },
+    {
+      "date": "2026-06-14",
+      "expected_inflow": 3921.04,
+      "expected_outflow": 2717.03,
+      "net": 1204.01
+    },
+    {
+      "date": "2026-06-15",
+      "expected_inflow": 3761.93,
+      "expected_outflow": 2608.72,
+      "net": 1153.21
+    }
+  ],
+  "chart_spec": {
+    "type": "line",
+    "x": "date",
+    "y": "net",
+    "title": "Net cash-flow forecast \u2014 next 30 days (Prophet)",
+    "data": [
+      {
+        "date": "2026-05-17",
+        "expected_inflow": 3831.83,
+        "expected_outflow": 2648.04,
+        "net": 1183.79
+      },
+      {
+        "date": "2026-05-18",
+        "expected_inflow": 3756.33,
+        "expected_outflow": 2593.42,
+        "net": 1162.9
+      },
+      {
+        "date": "2026-05-19",
+        "expected_inflow": 4197.33,
+        "expected_outflow": 2884.59,
+        "net": 1312.73
+      },
+      {
+        "date": "2026-05-20",
+        "expected_inflow": 4021.45,
+        "expected_outflow": 2766.93,
+        "net": 1254.52
+      },
+      {
+        "date": "2026-05-21",
+        "expected_inflow": 3176.12,
+        "expected_outflow": 2221.29,
+        "net": 954.83
+      },
+      {
+        "date": "2026-05-22",
+        "expected_inflow": 3215.36,
+        "expected_outflow": 2243.27,
+        "net": 972.09
+      },
+      {
+        "date": "2026-05-23",
+        "expected_inflow": 4297.81,
+        "expected_outflow": 2949.71,
+        "net": 1348.1
+      },
+      {
+        "date": "2026-05-24",
+        "expected_inflow": 4161.04,
+        "expected_outflow": 2859.76,
+        "net": 1301.28
+      },
+      {
+        "date": "2026-05-25",
+        "expected_inflow": 4071.66,
+        "expected_outflow": 2797.78,
+        "net": 1273.88
+      },
+      {
+        "date": "2026-05-26",
+        "expected_inflow": 4493.24,
+        "expected_outflow": 3077.92,
+        "net": 1415.32
+      },
+      {
+        "date": "2026-05-27",
+        "expected_inflow": 4292.9,
+        "expected_outflow": 2945.84,
+        "net": 1347.06
+      },
+      {
+        "date": "2026-05-28",
+        "expected_inflow": 3418.65,
+        "expected_outflow": 2382.76,
+        "net": 1035.9
+      },
+      {
+        "date": "2026-05-29",
+        "expected_inflow": 3425.19,
+        "expected_outflow": 2384.67,
+        "net": 1040.52
+      },
+      {
+        "date": "2026-05-30",
+        "expected_inflow": 4471.88,
+        "expected_outflow": 3068.87,
+        "net": 1403.02
+      },
+      {
+        "date": "2026-05-31",
+        "expected_inflow": 4297.09,
+        "expected_outflow": 2955.0,
+        "net": 1342.09
+      },
+      {
+        "date": "2026-06-01",
+        "expected_inflow": 4168.23,
+        "expected_outflow": 2867.94,
+        "net": 1300.29
+      },
+      {
+        "date": "2026-06-02",
+        "expected_inflow": 4549.68,
+        "expected_outflow": 3122.35,
+        "net": 1427.33
+      },
+      {
+        "date": "2026-06-03",
+        "expected_inflow": 4309.36,
+        "expected_outflow": 2964.43,
+        "net": 1344.93
+      },
+      {
+        "date": "2026-06-04",
+        "expected_inflow": 3396.04,
+        "expected_outflow": 2375.87,
+        "net": 1020.17
+      },
+      {
+        "date": "2026-06-05",
+        "expected_inflow": 3365.12,
+        "expected_outflow": 2353.15,
+        "net": 1011.97
+      },
+      {
+        "date": "2026-06-06",
+        "expected_inflow": 4376.6,
+        "expected_outflow": 3014.0,
+        "net": 1362.6
+      },
+      {
+        "date": "2026-06-07",
+        "expected_inflow": 4169.42,
+        "expected_outflow": 2878.46,
+        "net": 1290.96
+      },
+      {
+        "date": "2026-06-08",
+        "expected_inflow": 4011.46,
+        "expected_outflow": 2771.72,
+        "net": 1239.74
+      },
+      {
+        "date": "2026-06-09",
+        "expected_inflow": 4367.48,
+        "expected_outflow": 3008.73,
+        "net": 1358.75
+      },
+      {
+        "date": "2026-06-10",
+        "expected_inflow": 4105.65,
+        "expected_outflow": 2835.88,
+        "net": 1269.77
+      },
+      {
+        "date": "2026-06-11",
+        "expected_inflow": 3174.93,
+        "expected_outflow": 2235.03,
+        "net": 939.9
+      },
+      {
+        "date": "2026-06-12",
+        "expected_inflow": 3130.8,
+        "expected_outflow": 2202.73,
+        "net": 928.07
+      },
+      {
+        "date": "2026-06-13",
+        "expected_inflow": 4133.23,
+        "expected_outflow": 2856.73,
+        "net": 1276.5
+      },
+      {
+        "date": "2026-06-14",
+        "expected_inflow": 3921.04,
+        "expected_outflow": 2717.03,
+        "net": 1204.01
+      },
+      {
+        "date": "2026-06-15",
+        "expected_inflow": 3761.93,
+        "expected_outflow": 2608.72,
+        "net": 1153.21
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "Prophet (trained)",
+    "trained_on": "Kaggle Superstore (cash-flow proxy)",
+    "inflow_metrics": {
+      "mae": 1669.6170043382292,
+      "rmse": 2402.477068866677,
+      "mape": 11671.386224122398,
+      "r2": 0.0785073592516905
+    },
+    "outflow_metrics": {
+      "mae": 1087.0758832972256,
+      "rmse": 1563.992884884329,
+      "mape": 167.36962481201593,
+      "r2": 0.08007056140132407
+    },
+    "horizon_days": 30,
+    "model_artifact": "ml\\_artifacts\\v1\\cashflow_prophet.pkl"
+  },
+  "notes": "Daily cash-flow forecast for the next 30 days using two trained Prophet models (inflow + outflow). Training inflow MAE = 1670, outflow MAE = 1087. Model: ml/_artifacts/v1/cashflow_prophet.pkl",
+  "n_rows": 30
+}

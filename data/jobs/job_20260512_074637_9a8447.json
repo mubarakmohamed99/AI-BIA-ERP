@@ -1,0 +1,66 @@
+{
+  "job_id": "job_20260512_074637_9a8447",
+  "app": "pos",
+  "object": "orders",
+  "analysis": "peak_hours",
+  "label": "POS Peak-Hour Heatmap",
+  "generated_at": "2026-05-12T07:46:37.360574",
+  "params": {
+    "days_window": 30
+  },
+  "kpis": [
+    {
+      "label": "Total POS orders",
+      "value": 7
+    },
+    {
+      "label": "Total revenue",
+      "value": 924.81
+    },
+    {
+      "label": "Peak slot",
+      "value": "Sunday @ 12:00",
+      "delta": "7 orders"
+    },
+    {
+      "label": "Busiest day",
+      "value": "Sunday"
+    },
+    {
+      "label": "Busiest hour",
+      "value": "12:00"
+    }
+  ],
+  "table": [
+    {
+      "day_of_week": "Sunday",
+      "hour": 12,
+      "n_orders": 7,
+      "revenue": 924.81
+    }
+  ],
+  "chart_spec": {
+    "type": "heatmap",
+    "x": "hour",
+    "y": "day_of_week",
+    "z": "n_orders",
+    "title": "POS order density \u2014 last 30 days",
+    "data": [
+      {
+        "day_of_week": "Sunday",
+        "hour": 12,
+        "n_orders": 7,
+        "revenue": 924.81
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "statistical",
+    "days_window": 30,
+    "peak_dow": "Sunday",
+    "peak_hour": 12,
+    "peak_orders": 7
+  },
+  "notes": "7 POS orders aggregated by day-of-week \u00d7 hour. Peak: Sunday @ 12:00 (7 orders).",
+  "n_rows": 1
+}

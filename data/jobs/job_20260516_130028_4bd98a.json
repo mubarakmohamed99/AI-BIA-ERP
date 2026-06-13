@@ -1,0 +1,210 @@
+{
+  "job_id": "job_20260516_130028_4bd98a",
+  "app": "inventory",
+  "object": "products",
+  "analysis": "demand_forecast",
+  "label": "7-Day Demand Forecast (LSTM)",
+  "generated_at": "2026-05-16T13:00:28.761031",
+  "params": {},
+  "kpis": [
+    {
+      "label": "Forecast horizon",
+      "value": "7 days"
+    },
+    {
+      "label": "Total predicted",
+      "value": 1726.52
+    },
+    {
+      "label": "Avg daily predicted",
+      "value": 246.65
+    },
+    {
+      "label": "Window used",
+      "value": "28 days"
+    },
+    {
+      "label": "Training MAE (raw)",
+      "value": 2243.4
+    },
+    {
+      "label": "Training val_loss (log MSE)",
+      "value": 6.978
+    },
+    {
+      "label": "LSTM parameters",
+      "value": "29,543"
+    }
+  ],
+  "table": [
+    {
+      "day": 1,
+      "date": "2018-12-31",
+      "predicted_demand": 244.4
+    },
+    {
+      "day": 2,
+      "date": "2019-01-01",
+      "predicted_demand": 249.32
+    },
+    {
+      "day": 3,
+      "date": "2019-01-02",
+      "predicted_demand": 237.21
+    },
+    {
+      "day": 4,
+      "date": "2019-01-03",
+      "predicted_demand": 247.4
+    },
+    {
+      "day": 5,
+      "date": "2019-01-04",
+      "predicted_demand": 254.57
+    },
+    {
+      "day": 6,
+      "date": "2019-01-05",
+      "predicted_demand": 249.68
+    },
+    {
+      "day": 7,
+      "date": "2019-01-06",
+      "predicted_demand": 243.94
+    }
+  ],
+  "chart_spec": {
+    "type": "line",
+    "x": "date",
+    "y": "predicted_demand",
+    "title": "LSTM 7-day demand forecast (last 14 days actuals + next 7 predicted)",
+    "data": [
+      {
+        "day": -14,
+        "date": "2018-12-17",
+        "predicted_demand": 2027.76
+      },
+      {
+        "day": -13,
+        "date": "2018-12-18",
+        "predicted_demand": 3645.91
+      },
+      {
+        "day": -12,
+        "date": "2018-12-19",
+        "predicted_demand": 1895.93
+      },
+      {
+        "day": -11,
+        "date": "2018-12-20",
+        "predicted_demand": 377.74
+      },
+      {
+        "day": -10,
+        "date": "2018-12-21",
+        "predicted_demand": 2140.94
+      },
+      {
+        "day": -9,
+        "date": "2018-12-22",
+        "predicted_demand": 7442.02
+      },
+      {
+        "day": -8,
+        "date": "2018-12-23",
+        "predicted_demand": 1926.78
+      },
+      {
+        "day": -7,
+        "date": "2018-12-24",
+        "predicted_demand": 6233.05
+      },
+      {
+        "day": -6,
+        "date": "2018-12-25",
+        "predicted_demand": 2698.93
+      },
+      {
+        "day": -5,
+        "date": "2018-12-26",
+        "predicted_demand": 814.59
+      },
+      {
+        "day": -4,
+        "date": "2018-12-27",
+        "predicted_demand": 177.64
+      },
+      {
+        "day": -3,
+        "date": "2018-12-28",
+        "predicted_demand": 1657.35
+      },
+      {
+        "day": -2,
+        "date": "2018-12-29",
+        "predicted_demand": 2915.53
+      },
+      {
+        "day": -1,
+        "date": "2018-12-30",
+        "predicted_demand": 713.79
+      },
+      {
+        "day": 1,
+        "date": "2018-12-31",
+        "predicted_demand": 244.4
+      },
+      {
+        "day": 2,
+        "date": "2019-01-01",
+        "predicted_demand": 249.32
+      },
+      {
+        "day": 3,
+        "date": "2019-01-02",
+        "predicted_demand": 237.21
+      },
+      {
+        "day": 4,
+        "date": "2019-01-03",
+        "predicted_demand": 247.4
+      },
+      {
+        "day": 5,
+        "date": "2019-01-04",
+        "predicted_demand": 254.57
+      },
+      {
+        "day": 6,
+        "date": "2019-01-05",
+        "predicted_demand": 249.68
+      },
+      {
+        "day": 7,
+        "date": "2019-01-06",
+        "predicted_demand": 243.94
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "LSTM (Keras Sequential, trained)",
+    "architecture": "LSTM(64) \u2192 Dropout(0.2) \u2192 LSTM(32) \u2192 Dropout(0.2) \u2192 Dense(7)",
+    "trained_on": "Kaggle Superstore (daily totals, 1424 sequences)",
+    "training_metrics": {
+      "mae": 2243.401123046875,
+      "rmse": 3389.730224609375,
+      "r2": -0.7045878171920776,
+      "final_train_loss": 8.51008415222168,
+      "final_val_loss": 6.97832727432251,
+      "final_train_mae": 2.341728448867798,
+      "final_val_mae": 2.282534122467041,
+      "epochs_run": 19
+    },
+    "window": 28,
+    "horizon": 7,
+    "model_artifact": "ml\\_artifacts\\v1\\inventory_lstm.keras",
+    "scaler_artifact": "ml\\_artifacts\\v1\\inventory_lstm_scaler.pkl"
+  },
+  "notes": "LSTM 7-day demand forecast from the trained model. Total predicted demand: 1726.52. Training val_loss = 6.978 (log MSE), 19 epochs run. Model: ml/_artifacts/v1/inventory_lstm.keras",
+  "n_rows": 7
+}

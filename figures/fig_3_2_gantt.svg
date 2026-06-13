@@ -1,0 +1,60 @@
+<svg viewBox="0 0 760 520" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <text x="380" y="22" text-anchor="middle" font-size="13" font-weight="500" fill="#111827">Project schedule (Sep 2025 to May 2026)</text>
+  <!-- month headers + grid lines -->
+  <text x="248.9" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Sep</text>
+  <line x1="220.0" x2="220.0" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="306.7" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Oct</text>
+  <line x1="277.8" x2="277.8" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="364.4" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Nov</text>
+  <line x1="335.6" x2="335.6" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="422.2" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Dec</text>
+  <line x1="393.3" x2="393.3" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="480.0" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Jan</text>
+  <line x1="451.1" x2="451.1" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="537.8" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Feb</text>
+  <line x1="508.9" x2="508.9" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="595.6" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Mar</text>
+  <line x1="566.7" x2="566.7" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="653.3" y="46" text-anchor="middle" font-size="11" fill="#6B7280">Apr</text>
+  <line x1="624.4" x2="624.4" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="711.1" y="46" text-anchor="middle" font-size="11" fill="#6B7280">May</text>
+  <line x1="682.2" x2="682.2" y1="50" y2="480" stroke="#E5E7EB"/>
+  <line x1="740" x2="740" y1="50" y2="480" stroke="#E5E7EB"/>
+  <text x="212" y="94" text-anchor="end" font-size="12" fill="#111827">Literature review</text>
+  <rect x="220" y="76" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="220.0" y="76" width="43.3" height="28" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2" rx="4"/>
+  <text x="241.7" y="94" text-anchor="middle" font-size="11" fill="#2C2C2A">w1 to w3</text>
+  <text x="212" y="136" text-anchor="end" font-size="12" fill="#111827">Requirements and analysis</text>
+  <rect x="220" y="118" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="248.9" y="118" width="57.8" height="28" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1.2" rx="4"/>
+  <text x="277.8" y="136" text-anchor="middle" font-size="11" fill="#2C2C2A">w3 to w6</text>
+  <text x="212" y="178" text-anchor="end" font-size="12" fill="#111827">System design</text>
+  <rect x="220" y="160" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="292.2" y="160" width="57.8" height="28" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2" rx="4"/>
+  <text x="321.1" y="178" text-anchor="middle" font-size="11" fill="#3C3489">w6 to w9</text>
+  <text x="212" y="220" text-anchor="end" font-size="12" fill="#111827">Odoo and data extraction</text>
+  <rect x="220" y="202" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="321.1" y="202" width="72.2" height="28" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2" rx="4"/>
+  <text x="357.2" y="220" text-anchor="middle" font-size="11" fill="#3C3489">w8 to w12</text>
+  <text x="212" y="262" text-anchor="end" font-size="12" fill="#111827">Model training (five models)</text>
+  <rect x="220" y="244" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="350.0" y="244" width="202.2" height="28" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2" rx="4"/>
+  <text x="451.1" y="262" text-anchor="middle" font-size="11" fill="#085041">w10 to w23</text>
+  <text x="212" y="304" text-anchor="end" font-size="12" fill="#111827">Middleware (FastAPI)</text>
+  <rect x="220" y="286" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="436.7" y="286" width="144.4" height="28" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2" rx="4"/>
+  <text x="508.9" y="304" text-anchor="middle" font-size="11" fill="#085041">w16 to w25</text>
+  <text x="212" y="346" text-anchor="end" font-size="12" fill="#111827">Dashboard (Streamlit)</text>
+  <rect x="220" y="328" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="523.3" y="328" width="43.3" height="28" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2" rx="4"/>
+  <text x="545.0" y="346" text-anchor="middle" font-size="11" fill="#085041">w22 to w24</text>
+  <text x="212" y="388" text-anchor="end" font-size="12" fill="#111827">Testing and evaluation</text>
+  <rect x="220" y="370" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="581.1" y="370" width="43.3" height="28" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2" rx="4"/>
+  <text x="602.8" y="388" text-anchor="middle" font-size="11" fill="#633806">w26 to w28</text>
+  <text x="212" y="430" text-anchor="end" font-size="12" fill="#111827">Report writing and defence</text>
+  <rect x="220" y="412" width="520" height="28" fill="#F9FAFB" rx="4"/>
+  <rect x="610.0" y="412" width="43.3" height="28" fill="#FAEEDA" stroke="#854F0B" stroke-width="1.2" rx="4"/>
+  <text x="631.7" y="430" text-anchor="middle" font-size="11" fill="#633806">w28 to w30</text>
+  <text x="380" y="510" text-anchor="middle" font-size="11" font-style="italic" fill="#6B7280">Source: project plan, weeks 1 to 36</text>
+</svg>

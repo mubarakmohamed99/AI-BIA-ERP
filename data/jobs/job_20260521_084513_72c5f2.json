@@ -1,0 +1,580 @@
+{
+  "job_id": "job_20260521_084513_72c5f2",
+  "app": "inventory",
+  "object": "products",
+  "analysis": "demand_forecast",
+  "label": "Stock Health + Demand Forecast",
+  "generated_at": "2026-05-21T08:45:13.388093",
+  "params": {},
+  "kpis": [
+    {
+      "label": "Products tracked",
+      "value": 23
+    },
+    {
+      "label": "Out of stock",
+      "value": 0
+    },
+    {
+      "label": "Understocked",
+      "value": 0
+    },
+    {
+      "label": "Incoming soon",
+      "value": 0
+    },
+    {
+      "label": "Dead stock",
+      "value": 0
+    },
+    {
+      "label": "Healthy / OK",
+      "value": 0
+    },
+    {
+      "label": "Total on-hand units",
+      "value": "0"
+    },
+    {
+      "label": "Total incoming units",
+      "value": "0"
+    },
+    {
+      "label": "Total stock value",
+      "value": "KSh0"
+    },
+    {
+      "label": "Units sold (window)",
+      "value": "54"
+    },
+    {
+      "label": "Sales revenue (window)",
+      "value": "KSh23,929"
+    },
+    {
+      "label": "Cash in dead stock",
+      "value": "KSh0"
+    }
+  ],
+  "table": [
+    {
+      "Product": "Bacon Burger",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 27.34,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Cheese Burger",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 5.0,
+      "Avg / day": 0.17,
+      "Days left": 0.0,
+      "Need (7d)": 1.2,
+      "Revenue (KSh)": 43.08,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pizza Margherita",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 41.8,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pizza Vegetarian",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 4.0,
+      "Avg / day": 0.13,
+      "Days left": 0.0,
+      "Need (7d)": 0.9,
+      "Revenue (KSh)": 69.64,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pasta 4 Formaggi",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 5.5,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Funghi",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 7.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Pasta Bolognese",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 14.94,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Chicken Curry Sandwich",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 6.48,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Mozzarella Sandwich",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 7.8,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Lunch Maki 18pc",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 13.92,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Lunch Salmon 20pc",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 16.01,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Lunch Temaki mix 3pc",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 14.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Salmon and Avocado",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 18.5,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Coca-Cola",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 4.4,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Water",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 5.56,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Green Tea",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 16.35,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Milkshake Banana",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 4.18,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Ice Tea",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 3.0,
+      "Avg / day": 0.1,
+      "Days left": 0.0,
+      "Need (7d)": 0.7,
+      "Revenue (KSh)": 7.65,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Schweppes",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 2.55,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Fanta",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 1.0,
+      "Avg / day": 0.03,
+      "Days left": 0.0,
+      "Need (7d)": 0.2,
+      "Revenue (KSh)": 2.55,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "Burger Menu Combo",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 0.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "lahmimandi",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 7.0,
+      "Avg / day": 0.23,
+      "Days left": 0.0,
+      "Need (7d)": 1.6,
+      "Revenue (KSh)": 5600.0,
+      "Stock value (KSh)": 0.0
+    },
+    {
+      "Product": "dhaylo macaan",
+      "SKU": NaN,
+      "Status": "Not stockable",
+      "On hand": 0.0,
+      "Incoming": 0.0,
+      "Sold (last 30d)": 2.0,
+      "Avg / day": 0.07,
+      "Days left": 0.0,
+      "Need (7d)": 0.5,
+      "Revenue (KSh)": 18000.0,
+      "Stock value (KSh)": 0.0
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "status",
+    "y": "count",
+    "title": "Stock-health distribution",
+    "data": [
+      {
+        "status": "Out of stock",
+        "count": 0
+      },
+      {
+        "status": "Understocked",
+        "count": 0
+      },
+      {
+        "status": "Incoming soon",
+        "count": 0
+      },
+      {
+        "status": "Dead stock",
+        "count": 0
+      },
+      {
+        "status": "OK",
+        "count": 0
+      },
+      {
+        "status": "Not stockable",
+        "count": 23
+      },
+      {
+        "status": "Inactive",
+        "count": 0
+      }
+    ]
+  },
+  "model_metrics": {
+    "n_products": 23,
+    "n_out_of_stock": 0,
+    "n_understocked": 0,
+    "n_incoming": 0,
+    "n_dead_stock": 0,
+    "n_not_stockable": 23,
+    "n_ok": 0,
+    "total_on_hand": 0.0,
+    "total_incoming": 0.0,
+    "total_stock_value": 0.0,
+    "dead_stock_value": 0.0,
+    "total_revenue": 23929.25,
+    "lookback_days": 30,
+    "horizon_days": 7
+  },
+  "model_demo": {
+    "available": true,
+    "algorithm": "LSTM Neural Network",
+    "model_file": "ml\\_artifacts\\v1\\inventory_lstm.keras",
+    "trained_on": "Kaggle \u2014 Superstore daily totals (1,424 rolling 28-day windows)",
+    "benchmark_metrics": {
+      "Val loss (log MSE)": 6.9783,
+      "Val MAE (log)": 2.2825,
+      "Epochs run": 19
+    },
+    "architecture": "Sequential: LSTM(64) \u2192 Dropout \u2192 LSTM(32) \u2192 Dropout \u2192 Dense(7)",
+    "total_parameters": 29543,
+    "sample_predictions": [
+      {
+        "Day": "+1",
+        "Date": "2018-12-31",
+        "Predicted ($)": 244.4
+      },
+      {
+        "Day": "+2",
+        "Date": "2019-01-01",
+        "Predicted ($)": 249.32
+      },
+      {
+        "Day": "+3",
+        "Date": "2019-01-02",
+        "Predicted ($)": 237.21
+      },
+      {
+        "Day": "+4",
+        "Date": "2019-01-03",
+        "Predicted ($)": 247.4
+      },
+      {
+        "Day": "+5",
+        "Date": "2019-01-04",
+        "Predicted ($)": 254.57
+      },
+      {
+        "Day": "+6",
+        "Date": "2019-01-05",
+        "Predicted ($)": 249.68
+      },
+      {
+        "Day": "+7",
+        "Date": "2019-01-06",
+        "Predicted ($)": 243.94
+      }
+    ],
+    "explanation": "The LSTM was trained on Superstore daily totals to predict the next 7 days from the last 28. It is loaded fresh at request time and asked to forecast the 7 days after the dataset's final date."
+  },
+  "business_summary": {
+    "headline": "23 products sell but aren't set as 'Storable' in Odoo, so stock isn't tracked. Switch them to Storable to enable reorder alerts.",
+    "tiles": [
+      {
+        "label": "Out of stock (nothing incoming)",
+        "value": "0 products"
+      },
+      {
+        "label": "Understocked",
+        "value": "0 products"
+      },
+      {
+        "label": "Dead stock (cash tied up)",
+        "value": "KSh0"
+      }
+    ],
+    "action_lists": [
+      {
+        "title": "Fast movers \u2014 top sellers this period",
+        "rows": [
+          {
+            "Product": "lahmimandi",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "7",
+            "Need (7d)": "2",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Cheese Burger",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "5",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Pizza Vegetarian",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "4",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Bacon Burger",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Pizza Margherita",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Pasta Bolognese",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Ice Tea",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Green Tea",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Water",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "3",
+            "Need (7d)": "1",
+            "Days left": "0",
+            "Status": "Not stockable"
+          },
+          {
+            "Product": "Salmon and Avocado",
+            "On hand": "0",
+            "Incoming": "0",
+            "Sold (30d)": "2",
+            "Need (7d)": "0",
+            "Days left": "0",
+            "Status": "Not stockable"
+          }
+        ]
+      }
+    ],
+    "footnote": "On-hand from stock_quant, incoming from open stock_move, sales from pos_order_line. Window 30 days, demand horizon 7 days. LSTM demand model loaded for benchmark. Currency: KES."
+  },
+  "notes": "### Stock health snapshot\n\nYou track **23 products** in your catalogue. Total on-hand: **0 units**, worth **KSh0** at cost.\n\n### Action items\n- **23 products sell but aren't 'Storable' in Odoo**, so their stock isn't tracked. Switch them to Storable Product to get reorder alerts.\n- No urgent action needed. 0 products are selling and stocked.\n\n### How the categories work\n- **Out of stock**: on-hand is zero, nothing incoming, and the product sells.\n- **Incoming soon**: on-hand is zero but a delivery is already on the way.\n- **Understocked**: on-hand + incoming still won't cover 7-day demand.\n- **Dead stock**: on-hand is positive AND zero sales in the window. Capital tied up.\n- **OK**: stock covers forecast demand and the product is selling.\n- **Not stockable**: product is Consumable/Service in Odoo, so stock isn't tracked.",
+  "n_rows": 23
+}

@@ -1,0 +1,412 @@
+{
+  "job_id": "job_20260512_092407_73bc85",
+  "app": "accounting",
+  "object": "cashflow",
+  "analysis": "forecast",
+  "label": "Cash-flow Forecast",
+  "generated_at": "2026-05-12T09:24:07.290039",
+  "params": {
+    "horizon_days": 30
+  },
+  "kpis": [
+    {
+      "label": "Horizon",
+      "value": "30 days"
+    },
+    {
+      "label": "Expected inflows",
+      "value": 189108.25
+    },
+    {
+      "label": "Expected outflows",
+      "value": 131752.04
+    },
+    {
+      "label": "Net position",
+      "value": 57356.22
+    },
+    {
+      "label": "Engine",
+      "value": "prophet"
+    }
+  ],
+  "table": [
+    {
+      "date": "2026-05-13",
+      "expected_inflow": 6773.493128241997,
+      "expected_outflow": 4685.703743189955,
+      "net": 2087.7893850520413
+    },
+    {
+      "date": "2026-05-14",
+      "expected_inflow": 6810.882028535625,
+      "expected_outflow": 4699.797080635978,
+      "net": 2111.084947899647
+    },
+    {
+      "date": "2026-05-15",
+      "expected_inflow": 6820.733732725355,
+      "expected_outflow": 4714.998750708037,
+      "net": 2105.7349820173185
+    },
+    {
+      "date": "2026-05-16",
+      "expected_inflow": 4324.62997922106,
+      "expected_outflow": 2976.1996151309495,
+      "net": 1348.4303640901107
+    },
+    {
+      "date": "2026-05-17",
+      "expected_inflow": 4412.166749893044,
+      "expected_outflow": 3043.042045686557,
+      "net": 1369.124704206487
+    },
+    {
+      "date": "2026-05-18",
+      "expected_inflow": 6860.185400043977,
+      "expected_outflow": 4794.036957692884,
+      "net": 2066.148442351093
+    },
+    {
+      "date": "2026-05-19",
+      "expected_inflow": 6912.566877139774,
+      "expected_outflow": 4847.245522431737,
+      "net": 2065.321354708037
+    },
+    {
+      "date": "2026-05-20",
+      "expected_inflow": 6902.219277803633,
+      "expected_outflow": 4786.878859666934,
+      "net": 2115.3404181366996
+    },
+    {
+      "date": "2026-05-21",
+      "expected_inflow": 6932.862013447754,
+      "expected_outflow": 4796.480920935552,
+      "net": 2136.3810925122025
+    },
+    {
+      "date": "2026-05-22",
+      "expected_inflow": 6935.62244322136,
+      "expected_outflow": 4806.989973482519,
+      "net": 2128.632469738841
+    },
+    {
+      "date": "2026-05-23",
+      "expected_inflow": 4432.175371821534,
+      "expected_outflow": 3063.3568825736693,
+      "net": 1368.8184892478648
+    },
+    {
+      "date": "2026-05-24",
+      "expected_inflow": 4512.215180737264,
+      "expected_outflow": 3125.2842870922027,
+      "net": 1386.9308936450611
+    },
+    {
+      "date": "2026-05-25",
+      "expected_inflow": 6952.685414006046,
+      "expected_outflow": 4871.342944141803,
+      "net": 2081.342469864243
+    },
+    {
+      "date": "2026-05-26",
+      "expected_inflow": 6997.571360901706,
+      "expected_outflow": 4919.65279615622,
+      "net": 2077.918564745486
+    },
+    {
+      "date": "2026-05-27",
+      "expected_inflow": 6979.885905180917,
+      "expected_outflow": 4854.482056489022,
+      "net": 2125.4038486918944
+    },
+    {
+      "date": "2026-05-28",
+      "expected_inflow": 7003.451932940359,
+      "expected_outflow": 4859.429517399255,
+      "net": 2144.0224155411042
+    },
+    {
+      "date": "2026-05-29",
+      "expected_inflow": 6999.497181972393,
+      "expected_outflow": 4865.485483399638,
+      "net": 2134.0116985727554
+    },
+    {
+      "date": "2026-05-30",
+      "expected_inflow": 4489.791956128348,
+      "expected_outflow": 3117.6495209015184,
+      "net": 1372.1424352268295
+    },
+    {
+      "date": "2026-05-31",
+      "expected_inflow": 4564.119501052426,
+      "expected_outflow": 3175.669113285803,
+      "net": 1388.450387766623
+    },
+    {
+      "date": "2026-06-01",
+      "expected_inflow": 6999.503891609533,
+      "expected_outflow": 4918.155492924104,
+      "net": 2081.348398685429
+    },
+    {
+      "date": "2026-06-02",
+      "expected_inflow": 7040.001003966628,
+      "expected_outflow": 4963.264201747898,
+      "net": 2076.7368022187293
+    },
+    {
+      "date": "2026-06-03",
+      "expected_inflow": 7018.682872775191,
+      "expected_outflow": 4895.293676774773,
+      "net": 2123.3891960004175
+    },
+    {
+      "date": "2026-06-04",
+      "expected_inflow": 7039.418756874942,
+      "expected_outflow": 4897.867068165236,
+      "net": 2141.5516887097065
+    },
+    {
+      "date": "2026-06-05",
+      "expected_inflow": 7033.468826813122,
+      "expected_outflow": 4901.99269916825,
+      "net": 2131.4761276448726
+    },
+    {
+      "date": "2026-06-06",
+      "expected_inflow": 4522.620927044759,
+      "expected_outflow": 3152.681368444062,
+      "net": 1369.9395586006967
+    },
+    {
+      "date": "2026-06-07",
+      "expected_inflow": 4596.660236444402,
+      "expected_outflow": 3209.68459620439,
+      "net": 1386.9756402400117
+    },
+    {
+      "date": "2026-06-08",
+      "expected_inflow": 7032.596701865929,
+      "expected_outflow": 4951.610100434031,
+      "net": 2080.9866014318986
+    },
+    {
+      "date": "2026-06-09",
+      "expected_inflow": 7074.45583864274,
+      "expected_outflow": 4996.602071565083,
+      "net": 2077.853767077657
+    },
+    {
+      "date": "2026-06-10",
+      "expected_inflow": 7055.263214779372,
+      "expected_outflow": 4928.939559920866,
+      "net": 2126.3236548585064
+    },
+    {
+      "date": "2026-06-11",
+      "expected_inflow": 7078.8259536729975,
+      "expected_outflow": 4932.218202118593,
+      "net": 2146.607751554405
+    }
+  ],
+  "chart_spec": {
+    "type": "line",
+    "x": "date",
+    "y": "net",
+    "title": "Cash-flow projection \u2014 next 30 days",
+    "data": [
+      {
+        "date": "2026-05-13",
+        "expected_inflow": 6773.493128241997,
+        "expected_outflow": 4685.703743189955,
+        "net": 2087.7893850520413
+      },
+      {
+        "date": "2026-05-14",
+        "expected_inflow": 6810.882028535625,
+        "expected_outflow": 4699.797080635978,
+        "net": 2111.084947899647
+      },
+      {
+        "date": "2026-05-15",
+        "expected_inflow": 6820.733732725355,
+        "expected_outflow": 4714.998750708037,
+        "net": 2105.7349820173185
+      },
+      {
+        "date": "2026-05-16",
+        "expected_inflow": 4324.62997922106,
+        "expected_outflow": 2976.1996151309495,
+        "net": 1348.4303640901107
+      },
+      {
+        "date": "2026-05-17",
+        "expected_inflow": 4412.166749893044,
+        "expected_outflow": 3043.042045686557,
+        "net": 1369.124704206487
+      },
+      {
+        "date": "2026-05-18",
+        "expected_inflow": 6860.185400043977,
+        "expected_outflow": 4794.036957692884,
+        "net": 2066.148442351093
+      },
+      {
+        "date": "2026-05-19",
+        "expected_inflow": 6912.566877139774,
+        "expected_outflow": 4847.245522431737,
+        "net": 2065.321354708037
+      },
+      {
+        "date": "2026-05-20",
+        "expected_inflow": 6902.219277803633,
+        "expected_outflow": 4786.878859666934,
+        "net": 2115.3404181366996
+      },
+      {
+        "date": "2026-05-21",
+        "expected_inflow": 6932.862013447754,
+        "expected_outflow": 4796.480920935552,
+        "net": 2136.3810925122025
+      },
+      {
+        "date": "2026-05-22",
+        "expected_inflow": 6935.62244322136,
+        "expected_outflow": 4806.989973482519,
+        "net": 2128.632469738841
+      },
+      {
+        "date": "2026-05-23",
+        "expected_inflow": 4432.175371821534,
+        "expected_outflow": 3063.3568825736693,
+        "net": 1368.8184892478648
+      },
+      {
+        "date": "2026-05-24",
+        "expected_inflow": 4512.215180737264,
+        "expected_outflow": 3125.2842870922027,
+        "net": 1386.9308936450611
+      },
+      {
+        "date": "2026-05-25",
+        "expected_inflow": 6952.685414006046,
+        "expected_outflow": 4871.342944141803,
+        "net": 2081.342469864243
+      },
+      {
+        "date": "2026-05-26",
+        "expected_inflow": 6997.571360901706,
+        "expected_outflow": 4919.65279615622,
+        "net": 2077.918564745486
+      },
+      {
+        "date": "2026-05-27",
+        "expected_inflow": 6979.885905180917,
+        "expected_outflow": 4854.482056489022,
+        "net": 2125.4038486918944
+      },
+      {
+        "date": "2026-05-28",
+        "expected_inflow": 7003.451932940359,
+        "expected_outflow": 4859.429517399255,
+        "net": 2144.0224155411042
+      },
+      {
+        "date": "2026-05-29",
+        "expected_inflow": 6999.497181972393,
+        "expected_outflow": 4865.485483399638,
+        "net": 2134.0116985727554
+      },
+      {
+        "date": "2026-05-30",
+        "expected_inflow": 4489.791956128348,
+        "expected_outflow": 3117.6495209015184,
+        "net": 1372.1424352268295
+      },
+      {
+        "date": "2026-05-31",
+        "expected_inflow": 4564.119501052426,
+        "expected_outflow": 3175.669113285803,
+        "net": 1388.450387766623
+      },
+      {
+        "date": "2026-06-01",
+        "expected_inflow": 6999.503891609533,
+        "expected_outflow": 4918.155492924104,
+        "net": 2081.348398685429
+      },
+      {
+        "date": "2026-06-02",
+        "expected_inflow": 7040.001003966628,
+        "expected_outflow": 4963.264201747898,
+        "net": 2076.7368022187293
+      },
+      {
+        "date": "2026-06-03",
+        "expected_inflow": 7018.682872775191,
+        "expected_outflow": 4895.293676774773,
+        "net": 2123.3891960004175
+      },
+      {
+        "date": "2026-06-04",
+        "expected_inflow": 7039.418756874942,
+        "expected_outflow": 4897.867068165236,
+        "net": 2141.5516887097065
+      },
+      {
+        "date": "2026-06-05",
+        "expected_inflow": 7033.468826813122,
+        "expected_outflow": 4901.99269916825,
+        "net": 2131.4761276448726
+      },
+      {
+        "date": "2026-06-06",
+        "expected_inflow": 4522.620927044759,
+        "expected_outflow": 3152.681368444062,
+        "net": 1369.9395586006967
+      },
+      {
+        "date": "2026-06-07",
+        "expected_inflow": 4596.660236444402,
+        "expected_outflow": 3209.68459620439,
+        "net": 1386.9756402400117
+      },
+      {
+        "date": "2026-06-08",
+        "expected_inflow": 7032.596701865929,
+        "expected_outflow": 4951.610100434031,
+        "net": 2080.9866014318986
+      },
+      {
+        "date": "2026-06-09",
+        "expected_inflow": 7074.45583864274,
+        "expected_outflow": 4996.602071565083,
+        "net": 2077.853767077657
+      },
+      {
+        "date": "2026-06-10",
+        "expected_inflow": 7055.263214779372,
+        "expected_outflow": 4928.939559920866,
+        "net": 2126.3236548585064
+      },
+      {
+        "date": "2026-06-11",
+        "expected_inflow": 7078.8259536729975,
+        "expected_outflow": 4932.218202118593,
+        "net": 2146.607751554405
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "prophet",
+    "horizon_days": 30,
+    "in_total": 189108.2536595042,
+    "out_total": 131752.0351084675,
+    "net": 57356.2185510367
+  },
+  "notes": "Cash-flow forecast for the next 30 days using prophet. ",
+  "n_rows": 30
+}

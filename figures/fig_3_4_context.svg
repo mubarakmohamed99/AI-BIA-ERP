@@ -1,0 +1,54 @@
+<svg viewBox="0 0 760 500" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/>
+    </marker>
+  </defs>
+  <text x="380" y="38" text-anchor="middle" font-size="13" font-weight="500" fill="#111827">AI-BIA ERP system boundary</text>
+  <rect x="170" y="56" width="420" height="380" rx="12" fill="none" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="6 4"/>
+
+  <rect x="200" y="110" width="160" height="78" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <text x="280" y="146" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">Odoo 18</text>
+  <text x="280" y="166" text-anchor="middle" font-size="11" fill="#534AB7">PostgreSQL backend</text>
+
+  <rect x="400" y="110" width="160" height="78" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+  <text x="480" y="146" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">Trained models</text>
+  <text x="480" y="166" text-anchor="middle" font-size="11" fill="#534AB7">on disk, five models</text>
+
+  <rect x="200" y="304" width="160" height="78" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="280" y="340" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">FastAPI middleware</text>
+  <text x="280" y="360" text-anchor="middle" font-size="11" fill="#0F6E56">analysis engine</text>
+
+  <rect x="400" y="304" width="160" height="78" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.4"/>
+  <text x="480" y="340" text-anchor="middle" font-size="13" font-weight="500" fill="#085041">Streamlit dashboard</text>
+  <text x="480" y="360" text-anchor="middle" font-size="11" fill="#0F6E56">browser UI</text>
+
+  <circle cx="70" cy="240" r="14" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <line x1="70" y1="254" x2="70" y2="294" stroke="#111827" stroke-width="1.4"/>
+  <line x1="70" y1="266" x2="50" y2="282" stroke="#111827" stroke-width="1.4"/>
+  <line x1="70" y1="266" x2="90" y2="282" stroke="#111827" stroke-width="1.4"/>
+  <line x1="70" y1="294" x2="54" y2="326" stroke="#111827" stroke-width="1.4"/>
+  <line x1="70" y1="294" x2="86" y2="326" stroke="#111827" stroke-width="1.4"/>
+  <text x="70" y="350" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Operations user</text>
+
+  <circle cx="690" cy="240" r="14" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <line x1="690" y1="254" x2="690" y2="294" stroke="#111827" stroke-width="1.4"/>
+  <line x1="690" y1="266" x2="670" y2="282" stroke="#111827" stroke-width="1.4"/>
+  <line x1="690" y1="266" x2="710" y2="282" stroke="#111827" stroke-width="1.4"/>
+  <line x1="690" y1="294" x2="674" y2="326" stroke="#111827" stroke-width="1.4"/>
+  <line x1="690" y1="294" x2="706" y2="326" stroke="#111827" stroke-width="1.4"/>
+  <text x="690" y="350" text-anchor="middle" font-size="12" font-weight="500" fill="#111827">Business owner</text>
+
+  <line x1="90" y1="240" x2="200" y2="149" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <text x="135" y="180" text-anchor="middle" font-size="11" fill="#6B7280">Leads, sales, stock</text>
+  <line x1="280" y1="188" x2="280" y2="304" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <text x="200" y="250" text-anchor="middle" font-size="11" fill="#6B7280">Live SQL queries</text>
+  <line x1="360" y1="343" x2="400" y2="343" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <text x="380" y="334" text-anchor="middle" font-size="11" fill="#6B7280">JSON results</text>
+  <line x1="360" y1="320" x2="400" y2="170" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <text x="395" y="245" text-anchor="middle" font-size="11" fill="#6B7280">Load and predict</text>
+  <line x1="560" y1="343" x2="670" y2="248" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <text x="620" y="320" text-anchor="middle" font-size="11" fill="#6B7280">Plain-language cards</text>
+
+  <text x="380" y="485" text-anchor="middle" font-size="11" font-style="italic" fill="#6B7280">Context diagram, four internal components and two actors</text>
+</svg>

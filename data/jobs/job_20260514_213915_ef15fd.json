@@ -1,0 +1,1130 @@
+{
+  "job_id": "job_20260514_213915_ef15fd",
+  "app": "pos",
+  "object": "products",
+  "analysis": "top_sellers",
+  "label": "POS Top-Sellers + Demand Forecast",
+  "generated_at": "2026-05-14T21:39:15.344640",
+  "params": {
+    "days_window": 30,
+    "top_n": 20
+  },
+  "kpis": [
+    {
+      "label": "Top-N analysed",
+      "value": 20
+    },
+    {
+      "label": "Forecast horizon",
+      "value": "8 weeks"
+    },
+    {
+      "label": "Total predicted sales",
+      "value": 122726.74
+    },
+    {
+      "label": "Total actual sales",
+      "value": 176648.36
+    },
+    {
+      "label": "Overall MAPE",
+      "value": "30.5%"
+    },
+    {
+      "label": "Model R\u00b2 (train)",
+      "value": 0.218
+    }
+  ],
+  "table": [
+    {
+      "sub_category": "Phones",
+      "week": "2018-11-05",
+      "predicted_sales": 977.96,
+      "actual_sales": 2881.08,
+      "abs_error": 1903.11
+    },
+    {
+      "sub_category": "Phones",
+      "week": "2018-11-12",
+      "predicted_sales": 1418.68,
+      "actual_sales": 2236.94,
+      "abs_error": 818.26
+    },
+    {
+      "sub_category": "Phones",
+      "week": "2018-11-19",
+      "predicted_sales": 1563.08,
+      "actual_sales": 3532.42,
+      "abs_error": 1969.35
+    },
+    {
+      "sub_category": "Phones",
+      "week": "2018-11-26",
+      "predicted_sales": 1920.82,
+      "actual_sales": 10981.27,
+      "abs_error": 9060.45
+    },
+    {
+      "sub_category": "Phones",
+      "week": "2018-12-03",
+      "predicted_sales": 1619.98,
+      "actual_sales": 1071.3,
+      "abs_error": 548.68
+    },
+    {
+      "sub_category": "Phones",
+      "week": "2018-12-10",
+      "predicted_sales": 428.03,
+      "actual_sales": 703.66,
+      "abs_error": 275.64
+    },
+    {
+      "sub_category": "Phones",
+      "week": "2018-12-17",
+      "predicted_sales": 1512.5,
+      "actual_sales": 1473.94,
+      "abs_error": 38.57
+    },
+    {
+      "sub_category": "Phones",
+      "week": "2018-12-24",
+      "predicted_sales": 1391.07,
+      "actual_sales": 663.02,
+      "abs_error": 728.05
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-11-05",
+      "predicted_sales": 2415.94,
+      "actual_sales": 2857.96,
+      "abs_error": 442.02
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-11-12",
+      "predicted_sales": 3089.08,
+      "actual_sales": 2967.55,
+      "abs_error": 121.54
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-11-19",
+      "predicted_sales": 4018.7,
+      "actual_sales": 3756.1,
+      "abs_error": 262.6
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-11-26",
+      "predicted_sales": 3429.83,
+      "actual_sales": 7922.06,
+      "abs_error": 4492.23
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-12-03",
+      "predicted_sales": 2283.23,
+      "actual_sales": 2115.72,
+      "abs_error": 167.51
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-12-10",
+      "predicted_sales": 737.44,
+      "actual_sales": 827.69,
+      "abs_error": 90.24
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-12-17",
+      "predicted_sales": 2917.4,
+      "actual_sales": 3375.49,
+      "abs_error": 458.09
+    },
+    {
+      "sub_category": "Chairs",
+      "week": "2018-12-24",
+      "predicted_sales": 3171.3,
+      "actual_sales": 4266.68,
+      "abs_error": 1095.38
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-11-05",
+      "predicted_sales": 1778.42,
+      "actual_sales": 2844.11,
+      "abs_error": 1065.69
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-11-12",
+      "predicted_sales": 2410.02,
+      "actual_sales": 4922.07,
+      "abs_error": 2512.04
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-11-19",
+      "predicted_sales": 3355.64,
+      "actual_sales": 2806.28,
+      "abs_error": 549.37
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-11-26",
+      "predicted_sales": 1936.28,
+      "actual_sales": 2176.85,
+      "abs_error": 240.57
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-12-03",
+      "predicted_sales": 1857.67,
+      "actual_sales": 1121.99,
+      "abs_error": 735.68
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-12-10",
+      "predicted_sales": 924.85,
+      "actual_sales": 589.09,
+      "abs_error": 335.76
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-12-17",
+      "predicted_sales": 1903.75,
+      "actual_sales": 3545.95,
+      "abs_error": 1642.19
+    },
+    {
+      "sub_category": "Storage",
+      "week": "2018-12-24",
+      "predicted_sales": 1557.74,
+      "actual_sales": 3294.05,
+      "abs_error": 1736.31
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-11-05",
+      "predicted_sales": 1182.78,
+      "actual_sales": 2553.71,
+      "abs_error": 1370.93
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-11-12",
+      "predicted_sales": 1964.78,
+      "actual_sales": 0.0,
+      "abs_error": 1964.78
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-11-19",
+      "predicted_sales": 621.32,
+      "actual_sales": 1651.1,
+      "abs_error": 1029.78
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-11-26",
+      "predicted_sales": 784.38,
+      "actual_sales": 4104.94,
+      "abs_error": 3320.56
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-12-03",
+      "predicted_sales": 826.98,
+      "actual_sales": 2422.31,
+      "abs_error": 1595.33
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-12-10",
+      "predicted_sales": 304.06,
+      "actual_sales": 3893.05,
+      "abs_error": 3588.98
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-12-17",
+      "predicted_sales": 694.4,
+      "actual_sales": 2136.83,
+      "abs_error": 1442.42
+    },
+    {
+      "sub_category": "Tables",
+      "week": "2018-12-24",
+      "predicted_sales": 984.54,
+      "actual_sales": 273.06,
+      "abs_error": 711.48
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-11-05",
+      "predicted_sales": 1373.71,
+      "actual_sales": 1478.73,
+      "abs_error": 105.01
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-11-12",
+      "predicted_sales": 1160.3,
+      "actual_sales": 761.38,
+      "abs_error": 398.91
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-11-19",
+      "predicted_sales": 2268.95,
+      "actual_sales": 2665.97,
+      "abs_error": 397.01
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-11-26",
+      "predicted_sales": 1799.25,
+      "actual_sales": 1852.31,
+      "abs_error": 53.06
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-12-03",
+      "predicted_sales": 2083.7,
+      "actual_sales": 2652.51,
+      "abs_error": 568.81
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-12-10",
+      "predicted_sales": 884.47,
+      "actual_sales": 352.27,
+      "abs_error": 532.2
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-12-17",
+      "predicted_sales": 599.27,
+      "actual_sales": 245.47,
+      "abs_error": 353.8
+    },
+    {
+      "sub_category": "Binders",
+      "week": "2018-12-24",
+      "predicted_sales": 613.72,
+      "actual_sales": 575.6,
+      "abs_error": 38.12
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-11-05",
+      "predicted_sales": 113.61,
+      "actual_sales": 95.99,
+      "abs_error": 17.62
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-11-12",
+      "predicted_sales": 1053.43,
+      "actual_sales": 2625.41,
+      "abs_error": 1571.98
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-11-19",
+      "predicted_sales": 520.13,
+      "actual_sales": 1039.99,
+      "abs_error": 519.86
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-11-26",
+      "predicted_sales": 0.37,
+      "actual_sales": 0.0,
+      "abs_error": 0.37
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-12-03",
+      "predicted_sales": 656.01,
+      "actual_sales": 649.0,
+      "abs_error": 7.01
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-12-10",
+      "predicted_sales": 1.02,
+      "actual_sales": 0.0,
+      "abs_error": 1.02
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-12-17",
+      "predicted_sales": 1.51,
+      "actual_sales": 0.0,
+      "abs_error": 1.51
+    },
+    {
+      "sub_category": "Machines",
+      "week": "2018-12-24",
+      "predicted_sales": 625.13,
+      "actual_sales": 599.97,
+      "abs_error": 25.16
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-11-05",
+      "predicted_sales": 2321.14,
+      "actual_sales": 2654.63,
+      "abs_error": 333.48
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-11-12",
+      "predicted_sales": 1597.44,
+      "actual_sales": 1826.53,
+      "abs_error": 229.08
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-11-19",
+      "predicted_sales": 182.47,
+      "actual_sales": 77.08,
+      "abs_error": 105.39
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-11-26",
+      "predicted_sales": 1039.69,
+      "actual_sales": 848.25,
+      "abs_error": 191.44
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-12-03",
+      "predicted_sales": 1767.81,
+      "actual_sales": 2119.59,
+      "abs_error": 351.78
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-12-10",
+      "predicted_sales": 1527.28,
+      "actual_sales": 1631.23,
+      "abs_error": 103.96
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-12-17",
+      "predicted_sales": 942.77,
+      "actual_sales": 1027.07,
+      "abs_error": 84.3
+    },
+    {
+      "sub_category": "Accessories",
+      "week": "2018-12-24",
+      "predicted_sales": 445.81,
+      "actual_sales": 190.73,
+      "abs_error": 255.08
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-11-05",
+      "predicted_sales": 0.65,
+      "actual_sales": 0.0,
+      "abs_error": 0.65
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-11-12",
+      "predicted_sales": 6702.02,
+      "actual_sales": 11399.95,
+      "abs_error": 4697.93
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-11-19",
+      "predicted_sales": 0.11,
+      "actual_sales": 0.0,
+      "abs_error": 0.11
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-11-26",
+      "predicted_sales": 1.2,
+      "actual_sales": 0.0,
+      "abs_error": 1.2
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-12-03",
+      "predicted_sales": 1460.71,
+      "actual_sales": 2599.96,
+      "abs_error": 1139.24
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-12-10",
+      "predicted_sales": 754.16,
+      "actual_sales": 1199.98,
+      "abs_error": 445.82
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-12-17",
+      "predicted_sales": 0.41,
+      "actual_sales": 0.0,
+      "abs_error": 0.41
+    },
+    {
+      "sub_category": "Copiers",
+      "week": "2018-12-24",
+      "predicted_sales": 2105.06,
+      "actual_sales": 2879.95,
+      "abs_error": 774.89
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-11-05",
+      "predicted_sales": 5.4,
+      "actual_sales": 0.0,
+      "abs_error": 5.4
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-11-12",
+      "predicted_sales": 454.95,
+      "actual_sales": 533.73,
+      "abs_error": 78.78
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-11-19",
+      "predicted_sales": 1074.66,
+      "actual_sales": 1588.95,
+      "abs_error": 514.29
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-11-26",
+      "predicted_sales": 321.83,
+      "actual_sales": 384.31,
+      "abs_error": 62.48
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-12-03",
+      "predicted_sales": 1308.83,
+      "actual_sales": 1945.01,
+      "abs_error": 636.18
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-12-10",
+      "predicted_sales": 308.41,
+      "actual_sales": 287.98,
+      "abs_error": 20.43
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-12-17",
+      "predicted_sales": 509.3,
+      "actual_sales": 442.83,
+      "abs_error": 66.47
+    },
+    {
+      "sub_category": "Bookcases",
+      "week": "2018-12-24",
+      "predicted_sales": 414.92,
+      "actual_sales": 593.97,
+      "abs_error": 179.05
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-11-05",
+      "predicted_sales": 1564.81,
+      "actual_sales": 2170.33,
+      "abs_error": 605.52
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-11-12",
+      "predicted_sales": 878.42,
+      "actual_sales": 509.54,
+      "abs_error": 368.88
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-11-19",
+      "predicted_sales": 1740.38,
+      "actual_sales": 2594.96,
+      "abs_error": 854.59
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-11-26",
+      "predicted_sales": 1716.63,
+      "actual_sales": 1723.76,
+      "abs_error": 7.13
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-12-03",
+      "predicted_sales": 1482.47,
+      "actual_sales": 2245.33,
+      "abs_error": 762.86
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-12-10",
+      "predicted_sales": 538.37,
+      "actual_sales": 482.5,
+      "abs_error": 55.87
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-12-17",
+      "predicted_sales": 1371.12,
+      "actual_sales": 2828.94,
+      "abs_error": 1457.81
+    },
+    {
+      "sub_category": "Appliances",
+      "week": "2018-12-24",
+      "predicted_sales": 409.17,
+      "actual_sales": 245.21,
+      "abs_error": 163.96
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-11-05",
+      "predicted_sales": 847.23,
+      "actual_sales": 1052.61,
+      "abs_error": 205.38
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-11-12",
+      "predicted_sales": 815.29,
+      "actual_sales": 1353.5,
+      "abs_error": 538.2
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-11-19",
+      "predicted_sales": 948.09,
+      "actual_sales": 1146.31,
+      "abs_error": 198.22
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-11-26",
+      "predicted_sales": 2069.82,
+      "actual_sales": 4380.62,
+      "abs_error": 2310.8
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-12-03",
+      "predicted_sales": 1068.34,
+      "actual_sales": 800.94,
+      "abs_error": 267.41
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-12-10",
+      "predicted_sales": 883.72,
+      "actual_sales": 1104.12,
+      "abs_error": 220.39
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-12-17",
+      "predicted_sales": 690.76,
+      "actual_sales": 554.66,
+      "abs_error": 136.1
+    },
+    {
+      "sub_category": "Furnishings",
+      "week": "2018-12-24",
+      "predicted_sales": 336.92,
+      "actual_sales": 297.34,
+      "abs_error": 39.58
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-11-05",
+      "predicted_sales": 712.31,
+      "actual_sales": 968.71,
+      "abs_error": 256.41
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-11-12",
+      "predicted_sales": 912.18,
+      "actual_sales": 984.64,
+      "abs_error": 72.47
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-11-19",
+      "predicted_sales": 718.4,
+      "actual_sales": 601.7,
+      "abs_error": 116.71
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-11-26",
+      "predicted_sales": 1032.63,
+      "actual_sales": 778.86,
+      "abs_error": 253.77
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-12-03",
+      "predicted_sales": 893.01,
+      "actual_sales": 1469.04,
+      "abs_error": 576.03
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-12-10",
+      "predicted_sales": 369.24,
+      "actual_sales": 139.67,
+      "abs_error": 229.57
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-12-17",
+      "predicted_sales": 889.96,
+      "actual_sales": 1016.25,
+      "abs_error": 126.29
+    },
+    {
+      "sub_category": "Paper",
+      "week": "2018-12-24",
+      "predicted_sales": 973.27,
+      "actual_sales": 1019.38,
+      "abs_error": 46.11
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-11-05",
+      "predicted_sales": 272.67,
+      "actual_sales": 25.5,
+      "abs_error": 247.17
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-11-12",
+      "predicted_sales": 91.22,
+      "actual_sales": 30.87,
+      "abs_error": 60.34
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-11-19",
+      "predicted_sales": 75.39,
+      "actual_sales": 11.03,
+      "abs_error": 64.36
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-11-26",
+      "predicted_sales": 77.8,
+      "actual_sales": 4.36,
+      "abs_error": 73.44
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-12-03",
+      "predicted_sales": 56.25,
+      "actual_sales": 47.32,
+      "abs_error": 8.93
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-12-10",
+      "predicted_sales": 29.57,
+      "actual_sales": 25.71,
+      "abs_error": 3.86
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-12-17",
+      "predicted_sales": 77.75,
+      "actual_sales": 2444.26,
+      "abs_error": 2366.51
+    },
+    {
+      "sub_category": "Supplies",
+      "week": "2018-12-24",
+      "predicted_sales": 77.98,
+      "actual_sales": 44.69,
+      "abs_error": 33.3
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-11-05",
+      "predicted_sales": 241.69,
+      "actual_sales": 319.14,
+      "abs_error": 77.45
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-11-12",
+      "predicted_sales": 260.67,
+      "actual_sales": 290.07,
+      "abs_error": 29.4
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-11-19",
+      "predicted_sales": 371.48,
+      "actual_sales": 434.9,
+      "abs_error": 63.42
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-11-26",
+      "predicted_sales": 358.49,
+      "actual_sales": 523.42,
+      "abs_error": 164.93
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-12-03",
+      "predicted_sales": 160.23,
+      "actual_sales": 97.27,
+      "abs_error": 62.96
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-12-10",
+      "predicted_sales": 174.82,
+      "actual_sales": 167.2,
+      "abs_error": 7.62
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-12-17",
+      "predicted_sales": 139.75,
+      "actual_sales": 151.34,
+      "abs_error": 11.59
+    },
+    {
+      "sub_category": "Art",
+      "week": "2018-12-24",
+      "predicted_sales": 119.29,
+      "actual_sales": 109.22,
+      "abs_error": 10.07
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-10-29",
+      "predicted_sales": 93.11,
+      "actual_sales": 100.67,
+      "abs_error": 7.56
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-11-05",
+      "predicted_sales": 30.07,
+      "actual_sales": 15.28,
+      "abs_error": 14.79
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-11-12",
+      "predicted_sales": 74.61,
+      "actual_sales": 83.09,
+      "abs_error": 8.47
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-11-19",
+      "predicted_sales": 103.05,
+      "actual_sales": 249.55,
+      "abs_error": 146.5
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-11-26",
+      "predicted_sales": 75.8,
+      "actual_sales": 184.64,
+      "abs_error": 108.84
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-12-03",
+      "predicted_sales": 52.76,
+      "actual_sales": 57.58,
+      "abs_error": 4.82
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-12-10",
+      "predicted_sales": 54.93,
+      "actual_sales": 61.84,
+      "abs_error": 6.91
+    },
+    {
+      "sub_category": "Envelopes",
+      "week": "2018-12-17",
+      "predicted_sales": 106.51,
+      "actual_sales": 190.76,
+      "abs_error": 84.25
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-11-05",
+      "predicted_sales": 60.0,
+      "actual_sales": 51.84,
+      "abs_error": 8.16
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-11-12",
+      "predicted_sales": 56.46,
+      "actual_sales": 25.98,
+      "abs_error": 30.48
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-11-19",
+      "predicted_sales": 41.54,
+      "actual_sales": 11.52,
+      "abs_error": 30.02
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-11-26",
+      "predicted_sales": 78.72,
+      "actual_sales": 78.59,
+      "abs_error": 0.13
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-12-03",
+      "predicted_sales": 95.33,
+      "actual_sales": 118.84,
+      "abs_error": 23.51
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-12-10",
+      "predicted_sales": 53.98,
+      "actual_sales": 53.04,
+      "abs_error": 0.94
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-12-17",
+      "predicted_sales": 31.26,
+      "actual_sales": 18.45,
+      "abs_error": 12.81
+    },
+    {
+      "sub_category": "Labels",
+      "week": "2018-12-24",
+      "predicted_sales": 54.33,
+      "actual_sales": 72.45,
+      "abs_error": 18.12
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-11-05",
+      "predicted_sales": 37.46,
+      "actual_sales": 45.92,
+      "abs_error": 8.46
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-11-12",
+      "predicted_sales": 30.61,
+      "actual_sales": 21.2,
+      "abs_error": 9.41
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-11-19",
+      "predicted_sales": 32.72,
+      "actual_sales": 44.9,
+      "abs_error": 12.18
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-11-26",
+      "predicted_sales": 38.1,
+      "actual_sales": 54.66,
+      "abs_error": 16.56
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-12-03",
+      "predicted_sales": 10.88,
+      "actual_sales": 3.55,
+      "abs_error": 7.33
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-12-10",
+      "predicted_sales": 26.08,
+      "actual_sales": 23.82,
+      "abs_error": 2.26
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-12-17",
+      "predicted_sales": 6.87,
+      "actual_sales": 4.82,
+      "abs_error": 2.04
+    },
+    {
+      "sub_category": "Fasteners",
+      "week": "2018-12-24",
+      "predicted_sales": 49.71,
+      "actual_sales": 85.55,
+      "abs_error": 35.84
+    }
+  ],
+  "chart_spec": {
+    "type": "bar",
+    "x": "sub_category",
+    "y": "total_predicted",
+    "title": "Top-20 sub-categories \u2014 XGBoost 8-week forecast",
+    "data": [
+      {
+        "sub_category": "Chairs",
+        "total_predicted": 22062.92,
+        "total_actual": 28089.25,
+        "avg_abs_error": 891.20125,
+        "accuracy_pct": 96.8
+      },
+      {
+        "sub_category": "Storage",
+        "total_predicted": 15724.37,
+        "total_actual": 21300.39,
+        "avg_abs_error": 1102.20125,
+        "accuracy_pct": 94.8
+      },
+      {
+        "sub_category": "Copiers",
+        "total_predicted": 11024.32,
+        "total_actual": 18079.84,
+        "avg_abs_error": 882.53125,
+        "accuracy_pct": 95.1
+      },
+      {
+        "sub_category": "Phones",
+        "total_predicted": 10832.119999999999,
+        "total_actual": 23543.63,
+        "avg_abs_error": 1917.76375,
+        "accuracy_pct": 91.9
+      },
+      {
+        "sub_category": "Binders",
+        "total_predicted": 10783.369999999999,
+        "total_actual": 10584.24,
+        "avg_abs_error": 305.865,
+        "accuracy_pct": 97.1
+      },
+      {
+        "sub_category": "Accessories",
+        "total_predicted": 9824.41,
+        "total_actual": 10375.11,
+        "avg_abs_error": 206.81375,
+        "accuracy_pct": 98.0
+      },
+      {
+        "sub_category": "Appliances",
+        "total_predicted": 9701.37,
+        "total_actual": 12800.57,
+        "avg_abs_error": 534.5775,
+        "accuracy_pct": 95.8
+      },
+      {
+        "sub_category": "Furnishings",
+        "total_predicted": 7660.17,
+        "total_actual": 10690.1,
+        "avg_abs_error": 489.51000000000005,
+        "accuracy_pct": 95.4
+      },
+      {
+        "sub_category": "Tables",
+        "total_predicted": 7363.24,
+        "total_actual": 17035.0,
+        "avg_abs_error": 1878.0325,
+        "accuracy_pct": 89.0
+      },
+      {
+        "sub_category": "Paper",
+        "total_predicted": 6501.0,
+        "total_actual": 6978.25,
+        "avg_abs_error": 209.67,
+        "accuracy_pct": 97.0
+      },
+      {
+        "sub_category": "Bookcases",
+        "total_predicted": 4398.3,
+        "total_actual": 5776.78,
+        "avg_abs_error": 195.385,
+        "accuracy_pct": 96.6
+      },
+      {
+        "sub_category": "Machines",
+        "total_predicted": 2971.21,
+        "total_actual": 5010.36,
+        "avg_abs_error": 268.06624999999997,
+        "accuracy_pct": 94.6
+      },
+      {
+        "sub_category": "Art",
+        "total_predicted": 1826.42,
+        "total_actual": 2092.56,
+        "avg_abs_error": 53.43,
+        "accuracy_pct": 97.4
+      },
+      {
+        "sub_category": "Supplies",
+        "total_predicted": 758.63,
+        "total_actual": 2633.7400000000002,
+        "avg_abs_error": 357.23875000000004,
+        "accuracy_pct": 86.4
+      },
+      {
+        "sub_category": "Envelopes",
+        "total_predicted": 590.84,
+        "total_actual": 943.4100000000001,
+        "avg_abs_error": 47.7675,
+        "accuracy_pct": 94.9
+      },
+      {
+        "sub_category": "Labels",
+        "total_predicted": 471.62,
+        "total_actual": 430.71000000000004,
+        "avg_abs_error": 15.52125,
+        "accuracy_pct": 96.4
+      },
+      {
+        "sub_category": "Fasteners",
+        "total_predicted": 232.43,
+        "total_actual": 284.41999999999996,
+        "avg_abs_error": 11.760000000000002,
+        "accuracy_pct": 95.9
+      }
+    ]
+  },
+  "model_metrics": {
+    "engine": "XGBoost regressor (trained)",
+    "trained_on": "Kaggle Superstore Sales (sub-cat \u00d7 weekly, log target)",
+    "training_r2_log": 0.21796659485243886,
+    "training_mae_log": 2.0245424014257862,
+    "n_sub_categories": 20,
+    "horizon_weeks": 8,
+    "model_artifact": "ml\\_artifacts\\v1\\sales_xgboost.pkl"
+  },
+  "notes": "XGBoost weekly demand forecast for the top-20 sub-categories. Overall absolute error ratio across the 8-week horizon is 30.5%. Model: ml/_artifacts/v1/sales_xgboost.pkl",
+  "n_rows": 136
+}

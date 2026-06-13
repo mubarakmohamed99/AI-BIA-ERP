@@ -1,0 +1,38 @@
+<svg viewBox="0 0 760 460" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/>
+    </marker>
+  </defs>
+  <circle cx="380" cy="230" r="62" fill="#FAFAFA" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="380" y="226" text-anchor="middle" font-size="14" font-weight="500" fill="#111827">Sprint</text>
+  <text x="380" y="246" text-anchor="middle" font-size="14" font-weight="500" fill="#111827">iteration</text>
+
+  <g><rect x="310" y="40" width="140" height="60" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+     <text x="380" y="66" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">1. Plan</text>
+     <text x="380" y="84" text-anchor="middle" font-size="11" fill="#534AB7">User stories, backlog</text></g>
+  <g><rect x="560" y="120" width="140" height="60" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+     <text x="630" y="146" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">2. Design</text>
+     <text x="630" y="164" text-anchor="middle" font-size="11" fill="#534AB7">Architecture, schemas</text></g>
+  <g><rect x="560" y="280" width="140" height="60" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+     <text x="630" y="306" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">3. Develop</text>
+     <text x="630" y="324" text-anchor="middle" font-size="11" fill="#534AB7">Train, build, integrate</text></g>
+  <g><rect x="310" y="360" width="140" height="60" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+     <text x="380" y="386" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">4. Test</text>
+     <text x="380" y="404" text-anchor="middle" font-size="11" fill="#534AB7">Unit, integration, HTTP</text></g>
+  <g><rect x="60" y="280" width="140" height="60" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+     <text x="130" y="306" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">5. Deploy</text>
+     <text x="130" y="324" text-anchor="middle" font-size="11" fill="#534AB7">Docker, demo, dashboard</text></g>
+  <g><rect x="60" y="120" width="140" height="60" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.4"/>
+     <text x="130" y="146" text-anchor="middle" font-size="13" font-weight="500" fill="#3C3489">6. Review</text>
+     <text x="130" y="164" text-anchor="middle" font-size="11" fill="#534AB7">Retrospective, refine</text></g>
+
+  <path d="M 450,70 Q 540,80 560,130" fill="none" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <path d="M 630,180 Q 660,230 630,280" fill="none" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <path d="M 560,330 Q 540,380 450,388" fill="none" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <path d="M 310,388 Q 220,380 200,330" fill="none" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <path d="M 130,280 Q 100,230 130,180" fill="none" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+  <path d="M 200,130 Q 220,80 310,72" fill="none" stroke="#6B7280" stroke-width="1.4" marker-end="url(#ar)"/>
+
+  <text x="380" y="445" text-anchor="middle" font-size="11" font-style="italic" fill="#6B7280">Adapted from Lalband Neelu &amp; D. Kavitha (2020)</text>
+</svg>

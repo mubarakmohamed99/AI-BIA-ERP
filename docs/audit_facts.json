@@ -1,0 +1,66 @@
+{
+  "ai4i_2020": {
+    "path": "data/raw/predictive_maintenance/predictive_maintenance.csv",
+    "size_bytes": 531014,
+    "sha256": "9f0ede0b6fc33edacccfa1924e6430f92bd33ecce6e895543cd228c3a55ff10b",
+    "rows": 10000,
+    "cols": 10,
+    "columns": [
+      "\u00ef\u00bb\u00bfUDI",
+      "Product ID",
+      "Type",
+      "Air temperature [K]",
+      "Process temperature [K]",
+      "Rotational speed [rpm]",
+      "Torque [Nm]",
+      "Tool wear [min]",
+      "Target",
+      "Failure Type"
+    ]
+  },
+  "superstore": {
+    "path": "data/raw/superstore/train.csv",
+    "size_bytes": 2129689,
+    "sha256": "dbb0f167b27ccf02d7ff8cb0446a9abc6dbc3522e83cf9daa6939801acfdd196",
+    "rows": 9800,
+    "cols": 18,
+    "columns": [
+      "Row ID",
+      "Order ID",
+      "Order Date",
+      "Ship Date",
+      "Ship Mode",
+      "Customer ID",
+      "Customer Name",
+      "Segment",
+      "Country",
+      "City",
+      "State",
+      "Postal Code",
+      "Region",
+      "Product ID",
+      "Category",
+      "Sub-Category",
+      "Product Name",
+      "Sales"
+    ]
+  },
+  "sales_xgboost": {
+    "path": "ml/_artifacts/v1/sales_xgboost.pkl",
+    "exists": true,
+    "size_bytes": 1497286,
+    "sha256": "0de4fdabe1ae761dfdb26047cc49dd7ffa679088829e86ddde9d158e8f0a5a63"
+  },
+  "maintenance_rf": {
+    "path": "ml/_artifacts/v1/maintenance_rf.pkl",
+    "exists": true,
+    "size_bytes": 8603488,
+    "sha256": "c4632dc9ccd1a381a3e144e3063f96e03c0cf3cc64fd4def80e59a49dac963c7"
+  },
+  "cashflow_prophet": {
+    "path": "ml/_artifacts/v1/cashflow_prophet.pkl",
+    "exists": true,
+    "size_bytes": 210722,
+    "sha256": "a26326fd8da9c455164a0619f670fbbe19f02379a819f59e3e1eeca8c65d8065"
+  }
+}
